@@ -1,81 +1,71 @@
 {
   "version": 1,
-  "date": "2026-11-27",
-  "updatedAt": "2026-11-27T08:19:31.498Z",
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T21:29:08.689Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-11-27",
-    "mwynuuf7-dwnko",
-    "mwynuuqt-dc0qx",
-    "api-2026-11-26-giorgio-scalvini",
-    "mwynuueq-om42y",
-    "mwx6s1mw-w2jfy",
-    "mwynuufr-4r3h3",
-    "mwynuurz-b0ok5",
-    "mwynuuot-48j0n",
-    "api-2026-11-26-alphadjo-cisse",
-    "mwynuul1-pagf5",
-    "mwynuuge-4rstd",
-    "mwynuuho-oxov0",
-    "mwynuuov-9629p"
+    "taccuino-2026-11-28",
+    "api-2026-11-28-frosinone-parma",
+    "api-2026-11-28-michael-kayode",
+    "mx1h3epg-50cns",
+    "mx1h3eqt-z0yyz",
+    "api-2026-11-28-tommaso-rubino",
+    "api-2026-11-28-torino-lazio",
+    "api-2026-11-28-samuel-wiafe",
+    "api-2026-11-28-palermo-benevento",
+    "api-2026-11-28-stefano-di-mario",
+    "mx1h3eyl-sme1f",
+    "mx1h3emz-c98ie"
   ],
   "items": {
-    "taccuino-2026-11-27": {
+    "taccuino-2026-11-28": {
       "live": true,
       "instagram": true
     },
-    "mwynuuf7-dwnko": {
+    "api-2026-11-28-frosinone-parma": {
       "live": true,
       "instagram": true
     },
-    "mwynuuqt-dc0qx": {
+    "api-2026-11-28-michael-kayode": {
       "live": true,
       "instagram": true
     },
-    "api-2026-11-26-giorgio-scalvini": {
+    "mx1h3epg-50cns": {
       "live": true,
       "instagram": true
     },
-    "mwynuueq-om42y": {
+    "mx1h3eqt-z0yyz": {
       "live": true,
       "instagram": true
     },
-    "mwx6s1mw-w2jfy": {
+    "api-2026-11-28-tommaso-rubino": {
       "live": true,
       "instagram": false
     },
-    "mwynuufr-4r3h3": {
-      "live": false,
-      "instagram": false
-    },
-    "mwynuurz-b0ok5": {
+    "api-2026-11-28-torino-lazio": {
       "live": true,
       "instagram": false
     },
-    "mwynuuot-48j0n": {
+    "api-2026-11-28-samuel-wiafe": {
       "live": false,
       "instagram": false
     },
-    "api-2026-11-26-alphadjo-cisse": {
+    "api-2026-11-28-palermo-benevento": {
+      "live": true,
+      "instagram": false
+    },
+    "api-2026-11-28-stefano-di-mario": {
+      "live": false,
+      "instagram": false
+    },
+    "mx1h3eyl-sme1f": {
+      "live": true,
+      "instagram": false
+    },
+    "mx1h3emz-c98ie": {
       "live": true,
       "instagram": true
-    },
-    "mwynuul1-pagf5": {
-      "live": false,
-      "instagram": false
-    },
-    "mwynuuge-4rstd": {
-      "live": false,
-      "instagram": false
-    },
-    "mwynuuho-oxov0": {
-      "live": false,
-      "instagram": false
-    },
-    "mwynuuov-9629p": {
-      "live": false,
-      "instagram": false
     }
   }
 }
