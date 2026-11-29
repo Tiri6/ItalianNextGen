@@ -1,0 +1,27 @@
+{
+  "competitions": [],
+  "id": "api-2026-11-28-samuel-wiafe",
+  "collectedAt": "2026-11-29T06:46:00.809Z",
+  "title": "Wiafe in campo 90': Genoa perde 0-4 con Inter",
+  "link": "",
+  "source": "Dati partita",
+  "pubDate": "Sat, 28 Nov 2026 20:00:00 GMT",
+  "query": "dati-partita",
+  "players": [
+    "Samuel Wiafe"
+  ],
+  "category": "performance",
+  "score": 3,
+  "status": "pending",
+  "draft": {
+    "title": "Wiafe in campo 90': Genoa perde 0-4 con Inter",
+    "titleEn": "Wiafe plays 90 minutes: Genoa lose 0-4 against Inter",
+    "excerpt": "Samuel Wiafe ha giocato una partita solida contro Inter: Genoa ha perso 0-4.",
+    "excerptEn": "Samuel Wiafe put in a solid performance against Inter: Genoa lost 0-4.",
+    "bodyIt": "Samuel Wiafe ha giocato una partita solida con il Genoa nella sfida contro Inter (Serie A), chiusa sul 0-4 per i suoi: sconfitta. Il giovane è rimasto in campo 90 minuti.\n\nI dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+    "bodyEn": "Samuel Wiafe put in a solid performance for Genoa against Inter (Serie A), in a match that ended 0-4 for his side: a defeat. The youngster played 90 minutes.\n\nGoals, assists and minutes come from the official match statistics.",
+    "_fromSource": true,
+    "_fromApi": true,
+    "_sourceDate": "2026-11-28T20:00:00.000Z"
+  }
+}

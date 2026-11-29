@@ -1,0 +1,29 @@
+{
+  "competitions": [],
+  "id": "api-2026-11-28-torino-lazio",
+  "collectedAt": "2026-11-29T06:46:00.809Z",
+  "title": "Casadei, Comuzzo e Cacciamani: Torino perde 1-2 con Lazio",
+  "link": "",
+  "source": "Dati partita",
+  "pubDate": "Sat, 28 Nov 2026 20:00:00 GMT",
+  "query": "dati-partita",
+  "players": [
+    "Cesare Casadei",
+    "Pietro Comuzzo",
+    "Alessio Cacciamani"
+  ],
+  "category": "performance",
+  "score": 4,
+  "status": "pending",
+  "draft": {
+    "title": "Casadei, Comuzzo e Cacciamani: Torino perde 1-2 con Lazio",
+    "titleEn": "Casadei, Comuzzo and Cacciamani: Torino lose 1-2 against Lazio",
+    "excerpt": "Torino perde 1-2 con Lazio: Casadei è sceso in campo, Comuzzo è sceso in campo e Cacciamani è sceso in campo.",
+    "excerptEn": "Torino lost 1-2 against Lazio: Casadei played, Comuzzo played and Cacciamani played.",
+    "bodyIt": "Torino-Lazio (Serie A): 1-2 per Torino, sconfitta. In campo 3 giovani della nostra lista.\n\nCesare Casadei è sceso in campo, rimanendo in campo 90 minuti.\n\nPietro Comuzzo è sceso in campo, rimanendo in campo 90 minuti.\n\nAlessio Cacciamani è sceso in campo, rimanendo in campo 74 minuti.\n\nI dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+    "bodyEn": "Torino vs Lazio (Serie A): 1-2 for Torino, a defeat. 3 young players from our list were on the pitch.\n\nCesare Casadei played, playing 90 minutes.\n\nPietro Comuzzo played, playing 90 minutes.\n\nAlessio Cacciamani played, playing 74 minutes.\n\nGoals, assists and minutes come from the official match statistics.",
+    "_fromSource": true,
+    "_fromApi": true,
+    "_sourceDate": "2026-11-28T20:00:00.000Z"
+  }
+}

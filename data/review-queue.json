@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T06:53:23.313Z",
-  "day": "2026-11-28",
+  "generatedAt": "2026-11-29T06:48:07.838Z",
+  "day": "2026-11-29",
   "items": [
     {
       "id": "taccuino-2026-11-28",
@@ -28,45 +28,41 @@
       "flags": []
     },
     {
-      "id": "api-2026-11-27-paris-fc-stade-brestois-29",
-      "file": "api-2026-11-27-paris-fc-stade-brestois-29.json",
-      "title": "Coppola e Koleosho: Paris FC perde 0-1 con Stade Brestois 29",
-      "excerpt": "Paris FC perde 0-1 con Stade Brestois 29: Coppola è sceso in campo e Koleosho è sceso in campo.",
+      "id": "api-2026-11-28-frosinone-parma",
+      "file": "api-2026-11-28-frosinone-parma.json",
+      "title": "Frosinone-Parma 3-0: Palmisani, Calvani e Daffara in campo",
+      "excerpt": "Frosinone vince 3-0 con Parma: Palmisani è sceso in campo, Calvani è sceso in campo e Daffara è sceso in campo.",
       "category": "performance",
       "source": "Dati partita",
       "link": "",
       "players": [
-        "Diego Coppola",
-        "Luca Koleosho"
+        "Lorenzo Palmisani",
+        "Gabriele Calvani",
+        "Giovanni Daffara"
       ],
-      "sourceDate": "2026-11-27T20:00:00.000Z",
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "Paris FC-Stade Brestois 29 (Ligue 1): 0-1 per Paris FC, sconfitta. In campo 2 giovani della nostra lista. Diego Coppola è sceso in campo, rimanendo in campo 90 minuti. Luca Koleosho è sceso in campo, rimanendo in campo 80 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+      "bodyPreview": "Frosinone-Parma (Serie A): 3-0 per Frosinone, vittoria. In campo 3 giovani della nostra lista. Lorenzo Palmisani (Frosinone) è sceso in campo, rimanendo in campo 90 minuti. Gabriele Calvani (Frosinone) è sceso in campo, rimanendo in campo 90 minuti. Giovanni Daffara (Parma) è sceso in campo, rimanendo in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
       "proposed": {
-        "live": false,
-        "instagram": false
+        "live": true,
+        "instagram": true
       },
-      "flags": [
-        {
-          "type": "stesso-giocatore",
-          "label": "Stesso giocatore (Diego Coppola, Luca Koleosho) di un'altra notizia in questa lista: «Paris FC fermato dal Brest: sfuma l'aggancio al PSG». Ne esce una sola al giorno."
-        }
-      ]
+      "flags": []
     },
     {
-      "id": "api-2026-11-27-fabio-chiarodia",
-      "file": "api-2026-11-27-fabio-chiarodia.json",
-      "title": "Chiarodia in campo 90': Borussia Mönchengladbach pareggia 3-3 con Werder Bremen",
-      "excerpt": "Fabio Chiarodia ha giocato una partita solida contro Werder Bremen: Borussia Mönchengladbach ha pareggiato 3-3.",
+      "id": "api-2026-11-28-michael-kayode",
+      "file": "api-2026-11-28-michael-kayode.json",
+      "title": "Kayode serve l'assist: Brentford vince 4-0 con Manchester United",
+      "excerpt": "Michael Kayode ha fornito un assist contro Manchester United: Brentford ha vinto 4-0.",
       "category": "performance",
       "source": "Dati partita",
       "link": "",
       "players": [
-        "Fabio Chiarodia"
+        "Michael Kayode"
       ],
-      "sourceDate": "2026-11-27T20:00:00.000Z",
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "Fabio Chiarodia ha giocato una partita solida con il Borussia Mönchengladbach nella sfida contro Werder Bremen (Bundesliga), chiusa sul 3-3 per i suoi: pareggio. Il giovane è rimasto in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+      "bodyPreview": "Michael Kayode ha fornito un assist con il Brentford nella sfida contro Manchester United (Premier League), chiusa sul 4-0 per i suoi: vittoria. Il giovane è rimasto in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
       "proposed": {
         "live": true,
         "instagram": true
@@ -74,43 +70,39 @@
       "flags": []
     },
     {
-      "id": "mx01tvp8-wm6eo",
-      "file": "mx01tvp8-wm6eo.json",
-      "title": "Spinaccè al Mantova: l'Inter conta sul rilancio dell'attaccante",
-      "excerpt": "Matteo Spinaccè, classe 2006, è stato ceduto in prestito dai nerazzurri al club lombardo. L'attaccante pordenonese punta al riscatto in Serie B.",
+      "id": "mx1h3epg-50cns",
+      "file": "mx1h3epg-50cns.json",
+      "title": "Idrissi ritrova il campo con la Primavera, Pisacane monitora il recupero",
+      "excerpt": "Il centrocampista rossoblù sceso in campo dal primo minuto ad Assemini nella sfida contro il Torino. Cagliari avanti 1-0 con Goryanov, staff della prima squadra presente per valutare la condizione del giocatore.",
       "category": "performance",
-      "source": "agenzia giornalistica opinione",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOX0lkT2Z3NnVGT3hzZWxzLVlCckZTeHI5X2phTC1xcE1OY2VrTk43S0o4MDZsYU5qWXNQX1dvQnFWWnJSRzF6b2g4Sm8xY1hwdV80QVNlNUxkenB5T2JEdWhtalE5bk9lRzV5QkF6QTBPU0UwZ3pfZkpmZHZjaUVZNVNCeTVSWm85WVBNMHlsWU5GREJPMXowRUdYakw1UURKTndqRU91OENSUV9HNUxZbWlHaUtCTHY4eEw2eVpyd1l0RU5nYVNVeHBGajRSblVza29NUUIwX0lMbUV4SDJKbmRxUFFSSHVPVS1NYnJ1cVJJSG1ldUtpd1BjQzFHSGN5cnpBb2RJVHFRUQ?oc=5",
+      "source": "https://www.cagliaricalcio-news.it/",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGlxTEtWOEVNdEdJcjVaZ2ZycURWZG85eHJESUptUnJwMDZJZW5TNVFPeEl5MUFhWmJOYWRfYkdVVzVBby1QdlBhbnAtT1o1WWJ4LWx4eG81UFVXU290blJ0S1VVbjlrMnVmODVMcFhEN2RKRHBleWNoVldNdjk4N2xBNURwbXpDQkFfR3Q3aFB4UEN4cWNwbmlxUFdiUG9lNHlHYm9CVmJHRGxvbWFULVY2aE4yaHVFYjFMNW1RbkwyNDhZSmdvcEg1N3g?oc=5",
       "players": [
-        "Francesco Pio Esposito",
-        "Sebastiano Esposito"
+        "Riyad Idrissi"
       ],
-      "sourceDate": "2026-11-27T07:01:13.000Z",
+      "sourceDate": "2026-11-28T11:02:59.000Z",
       "isDigest": false,
-      "bodyPreview": "Matteo Spinaccè riparte dal Mantova, dove l'Inter lo ha mandato in prestito per la stagione. L'attaccante della provincia di Pordenone, nato nel 2006, è convinto di poter lasciare il segno nei cadetti e ha riposto fiducia nel progetto che lo vede protagonista in Lombardia. Il classe 2006 ha sottolineato come senta una certa affinità con il profilo di Pio Esposito, anche lui cresciuto nel vivaio nerazzurro e capace di",
+      "bodyPreview": "Riyad Idrissi è tornato in campo ad Assemini nella dodicesima giornata del Primavera 1 tra Cagliari e Torino, schierato titolare dall'allenatore Alberto Gallego. Per il calciatore si tratta di una tappa significativa nel percorso di rientro, con l'opportunità di acquisire minutaggio e ritrovare progressivamente la condizione dopo il periodo di stop. I rossoblù hanno iniziato bene la gara, portandosi avanti al 13' gra",
       "proposed": {
-        "live": false,
-        "instagram": false
+        "live": true,
+        "instagram": true
       },
-      "flags": [
-        {
-          "type": "stesso-giocatore",
-          "label": "Stesso giocatore (Francesco Pio Esposito, Sebastiano Esposito) di un'altra notizia in questa lista: «Raimondo torna al Frosinone, brutte notizie per Adzic». Ne esce una sola al giorno."
-        }
-      ]
+      "flags": []
     },
     {
-      "id": "mx01tw0h-ybvc5",
-      "file": "mx01tw0h-ybvc5.json",
-      "title": "Tre azzurrini del Napoli convocati per il Torneo di Natale",
-      "excerpt": "Paolo Chirico, Filippo Ferrara e Mario Tambaro rappresenteranno l'Italia Under 15 a Novarello in una manifestazione che si conclude domenica.",
+      "id": "mx1h3eqt-z0yyz",
+      "file": "mx1h3eqt-z0yyz.json",
+      "title": "Elimoghale trascina la Juventus Primavera, Borasio sbaglia nella difesa",
+      "excerpt": "Nella 12ª giornata del campionato Primavera, la Juventus non va oltre il pareggio contro l'Hellas Verona. Spicca la doppietta di Elimoghale, che illumina l'attacco bianconero, mentre i difensori soffrono nella ripresa.",
       "category": "performance",
-      "source": "Gol del Napoli",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHpoQlc0TEhhekxUY01zdEYydlJCa0Yxd3pTdzRuX2xNc3JmSXRsU1BROTlxS1JuU2Y5dWwxQy1zck9KUUxtdnhIZ1hrZERNRDhsdWdkZDcyb29yQkp1SWJud1dWVUc2TVdobk1ZTWZOa19CcDU2RHpFY1lmRFhQSFR3eXJBSGprV1lpNEpLZzVPdmI2TzJkQTdXaWdIUlE?oc=5",
-      "players": [],
-      "sourceDate": "2026-11-27T10:24:08.000Z",
+      "source": "Juventus News 24",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEJuUVRaZ0NfNG5mV1BaVGpvREhGRWw0bWtFSExUZkp0bTdPRHpKX1U2bjRVUEM2bHlBUjc1WmREWXBnSHgyZkdXYTVEN0pvelJlbkJhVUpqX0hQRzZYUmdSSVpWZUVOY0ZSZEZWZTliRzZhejRHOUZYdUxpTFpOaXNoeHYxQXZhT1dZUUFUNUk0R0NfeWhQYnd3?oc=5",
+      "players": [
+        "Destiny Elimoghale"
+      ],
+      "sourceDate": "2026-11-28T13:54:24.000Z",
       "isDigest": false,
-      "bodyPreview": "La Nazionale Under 15 italiana si arricchisce di tre elementi provenienti dal settore giovanile napoletano. Paolo Chirico, Filippo Ferrara e Mario Tambaro vestiranno la maglia azzurra nel Torneo di Natale in programma a Novarello, una vetrina importante per i giovani talenti italiani. L'appuntamento rappresenta un'occasione preziosa di crescita agonistica per i tre calciatori partenopei, chiamati a confrontarsi con i",
+      "bodyPreview": "Avrebbe potuto essere una vittoria netta, ma la Juventus Primavera si ferma al pareggio nel match contro il Verona. Nella gara della 12ª giornata, i bianconeri mostrano una gestione deficitaria del vantaggio, facendosi raggiungere quando sembravano in controllo. Il protagonista assoluto della sfida è Destiny Elimoghale, autore di due reti in rapida successione che ribaltano l'inerzia del match. Decisivo anche l'appor",
       "proposed": {
         "live": true,
         "instagram": true
@@ -118,65 +110,19 @@
       "flags": []
     },
     {
-      "id": "mx01tvte-kqfe3",
-      "file": "mx01tvte-kqfe3.json",
-      "title": "Serie B, il nodo dei giovani in prestito: Rao, Faticanti e Pafundi cercano continuità",
-      "excerpt": "Tre profili di talenti italiani faticano a trovare spazio nei rispettivi club cadetti. A gennaio potrebbero cambiare casacca per sbloccare la loro crescita.",
-      "category": "news",
-      "source": "TUTTOmercatoWEB",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN053QldkbFFmMTI4TzMzUEFEc05LU2ZNX2M2OWkyX3c1NzV3WlNJNkdLYWc4NEZNMl9RbGI2MTNOVS02ekNMS0doWGxYeUxjLUVTdG9GeXlvWEFfUk02bkpoS0NUMldXN1pESm9aejJIUWd4UDVGZDZEMVN2OWZoT1JtODExcWdsNDlQM0xFMXY4QURoaFNlY2pNbWJwMkgtdXB0NkFGYjl0OUNyM054aTQwR0h4RlU?oc=5",
+      "id": "api-2026-11-28-tommaso-rubino",
+      "file": "api-2026-11-28-tommaso-rubino.json",
+      "title": "Rubino in campo 60': Carrarese vince 3-1 con Juve Stabia",
+      "excerpt": "Tommaso Rubino ha giocato una partita solida contro Juve Stabia: Carrarese ha vinto 3-1.",
+      "category": "performance",
+      "source": "Dati partita",
+      "link": "",
       "players": [
-        "Emanuele Rao",
-        "Giacomo Faticanti",
-        "Simone Pafundi"
+        "Tommaso Rubino"
       ],
-      "sourceDate": "2026-11-27T16:45:14.000Z",
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "La Serie B ospita una fitta schiera di giovani promesse che faticano a incidere nelle loro squadre attuali. Tre nomi emergono in maniera netta dalla massa: Emanuele Rao al Pisa, Giacomo Faticanti all'Avellino e Simone Pafundi al Catanzaro. Accomunati da una medesima sorte, ovvero quella di trovare poco spazio nonostante il valore riconosciuto dal mercato. Rao è arrivato in nerazzurro in prestito dal Napoli dopo una s",
-      "proposed": {
-        "live": true,
-        "instagram": true
-      },
-      "flags": []
-    },
-    {
-      "id": "mx01tvx3-m4q1h",
-      "file": "mx01tvx3-m4q1h.json",
-      "title": "Raimondo torna al Frosinone, brutte notizie per Adzic",
-      "excerpt": "L'attaccante giallazzurro rientra dopo due turni di stop. Ancora incertezza sulle condizioni di Esposito al Sassuolo, mentre il Montenegro dovrà fare i conti con un lungo infortunio.",
-      "category": "news",
-      "source": "TUTTOmercatoWEB",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTTVmZThiVVNLNV9nZVFUSVVfOHptY2Jjc0dzS0g0cXFkUnp4ZXBWSE1ScXo4b1hpeHVDaHlhY0ZuWEJRMmVvS3kwNVhHZzEtTjlLNXZDUS1NdHRsT3JNTy1kMzhOa212QkVILVl1aV81WVlLVVpwcXJyZWR4VXcxczBTa09wWUZhWHhSdVpqNUo5cGN6SDBlOTdfU1NqYlp2TnVVdFdjbTEybUU?oc=5",
-      "players": [
-        "Francesco Pio Esposito",
-        "Sebastiano Esposito",
-        "Antonio Raimondo"
-      ],
-      "sourceDate": "2026-11-27T21:00:36.000Z",
-      "isDigest": false,
-      "bodyPreview": "Settimana di movimenti importanti in casa Frosinone, dove Antonio Raimondo è stato recuperato per la trasferta di domani contro il Parma dopo uno stop di due partite legato a un infortunio. Insieme all'attaccante, torna a disposizione anche il centrocampista Florian Grillitsch. Il tecnico Massimiliano Alvini ha già comunicato i 26 convocati per la sfida allo Stirpe. Meno lieti gli sviluppi in casa Sassuolo. Vasilije ",
-      "proposed": {
-        "live": true,
-        "instagram": true
-      },
-      "flags": []
-    },
-    {
-      "id": "mx01tvt7-na7ua",
-      "file": "mx01tvt7-na7ua.json",
-      "title": "Paris FC fermato dal Brest: sfuma l'aggancio al PSG",
-      "excerpt": "Koleosho e Coppola escono sconfitti da Brest (1-0) nella dodicesima giornata di Ligue 1. Il distacco dalla capolista resta di tre punti, mentre i bretoni si avvicinano alla zona europea.",
-      "category": "news",
-      "source": "Calciomercato",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQU0VCRWMtR1FraGJjbV8tNFRJeDFWV0tXdGV6TThvZGRIVGsyNnQ5d0dtMzJkcW92cHFaOC1SaXhabXNzOFByMml5ZnhTS090ZHZTYS1VWGlwaEFrNEFSdlJjZjQ3YUNXQlhObE1vU2M3NjVIXzg5dVNTVGMteTJmdUN2ZXJfUE0xSU15eFpPSlRTRUdSdjhidXZBTFJKUzZCaXJVT2dQcXV4ZWdjWHpxd0JVUTMtcGF2N2pKVkxnT3RFQWp2bWU1QkVKY051ZjRSdWdqU3RIVUhuVXd3RV92MEFUbTJPc3RsTFNlQno4UU1FOUcyZnB4ZWsxajFHQ1FxZ09SMGNXR3VpTThCUWRLOEJGRlZCNmxWVVNvdnR3a05zVThxQ3JlLWxZMA?oc=5",
-      "players": [
-        "Luca Koleosho",
-        "Francesco Coppola",
-        "Diego Coppola"
-      ],
-      "sourceDate": "2026-11-27T21:44:19.000Z",
-      "isDigest": false,
-      "bodyPreview": "Il Paris FC mancava l'appuntamento con la storia. La seconda squadra della capitale francese aveva l'occasione di portarsi a un solo punto dal Paris Saint-Germain, ma la trasferta al Brest si è rivelata insidiosa: sconfitta per 1-0 firmata dalla rete di Zogbe. Con questo risultato, il Paris rimane a quota venti punti, sempre a tre lunghezze dal vertice, mentre il Brest sale a ventuno e si piazza a soli due punti dall",
+      "bodyPreview": "Tommaso Rubino ha giocato una partita solida con il Carrarese nella sfida contro Juve Stabia (Serie B), chiusa sul 3-1 per i suoi: vittoria. Il giovane è rimasto in campo 60 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
       "proposed": {
         "live": true,
         "instagram": false
@@ -184,20 +130,21 @@
       "flags": []
     },
     {
-      "id": "mx01tvq1-v00ee",
-      "file": "mx01tvq1-v00ee.json",
-      "title": "Serie A scopre i giovani: Cissé ed Ekhator trascinano l'Italia verso il rinnovamento",
-      "excerpt": "Raddoppiati i gol dei giovanissimi in campionato. Milan e Juventus puntano sui talenti azzurri, mentre la Nazionale di Mancini traccia una nuova strada.",
-      "category": "news",
-      "source": "LaPresse",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0tfTWVJZk9yaXREcnZveHJtdllpdVBvV0l6Q1cwN1hFcDJhZkUxMld5QldhWWpadTdRLTAtM0dmNlRDS1l0R2pZY19wdkJMUWgyWWJjcTktVG9EMHZJVmR5V0hXTWNzSEpnajh6U3prXzhrNE0zVXNXN0tuak1qeHd2OFdTVVFjUkhPRWlYc3FrT25kM3dvc3ducnBvbXp2bHdqTEh2MnhndUFRbmI3eGNDWkpCUTNHeXR2UzJYMHhBVVFPaDltaFdqclhCVGlibi1N?oc=5",
+      "id": "api-2026-11-28-torino-lazio",
+      "file": "api-2026-11-28-torino-lazio.json",
+      "title": "Casadei, Comuzzo e Cacciamani: Torino perde 1-2 con Lazio",
+      "excerpt": "Torino perde 1-2 con Lazio: Casadei è sceso in campo, Comuzzo è sceso in campo e Cacciamani è sceso in campo.",
+      "category": "performance",
+      "source": "Dati partita",
+      "link": "",
       "players": [
-        "Jeff Ekhator",
-        "Alphadjo Cissè"
+        "Cesare Casadei",
+        "Pietro Comuzzo",
+        "Alessio Cacciamani"
       ],
-      "sourceDate": "2026-11-27T16:32:18.000Z",
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "Un cambio di rotta profondo attraversa il calcio italiano. Dopo tre eliminazioni consecutive ai Mondiali, il sistema ha accelerato una rivoluzione nel modo di concepire i giovani in campo: meno emergenza, più scelta consapevole. I numeri confermano la svolta. Nelle prime dieci giornate di questa stagione, i gol segnati dagli Under 18 in Serie A sono saliti da 19 a 51, un incremento del 168,4 per cento rispetto al med",
+      "bodyPreview": "Torino-Lazio (Serie A): 1-2 per Torino, sconfitta. In campo 3 giovani della nostra lista. Cesare Casadei è sceso in campo, rimanendo in campo 90 minuti. Pietro Comuzzo è sceso in campo, rimanendo in campo 90 minuti. Alessio Cacciamani è sceso in campo, rimanendo in campo 74 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
       "proposed": {
         "live": true,
         "instagram": false
@@ -205,53 +152,19 @@
       "flags": []
     },
     {
-      "id": "mx01tvz3-6f0lb",
-      "file": "mx01tvz3-6f0lb.json",
-      "title": "Azzurrini perfetti nel girone: l'Italia batte l'Uzbekistan 3-1",
-      "excerpt": "A Doha gli Azzurrini chiudono il gruppo E a punteggio pieno con tre vittorie consecutive. Casagrande, Croci e Corigliano decidono il primo tempo; nella ripresa l'espulsione di Cassano non compromette il risultato.",
-      "category": "news",
-      "source": "DiariodelWeb.it",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazFXMTdQSmRna1hrNE5GOXFFQXJSNTBNU1k1bUVrQjI1Zy1IdG5QWjFBdUtaOVM2MndaUGlNLUJBU3VyaWNMR1JTeFpGRkh5ck41M2pSMENuZkRaMkxLYXNXN1g5UGRHTXRDakx2VEdYSDJGaXpqVVE2c0FsMHlQS0ViNElwOEloanoyNGtHcTU?oc=5",
-      "players": [],
-      "sourceDate": "2026-11-26T23:07:44.000Z",
+      "id": "api-2026-11-28-samuel-wiafe",
+      "file": "api-2026-11-28-samuel-wiafe.json",
+      "title": "Wiafe in campo 90': Genoa perde 0-4 con Inter",
+      "excerpt": "Samuel Wiafe ha giocato una partita solida contro Inter: Genoa ha perso 0-4.",
+      "category": "performance",
+      "source": "Dati partita",
+      "link": "",
+      "players": [
+        "Samuel Wiafe"
+      ],
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "La formazione di Daniele Franceschini prosegue la sua marcia nel Mondiale Under 17 in Qatar con la terza vittoria consecutiva. Gli Azzurrini liquidano l'Uzbekistan e si qualificano per gli ottavi da protagonisti assoluti del gruppo E, con nove punti conquistati senza sconfitte. Il match si decide nei quarantacinque minuti iniziali. Casagrande apre le marcature di testa al settimo minuto su cross dalla destra di Giamm",
-      "proposed": {
-        "live": true,
-        "instagram": false
-      },
-      "flags": []
-    },
-    {
-      "id": "mx01tw0g-4duzc",
-      "file": "mx01tw0g-4duzc.json",
-      "title": "Vicenza, Sorzato e Zanella convocati dall'Under 15",
-      "excerpt": "Due talenti del settore giovanile biancorosso raggiungeranno il raduno di Club Italia a Novarello. I calciatori prenderanno parte al Torneo di Natale dal 27 al 29 novembre sotto la guida di Cesare Battisti.",
-      "category": "news",
-      "source": "L.R. Vicenza",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNnVac3BTYzZpd1JWS1NwY0paR3pRYWFndktCVnBhMlRoWm04Vy1ZM250WEtwX01pYWJualA4SnFZcEZqQ1Q3bTZFUl9XTkNNc01mYW5TQ051aFVEeUpGblR2NkZ3WkQwSHBndUdsMlZxNGZfVHdTR19zV3lDTy14Z29B?oc=5",
-      "players": [],
-      "sourceDate": "2026-11-27T11:32:08.000Z",
-      "isDigest": false,
-      "bodyPreview": "Matteo Sorzato e Nicolas Zanella hanno ricevuto la convocazione della Nazionale Under 15. I due giovani del Vicenza parteciperanno al raduno presso il Centro Sportivo di Novarello, dove resteranno a disposizione del commissario tecnico Cesare Battisti per il Torneo di Natale in programma dal 27 al 29 novembre. Si tratta di un riconoscimento significativo per il percorso formativo dei due calciatori e per il lavoro sv",
-      "proposed": {
-        "live": true,
-        "instagram": false
-      },
-      "flags": []
-    },
-    {
-      "id": "mx01tw12-27xbh",
-      "file": "mx01tw12-27xbh.json",
-      "title": "Vicenza, Sorzato e Zanella in azzurro per il Torneo di Natale Under 15",
-      "excerpt": "Due talenti del vivaio biancorosso convocati da Cesare Battisti per il raduno di Club Italia a Novarello dal 27 al 29 novembre.",
-      "category": "news",
-      "source": "Vicenzareport",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajF1cW5lUVpkamE5N3ZFQVVLM3FGZEh2QTZqbnowcVM3MnNoQk1LeEktbFVjN2NFb0lJa0J5THNnR2N0TGNmTl8yVm5YdEdiS09FcXhDYmZYODhaRllVQzlkZXlMbnY2WlZ1WEtQX0hKY3ptSjdHZHVPSEZ0RHd0bnhzcEdtQ1FGR3MxSUc1MnhSYkxwdkdxWEY5TFgzZWdTVmdYZA?oc=5",
-      "players": [],
-      "sourceDate": "2026-11-27T12:03:04.000Z",
-      "isDigest": false,
-      "bodyPreview": "Matteo Sorzato e Nicolas Zanella rappresenteranno il Vicenza nella Nazionale Under 15 durante il Torneo di Natale. I due giovani del settore giovanile biancorosso sono stati convocati dal commissario tecnico Cesare Battisti e hanno raggiunto il Centro Sportivo di Novarello per il raduno di Club Italia, l'appuntamento tradizionale che chiude la stagione delle selezioni giovanili azzurre. I ragazzi rimarranno in ritiro",
+      "bodyPreview": "Samuel Wiafe ha giocato una partita solida con il Genoa nella sfida contro Inter (Serie A), chiusa sul 0-4 per i suoi: sconfitta. Il giovane è rimasto in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
       "proposed": {
         "live": false,
         "instagram": false
@@ -264,17 +177,84 @@
       ]
     },
     {
-      "id": "mx01tw1m-psxu9",
-      "file": "mx01tw1m-psxu9.json",
-      "title": "Sorzato e Zanella in azzurro, il Vicenza promuove i suoi baby",
-      "excerpt": "Due prospetti biancorossi convocati dal ct Battisti per il Torneo di Natale con la Nazionale Under 15. Un riconoscimento al lavoro del settore giovanile vicentino.",
-      "category": "news",
-      "source": "Il Giornale di Vicenza",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnZwNFVpMUVXYTFJMUZyVWo3V1JHNEpxTWJPSWZQRG1sM1h0bURreGJVOTZBZWNmUTFuLXdZOUtWUVg0QmVuTEEtWG1QZnQwTDVSRElzNnV5eEdTNHVubHlJcHU1Qms2cUxVb0FXejRCaEVtSmUwOXMzSVZrRjhOb2Z3bC1MSlFHXzZJVnFrdDZ5RFBXTzhYUDVwT2NWSmZpbUk5SHJlRm1kZUhOck1pY0c3VE11cmtDcGQzSV9zd0NKOXN2c2VFSU1wam1vU3ZORUpUMzY1VzM1YkRMbjlQdXJPeG7SAeoBQVVfeXFMUEVkb3ZpTnRod1hCMV8xWjh2dDNFcThObnpSa0tsNVgyd2U4NFVMcV8zWU9nQlZRV0xqR0FnejUyTkpfYlo1RTJPX052TmdQUzRiTHVnekh5SzlUcjh3a01mQmJDR2hnY0VaeWhscGFadmJnSmlrdXp0SUtzUldBbDJjaWstMTFwRkplcnptUzZJNE5hSDc4YXNQUWhIenFYdnpaa3pmNF9XN2NJV0ZVU1J5OW1VN2x2OVRVODZLcW1Jd1lkdWdVcG04aTJ0amdBOEdkVlB2Qm1wSVM2ZWRTU2puY3E1NVRNdWF3?oc=5",
-      "players": [],
-      "sourceDate": "2026-11-27T12:31:10.000Z",
+      "id": "api-2026-11-28-palermo-benevento",
+      "file": "api-2026-11-28-palermo-benevento.json",
+      "title": "Palermo-Benevento 3-0: Vavassori e Cherubini in campo",
+      "excerpt": "Palermo vince 3-0 con Benevento: Vavassori è andato a segno e Cherubini è sceso in campo.",
+      "category": "performance",
+      "source": "Dati partita",
+      "link": "",
+      "players": [
+        "Dominic Vavassori",
+        "Luigi Cherubini"
+      ],
+      "sourceDate": "2026-11-28T20:00:00.000Z",
       "isDigest": false,
-      "bodyPreview": "Matteo Sorzato e Nicolas Zanella raggiungono il centro sportivo di Novarello per il raduno della selezione Under 15, chiamati dal commissario tecnico Enrico Battisti in vista del tradizionale torneo natalizio. La convocazione arriva come culminazione di un percorso di crescita portato avanti dalle giovanili del Vicenza, che vedono riconosciuto il proprio operato attraverso l'inserimento di due calciatori nei ranghi a",
+      "bodyPreview": "Palermo-Benevento (Serie B): 3-0 per Palermo, vittoria. In campo 2 giovani della nostra lista. Dominic Vavassori (Palermo) è andato a segno, rimanendo in campo 88 minuti. Luigi Cherubini (Benevento) è sceso in campo, rimanendo in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "api-2026-11-28-stefano-di-mario",
+      "file": "api-2026-11-28-stefano-di-mario.json",
+      "title": "Di Mario in campo 90': Virtus Entella perde 0-2 con Ascoli",
+      "excerpt": "Stefano Di Mario ha giocato una partita solida contro Ascoli: Virtus Entella ha perso 0-2.",
+      "category": "performance",
+      "source": "Dati partita",
+      "link": "",
+      "players": [
+        "Stefano Di Mario"
+      ],
+      "sourceDate": "2026-11-28T20:00:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Stefano Di Mario ha giocato una partita solida con il Virtus Entella nella sfida contro Ascoli (Serie B), chiusa sul 0-2 per i suoi: sconfitta. Il giovane è rimasto in campo 90 minuti. I dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "doppione",
+          "label": "Notizia molto simile a una già uscita o già in lista"
+        }
+      ]
+    },
+    {
+      "id": "mx1h3eyl-sme1f",
+      "file": "mx1h3eyl-sme1f.json",
+      "title": "Baù salta il debutto azzurro Under15, distorsione al ginocchio",
+      "excerpt": "L'attaccante altopianese, convocato al Torneo di Natale tra i migliori 66 talenti nazionali, non potrà partecipare all'evento per recuperare da un infortunio rimediato in campionato.",
+      "category": "performance",
+      "source": "L'altopiano",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWRIYTQ4Y2Nfb2pPZmU5YTktUEMzUFJrYnFRbl9DcWU4Mkc3Tjg2U0RlbmNRREhua3B2UjM5OU5vTngwNUVGU0hxVU1qQUZkN2J1b1QtOUlCc0oxc2M1NTYzUldmeUJNMU9xTk1hNm5DeExmN0Z1Vnp1VVNQYklEMXF6VDQ0aV96LXNYN0FnUXY3bEZHd25xcHhqX0RkODYwOTRxYmVvdkc2UFBDQ1p1UVF4UWpTSmFnenNBWXNqQlhVRHcyMS1UQ3kycXRxYmtDZkhhSFVpaGE?oc=5",
+      "players": [],
+      "sourceDate": "2026-11-28T06:56:57.000Z",
+      "isDigest": false,
+      "bodyPreview": "Achille Baù non sarà della partita al Torneo di Natale Under15, in programma da qui a pochi giorni a Novarello. L'attaccante, inserito nella selezione dei migliori giovani calciatori italiani della categoria, ha subito una distorsione al ginocchio di primo grado durante il match disputato contro il Venezia lo scorso 8 novembre e dovrà osservare uno stop di tre settimane. La decisione dello staff medico del club è sta",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx1h3emz-c98ie",
+      "file": "mx1h3emz-c98ie.json",
+      "title": "Liberali e Cissè, da Catanzaro a Coverciano in dodici mesi",
+      "excerpt": "Il trequartista del Como racconta la sua ascesa dal prestito in Serie B alla convocazione azzurra, senza rimpianti per l'interesse del Milan estivo. Con Cissè ha condiviso lo spogliatoio giallorosso prima della chiamata della Nazionale.",
+      "category": "news",
+      "source": "MilanPress.it",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RThSVnpVM2pnTGhWWWNqT08tN1hpNzM3b2hqRjVJLTNyV0hNT1NoSU51YzNjRk5QUkVrRFp6Z2QxcVlSTDRxNXBEWkJFR24tWVVlMmNZNEJjT0pZS2tGelpDbzloaXI3WjhpeWFURk9fb2JiZ0E?oc=5",
+      "players": [
+        "Mattia Liberali",
+        "Alphadjo Cissè"
+      ],
+      "sourceDate": "2026-11-28T14:04:49.000Z",
+      "isDigest": false,
+      "bodyPreview": "Mattia Liberali ripercorre un anno straordinario in una recente intervista a SportWeek. Il passaggio dal Milan al Catanzaro in Serie B, seguito dalla convocazione in Nazionale insieme a Cissè, rappresenta una progressione che lo stesso giocatore descrive come quasi surreale: «Sembra passata una vita, invece è solo un anno» racconta il trequartista del Como, sottolineando l'incredulità nel ritrovarsi a Coverciano acca",
       "proposed": {
         "live": true,
         "instagram": false

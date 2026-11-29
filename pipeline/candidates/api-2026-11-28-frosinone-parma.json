@@ -1,0 +1,29 @@
+{
+  "competitions": [],
+  "id": "api-2026-11-28-frosinone-parma",
+  "collectedAt": "2026-11-29T06:46:00.807Z",
+  "title": "Frosinone-Parma 3-0: Palmisani, Calvani e Daffara in campo",
+  "link": "",
+  "source": "Dati partita",
+  "pubDate": "Sat, 28 Nov 2026 20:00:00 GMT",
+  "query": "dati-partita",
+  "players": [
+    "Lorenzo Palmisani",
+    "Gabriele Calvani",
+    "Giovanni Daffara"
+  ],
+  "category": "performance",
+  "score": 6,
+  "status": "pending",
+  "draft": {
+    "title": "Frosinone-Parma 3-0: Palmisani, Calvani e Daffara in campo",
+    "titleEn": "Frosinone 3-0 Parma: Palmisani, Calvani and Daffara in action",
+    "excerpt": "Frosinone vince 3-0 con Parma: Palmisani è sceso in campo, Calvani è sceso in campo e Daffara è sceso in campo.",
+    "excerptEn": "Frosinone won 3-0 against Parma: Palmisani played, Calvani played and Daffara played.",
+    "bodyIt": "Frosinone-Parma (Serie A): 3-0 per Frosinone, vittoria. In campo 3 giovani della nostra lista.\n\nLorenzo Palmisani (Frosinone) è sceso in campo, rimanendo in campo 90 minuti.\n\nGabriele Calvani (Frosinone) è sceso in campo, rimanendo in campo 90 minuti.\n\nGiovanni Daffara (Parma) è sceso in campo, rimanendo in campo 90 minuti.\n\nI dati di gol, assist e minutaggio arrivano dalle statistiche ufficiali della partita.",
+    "bodyEn": "Frosinone vs Parma (Serie A): 3-0 for Frosinone, a win. 3 young players from our list were on the pitch.\n\nLorenzo Palmisani (Frosinone) played, playing 90 minutes.\n\nGabriele Calvani (Frosinone) played, playing 90 minutes.\n\nGiovanni Daffara (Parma) played, playing 90 minutes.\n\nGoals, assists and minutes come from the official match statistics.",
+    "_fromSource": true,
+    "_fromApi": true,
+    "_sourceDate": "2026-11-28T20:00:00.000Z"
+  }
+}
