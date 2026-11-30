@@ -2,6 +2,32 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-11-29",
+      "player": "Destiny Elimoghale",
+      "club": "Juventus Primavera",
+      "opponent": "Verona",
+      "competition": "Primavera",
+      "result": "2-2",
+      "goals": 2,
+      "assists": 0,
+      "note": "Autore di due reti in rapida successione che ribaltano l'inerzia del match",
+      "noteEn": "Scorer of two goals in quick succession that reverse the match momentum",
+      "source": "Juventus News 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEJuUVRaZ0NfNG5mV1BaVGpvREhGRWw0bWtFSExUZkp0bTdPRHpKX1U2bjRVUEM2bHlBUjc1WmREWXBnSHgyZkdXYTVEN0pvelJlbkJhVUpqX0hQRzZYUmdSSVpWZUVOY0ZSZEZWZTliRzZhejRHOUZYdUxpTFpOaXNoeHYxQXZhT1dZUUFUNUk0R0NfeWhQYnd3?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "player": "Riyad Idrissi",
+      "club": "Cagliari",
+      "opponent": "Torino",
+      "competition": "Primavera 1",
+      "result": "0-1",
+      "note": "Tornato in campo da titolare, acquisendo minutaggio nel percorso di rientro dopo il periodo di stop.",
+      "noteEn": "Returned to the field as a starter, gaining playing time in his recovery path after a period of absence.",
+      "source": "https://www.cagliaricalcio-news.it/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGlxTEtWOEVNdEdJcjVaZ2ZycURWZG85eHJESUptUnJwMDZJZW5TNVFPeEl5MUFhWmJOYWRfYkdVVzVBby1QdlBhbnAtT1o1WWJ4LWx4eG81UFVXU290blJ0S1VVbjlrMnVmODVMcFhEN2RKRHBleWNoVldNdjk4N2xBNURwbXpDQkFfR3Q3aFB4UEN4cWNwbmlxUFdiUG9lNHlHYm9CVmJHRGxvbWFULVY2aE4yaHVFYjFMNW1RbkwyNDhZSmdvcEg1N3g?oc=5"
+    },
+    {
       "date": "2026-11-28",
       "player": "Dominic Vavassori",
       "club": "Palermo",
