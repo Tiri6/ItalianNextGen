@@ -1,71 +1,51 @@
 {
   "version": 1,
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T21:29:08.689Z",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T10:08:34.430Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-11-28",
-    "api-2026-11-28-frosinone-parma",
-    "api-2026-11-28-michael-kayode",
-    "mx1h3epg-50cns",
-    "mx1h3eqt-z0yyz",
-    "api-2026-11-28-tommaso-rubino",
-    "api-2026-11-28-torino-lazio",
-    "api-2026-11-28-samuel-wiafe",
-    "api-2026-11-28-palermo-benevento",
-    "api-2026-11-28-stefano-di-mario",
-    "mx1h3eyl-sme1f",
-    "mx1h3emz-c98ie"
+    "taccuino-2026-11-30",
+    "mx2wkb5s-c1odd",
+    "mx2wkbc9-wbxqb",
+    "mx2wkb20-0m3rg",
+    "mx2wkbdo-gki3a",
+    "mx2wkb6x-nyywz",
+    "mx2wkbfa-2sgcz",
+    "mx2wkb30-ge9l0"
   ],
   "items": {
-    "taccuino-2026-11-28": {
+    "taccuino-2026-11-30": {
       "live": true,
       "instagram": true
     },
-    "api-2026-11-28-frosinone-parma": {
-      "live": true,
-      "instagram": true
-    },
-    "api-2026-11-28-michael-kayode": {
-      "live": true,
-      "instagram": true
-    },
-    "mx1h3epg-50cns": {
-      "live": true,
-      "instagram": true
-    },
-    "mx1h3eqt-z0yyz": {
-      "live": true,
-      "instagram": true
-    },
-    "api-2026-11-28-tommaso-rubino": {
+    "mx2wkb5s-c1odd": {
       "live": true,
       "instagram": false
     },
-    "api-2026-11-28-torino-lazio": {
+    "mx2wkbc9-wbxqb": {
       "live": true,
       "instagram": false
     },
-    "api-2026-11-28-samuel-wiafe": {
+    "mx2wkb20-0m3rg": {
+      "live": true,
+      "instagram": false
+    },
+    "mx2wkbdo-gki3a": {
       "live": false,
       "instagram": false
     },
-    "api-2026-11-28-palermo-benevento": {
+    "mx2wkb6x-nyywz": {
       "live": true,
-      "instagram": false
+      "instagram": true
     },
-    "api-2026-11-28-stefano-di-mario": {
+    "mx2wkbfa-2sgcz": {
       "live": false,
       "instagram": false
     },
-    "mx1h3eyl-sme1f": {
+    "mx2wkb30-ge9l0": {
       "live": true,
       "instagram": false
-    },
-    "mx1h3emz-c98ie": {
-      "live": true,
-      "instagram": true
     }
   }
 }
