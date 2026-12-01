@@ -1,5 +1,249 @@
 {
-  "generatedAt": "2026-11-30T10:08:55.440Z",
-  "day": "2026-11-30",
-  "items": []
+  "generatedAt": "2026-12-01T06:47:26.187Z",
+  "day": "2026-12-01",
+  "items": [
+    {
+      "id": "taccuino-2026-12-01",
+      "file": "taccuino-2026-12-01.json",
+      "title": "Taccuino del giorno · 1 dicembre 2026",
+      "excerpt": "Sei pillole dal movimento dei giovani azzurri: da Cagliari a Milano, dalla Serie B alle schermaglie di mercato, il panorama dei talenti italiani continua a muoversi.",
+      "category": "taccuino",
+      "source": "Taccuino da 5 fonti",
+      "link": "",
+      "players": [
+        "Raphael Kofler",
+        "Leonardo Noah Bovio",
+        "David Bonacina",
+        "Emanuele Lulli",
+        "Gabriele Calvani"
+      ],
+      "sourceDate": null,
+      "isDigest": true,
+      "bodyPreview": "**Raphael Kofler** Il trasferimento al Cagliari ha radici profonde: Giulini lo seguiva già da due anni prima di chiudere l'operazione. Un segnale di pazienza e programmazione da parte della società sarda. [fonte](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTEVFOEo4WExfZFhDQjhxOHJCUm5YVEcycWFQRWxrWDNWckN4dTVnVTZEcF9TeUVoM2EycHBSWmlVTUQyOXpzNTYyUXhMZXJjeHdVZTNfZFlUc0xoenE1NmhQZ2xZc01yRWdPNWxQUlRtLThXRklHRnNJcn",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz53j-uz6bd",
+      "file": "mx4bz53j-uz6bd.json",
+      "title": "Perillo decisivo, l'Italia vola agli ottavi del Mondiale U17",
+      "excerpt": "L'attaccante dell'Atalanta firma il raddoppio nella vittoria per 3-0 contro il Tagikistan a Doha. Quattro nerazzurri in campo per gli azzurrini.",
+      "category": "performance",
+      "source": "Atalanta",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOOFlYTldTVEM2V1h0eEs1NXZRZlJzQWJzMm5Dc2ZVTTFUeEl6dmtBVEZPdnBsWW1RVEppWURvVVVybnpUc285WWNJRGNZVlp0M0lYbE45ZXdWVWxLbWhJS3pUWC01NlEtYVZudlo3b0JrQmpMdkowckc4Q3Y?oc=5",
+      "players": [
+        "Diego Perillo"
+      ],
+      "sourceDate": "2026-11-30T15:11:45.000Z",
+      "isDigest": false,
+      "bodyPreview": "Diego Perillo continua a incidere nella corsa della nazionale giovanile italiana ai Mondiali Under 17 in Qatar. L'attaccante nerazzurro ha segnato il 2-0 nella goleada contro il Tagikistan con un preciso colpo di testa su corner, permettendo all'Italia di assicurarsi il passaggio agli ottavi di finale. Francesco Gasparello, suo compagno di club, ha fornito l'assist perfetto dal calcio d'angolo che ha portato al raddo",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz549-p2dft",
+      "file": "mx4bz549-p2dft.json",
+      "title": "Bonacina accende il Torino Primavera: la Serie B bussa alla porta",
+      "excerpt": "L'esterno sinistro diciottenne raccoglie 3 gol e 2 assist in questa stagione. Modena, Padova e Pisa lo seguono, ma i granata puntano su di lui.",
+      "category": "performance",
+      "source": "TUTTOmercatoWEB",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWFVU1lscXdJTlBjVENZSkkwY2JVNDhkZjZIcS0tMDY3cFZ3Yk5MYUY4TWkxY3l5QVFNRTN4c2VyWmN2Z0pJSmtMSExkd1J5Ry1NeWtOQ1pfa3JnQllFalNtNlczWklhLTBtVEtUT1hSazR5UDdPLWJ6UzM2WnpzclFTaExYVlBsU0thS3ZfUnBOOFlxSXZPOWFRdlFtZ0ZkNjdrbFBobWJhd0FlNEdwOQ?oc=5",
+      "players": [
+        "David Bonacina"
+      ],
+      "sourceDate": "2026-11-30T09:56:27.000Z",
+      "isDigest": false,
+      "bodyPreview": "David Bonacina si sta imponendo come uno dei prospetti più interessanti della Primavera granata. L'esterno sinistro classe 2008 ha finora costruito un bilancio di tre reti e due assist, trascinando le partite in cui ha avuto spazio con una continuità che non passa inosservata. In 647 minuti giocati, il diciottenne mantiene una media impressionante: una giocata decisiva ogni 129 minuti, cifra che parla da sola del suo",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz519-ya09r",
+      "file": "mx4bz519-ya09r.json",
+      "title": "Cagliari, Kofler ko al ginocchio: tegola in difesa contro il Milan",
+      "excerpt": "Il difensore rossoblù ha lasciato il campo nel primo tempo a causa di un problema al ginocchio destro. Per il Cagliari si aggrava la situazione in retroguardia, con anche Mina già indisponibile.",
+      "category": "performance",
+      "source": "Calcio Casteddu",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZy1wTWNibHVZR3QtUFJXZGlneTZCeVZoamNDTXNQQU4zSWtfekFXT0xIajFUM2tZWXh3UEMtWHd1a01fN2dhTzB5S0tOa24zZjllUWV3aWRwY1gyeFNOekhkMlowSFpnRTVocDlNUGI4TlZMVkZUMmo5UnFkZmlaSjZob08xU1RYOWNxVFJrRmlsOWlscmUyNnVpR3plTGFiYjkzVw?oc=5",
+      "players": [
+        "Raphael Kofler"
+      ],
+      "sourceDate": "2026-11-30T20:51:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Brutte notizie dall'infermeria del Cagliari. Durante il primo tempo della partita contro il Milan al Domus, Raphael Kofler ha dovuto abbandonare prematuramente il terreno di gioco. Il centrale, schierato titolare dall'allenatore Fabio Pisacane, ha accusato un fastidio al ginocchio destro di cui non è ancora chiara la gravità. La sostituzione è arrivata al 37°: dentro Alessandro Deiola, che ha dovuto ridisegnare l'ass",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz53i-m6x5m",
+      "file": "mx4bz53i-m6x5m.json",
+      "title": "Azzurrini travolgono il Tagikistan e volano agli ottavi",
+      "excerpt": "Tre reti senza replica agli ottavi del Mondiale Under 18 in Qatar. Franceschini: \"Partita mai in bilico, nonostante qualche difficoltà iniziale\".",
+      "category": "performance",
+      "source": "FIGC",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUw1aTM1bUFTUndzQkRSVmQ3VEdpalo5U1JZQm5zTzRzTnBZaFl5NlJJYWZSdVlkeG1CM0diWG9oRHZ1UkVlNGlJa0JlcndVSXJkYTVRQl9PYXBUT0VXMEkxbUxvNnNqYVhreVlKbGotMzJBX0dVMml2ZklBTThXS3BpR1pmSEtHUGM2MkdiTmRvMUVRblViWUFNQWJwZEE0WmFDZXBBaUJJdHVtR3J1TXNLc18wYVF3U3V1WGJwVDY4WGVx?oc=5",
+      "players": [],
+      "sourceDate": "2026-11-30T06:50:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "L'Italia Under 18 prosegue senza battute d'arresto nel torneo mondiale in corso a Doha, eliminando il Tagikistan con un netto 3-0 nei sedicesimi di finale. I gol portano le firme di Davide Rigo al 22', Diego Perillo al 28' e Jacopo Landi al 73', quest'ultimo subentrato nel corso della ripresa. La prestazione ha consentito agli Azzurrini di raggiungere gli ottavi, dove affronteranno il Belgio nella giornata di giovedì",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz53r-cwljp",
+      "file": "mx4bz53r-cwljp.json",
+      "title": "Landi e Perillo, intesa da bambini: l'Italia U17 punta in alto",
+      "excerpt": "L'attaccante della Lazio Primavera ha segnato al Tagikistan e parla del legame speciale con il compagno di reparto. Nel gruppo azzurro respira ottimismo e consapevolezza.",
+      "category": "news",
+      "source": "TUTTOmercatoWEB",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdUQ4RDNlNnE1RXdDR0dBU1ozbkludWhSNml5cFZOa3ZWc2EwbVZEdTlyYWZjVjZrV05JRmhIZEUwUXEzMURIUXRqQUFIdnZzSGpKX3haQlRwMUFyU09TZThJcUJmR0RmSU45UGNxaUhFdV9ickQtT1JJQ0JIT3ptVUVlSm5oSjdwOWdxSzJPekoxY21CR21saFNKeHlsUmdC?oc=5",
+      "players": [
+        "Diego Perillo",
+        "Jacopo Landi"
+      ],
+      "sourceDate": "2026-11-30T22:49:46.000Z",
+      "isDigest": false,
+      "bodyPreview": "Jacopo Landi vive un momento straordinario con la maglia dell'Italia Under 17. L'attaccante della Lazio Primavera ha trovato il gol nella gara contro il Tagikistan e, nel descrivere l'esperienza al mondiale, ha sottolineato l'atmosfera positiva che si è creata nello spogliatoio azzurro. \"Rappresentare il proprio Paese è un'emozione speciale\", ha raccontato, evidenziando come il gruppo sia consapevole delle proprie qu",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz53s-wca0s",
+      "file": "mx4bz53s-wca0s.json",
+      "title": "Landi: «Mondiale U17, uniti e umili. Gattuso mi insegna ogni giorno»",
+      "excerpt": "L'attaccante della Lazio Primavera racconta l'esperienza nel torneo mondiale con l'Italia e il percorso di crescita a Formello sotto la guida del tecnico calabrese.",
+      "category": "news",
+      "source": "La Lazio Siamo Noi",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHFfSjFybzV0OEZsUE4zVGhZaThGZi00XzRJUV93VU0wU2tETFJ5ZklHdUxibldxYldHc01nQ21LdU5JREpDb0w5ekUxU3lMNE5RT0w1aGplSjVmSVRHeU5QOXRWRExZSEJWbWJadVgyc3cyZVpTc2tJaDBGUVdueTJLYUg4YVA1ZFVVQW1NVUV0WkhxcVoxR05GNFNDZHhTc2IwNUlUVHo?oc=5",
+      "players": [
+        "Jacopo Landi"
+      ],
+      "sourceDate": "2026-11-30T15:15:06.000Z",
+      "isDigest": false,
+      "bodyPreview": "Jacopo Landi vive il Mondiale Under 17 con l'intensità di chi sa di rappresentare qualcosa di più grande di sé. L'attaccante della Lazio Primavera, tornato dal torneo con la maglia azzurra, ha trovato il tempo di riflettere su quanto sta accadendo: «Rappresentare il proprio Paese in una competizione così prestigiosa è un'emozione che non si dimentica. Nel gruppo regna coesione e consapevolezza delle nostre capacità, ",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Jacopo Landi) di un'altra notizia in questa lista: «Landi e Perillo, intesa da bambini: l'Italia U17 punta in alto». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
+      "id": "mx4bz50m-c91jy",
+      "file": "mx4bz50m-c91jy.json",
+      "title": "Lucca, Favasuli e Marianucci a tavola a Volla: \"Se segno, torno sempre\"",
+      "excerpt": "Tre azzurri del Napoli hanno approfittato di una pausa per pranzare insieme in un ristorante locale. L'attaccante ha promesso di tornarvi con regolarità se continuerà a fare gol.",
+      "category": "news",
+      "source": "CalcioNapoli24",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclhZWUxUSkhhZGh5OEM4Y3lnTjZDS291Z1lhTWNLam1JeXN5SjFqbG56TTdxeHpfMTc0ZWZWTmhHOEtuTThxekxNQ2pfNm9HR1pxSGVnVVRwcFNFdklVbDhpOEwtcGpjOXpPREpTMDY3Ni1mejR5TGI5czE1M19Ydi14cGJLYWdmcHdlZC1jZk9tR1A4cTZFeEtsWkwxUkU1My1JbU51RktTcXZMaXdPSGhFemlhYzhWdVAyX1B2YjRIUQ?oc=5",
+      "players": [
+        "Luca Marianucci",
+        "Costantino Favasuli"
+      ],
+      "sourceDate": "2026-11-30T14:00:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Dopo la sfida contro il Sassuolo, Lorenzo Lucca, Costantino Favasuli e Luca Marianucci hanno deciso di staccare dalla routine agonistica e concedersi una pausa conviviale. I tre calciatori partenopei si sono presentati al ristorante \"Il Brigante dei Sapori\" a Volla, accolti dallo chef Ilario Tutucci e dal resto dello staff del locale. Disponibili e di buon umore, hanno dedicato tempo alle foto insieme agli ospiti. Du",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz4yl-43ie7",
+      "file": "mx4bz4yl-43ie7.json",
+      "title": "Pisilli in campo per l'UNICEF: i regali ai bambini del Gemelli",
+      "excerpt": "Il centrocampista romanista ha consegnato i kit solidali dell'organizzazione internazionale ai piccoli pazienti ricoverati. L'iniziativa del Regalo sospeso torna a Roma con il supporto di artisti e case editrici.",
+      "category": "news",
+      "source": "Corriere Nazionale",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXNCa180ckhoUUtPa1pZMG5VeC1zRXZybm0tZENuYkFPaklNRFZ0dHlYRk9rVUZxOThoTkc0YlhrNkpkM2xKeXFhU3l0a2M5eGQwYUdTOXhpUXVyd1BtaEU0dWNocFFyTFdtSG9SVHVwaFFsMWZzMk5SMlZKSGVCN21MUzdScmxiaEV1anZPOGh1T08tNnJIanUtUTV1bnI0VFJGSDk1NEpuMFkxRWhSMmVsNmVKUGNxRFVPcEhhX0NfYTk5QXZubmlkaVFNMUg0MnNoeUpn?oc=5",
+      "players": [
+        "Niccolò Pisilli"
+      ],
+      "sourceDate": "2026-11-30T13:51:51.000Z",
+      "isDigest": false,
+      "bodyPreview": "Niccolò Pisilli ha prestato il suo volto alla campagna \"Regalo sospeso\" dell'UNICEF Italia, recandosi presso la Fondazione Policlinico Universitario Agostino Gemelli IRCCS di Roma per consegnare cofanetti speciali ai bambini e alle bambine ricoverati. L'iniziativa, che coinvolge complessivamente 1.500 minori ospiti in strutture ospedaliere e comunità familiari, mira a portare gioia e stimolare la consapevolezza sui d",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz53p-bdu8y",
+      "file": "mx4bz53p-bdu8y.json",
+      "title": "Italia U17 demolisce il Tagikistan 3-0, Azzurrini agli ottavi",
+      "excerpt": "Rigo, Perillo e Landi firmano la goleada nel Mondiale di categoria. Gli Azzurrini non subiscono reti e sfideranno il Belgio per un posto in semifinale.",
+      "category": "news",
+      "source": "365Scores",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDBXY1FzVlNZX2J0SXFvakNVSTB6QmZvZ1VfRWlFcUFXb0VNUEp5TTBPb0p6VzRfQl9PNWRtTlFxNjJHUXFtaVRGb2FQNDRCcXB0cTNfS21xY19LanFRenk3WG4tTExkcE9FR2NSeEZSTXNFMmpuNVpCZEVnSHdwdXhwaFhsbGRUZU43Z2pGQ2tuOXc3UFhtTW9UbFBrazRyTXlJZGl3?oc=5",
+      "players": [],
+      "sourceDate": "2026-11-30T15:38:34.000Z",
+      "isDigest": false,
+      "bodyPreview": "L'Italia Under 17 stacca il biglietto per gli ottavi di finale del Mondiale travolgendo il Tagikistan con un netto 3-0. La partita all'ASPIRE Academy conferma il momento positivo degli Azzurrini, che non concedono spazi agli avversari asiatici e riescono a gestire agevolmente anche un'occasione sciupata dalla parte di Corigliano dal dischetto nella ripresa. I gol arrivano concentrati nella prima frazione: Davide Rigo",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz57i-bewfl",
+      "file": "mx4bz57i-bewfl.json",
+      "title": "Azzurrini travolgono il Tagikistan e volano agli ottavi",
+      "excerpt": "La nazionale Under 18 conquista il passaggio del turno al Mondiale in Qatar con un netto 3-0. Prossimo avversario sarà il Belgio giovedì.",
+      "category": "news",
+      "source": "agenzia giornalistica opinione",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV2JMQ3BxVHR1ZzNkUVZMcll1bW90WlJ2Y3JnTGVJOHNTa2RoVVFJR0g1d013QUFqOUViRlY4U1VnTUFicGU5eVRTMjJGN0o0OXdiZ1E5TElBU04wVnI4MUk1Q0VQUGdPMkMtMFQwU05KX1NHM2RTdHJ0OXlIQ3RzaDZfWWNNOWprTTZuZDVhT3lMcXJMd2R6MlNVeHRxMEd0V1FPRDdMUjBieUJoT2FCMHVQSEVCUjN4d2lBNjhCUU9HNG5qTll4Qm9TS1pCcjRXV0JyWGhCZWlNaDNaeWxYT0ppRzZfclNwdUVscFF5WEVnMVk?oc=5",
+      "players": [],
+      "sourceDate": "2026-11-30T17:05:25.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Nazionale Under 18 prosegue con sicurezza il cammino mondiale in Qatar. Gli Azzurrini hanno superato il Tagikistan per 3-0 nei sedicesimi di finale, conquistando l'accesso agli ottavi di finale e confermando la loro solidità competitiva. La squadra diretta da Daniele Franceschini ha trovato il vantaggio al 22' con Davide Rigo, difensore della Juventus, che ha poi ricevuto il riconoscimento di migliore in campo. Il",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx4bz5a0-5a8xp",
+      "file": "mx4bz5a0-5a8xp.json",
+      "title": "Ghisalberti vola a Belgrado, tripletta di convocazioni per Valle Brembana",
+      "excerpt": "La stella di Zogno classe 2007 strappa il pass per gli Europei di cross Under 20. Con lei anche Bardea e Turrin: tre azzurri dalla stessa società ai Campionati continentali di dicembre.",
+      "category": "news",
+      "source": "La Voce delle Valli",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNnBZLWVxYndxVFdKT3FZTlVURGc5Ui1EeDRERDRPLVltejFEeFE2alNQaGc0eW9VMWU1Z0NDaGNJUTlkaU5qdnpBQS1OV0JFVXoyQVpVRlJwY0kxLUo0cGNXSmduZWRucmQzNXdpN3BPQ1NVX2w1V0ZxMU9kdzRjeHUxUmw1RlNhdDBkMTJYazRCRFNHNDNId3l5bDlpa1dHOGhORzRLdG01elZmVndRa2xjWFFzb3BERjRIZnAxX3Atc0tpSTctRnhUN3NCcU02RXpvN1lOajFYTTFTQjlj?oc=5",
+      "players": [],
+      "sourceDate": "2026-11-30T16:36:52.000Z",
+      "isDigest": false,
+      "bodyPreview": "Martina Ghisalberti centra il quarto gettone in maglia azzurra nel 2026, consolidando una stagione di risultati costanti ai massimi livelli. L'atleta dell'Atletica Valle Brembana conquista il pass per il cross europeo di Belgrado (13 dicembre) anche grazie al secondo posto conquistato nella categoria Juniores alla Carsolina Cross, corsa di selezione nazionale sui 4,5 chilometri campestri. Ma il successo della società",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    }
+  ]
 }

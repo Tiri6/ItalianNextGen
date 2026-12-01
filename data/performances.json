@@ -2,6 +2,18 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-11-30",
+      "player": "Tommaso Vannucchi",
+      "club": "Benevento",
+      "opponent": "Palermo",
+      "competition": "",
+      "result": "0-3",
+      "note": "Ultimo baluardo della difesa, stoppando almeno due occasioni, non può nulla sui tre gol incassati.",
+      "noteEn": "Last defensive bastion, stopping at least two chances, powerless against the three goals conceded.",
+      "source": "Calcio Benevento",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZG9XRURVZDB4WHVpYjMzSFV1Sm9ON3RmZ18xSGZUcmZzQ3BFNDJnMnJlRkxEQS1TeFpyN2lYckxGV0daeTZpMWxLTUdTX01MYlhkTTNzM3BHMWQ1V2hOZHgxOWRkY2xOVjNqRWJBYlNNcHgxdE9ZTWtkOE9ibkxEaHhEbzJXTVZzakE2UFp5OEEtMEVId0xzOWZnZ1p2VlE1MjJFcGFsMkRtTHdq?oc=5"
+    },
+    {
       "date": "2026-11-29",
       "player": "Destiny Elimoghale",
       "club": "Juventus Primavera",
@@ -237,7 +249,8 @@
       "note": "90' in campo.",
       "noteEn": "90 minutes played.",
       "source": "Dati partita",
-      "fromApi": true
+      "fromApi": true,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZG9XRURVZDB4WHVpYjMzSFV1Sm9ON3RmZ18xSGZUcmZzQ3BFNDJnMnJlRkxEQS1TeFpyN2lYckxGV0daeTZpMWxLTUdTX01MYlhkTTNzM3BHMWQ1V2hOZHgxOWRkY2xOVjNqRWJBYlNNcHgxdE9ZTWtkOE9ibkxEaHhEbzJXTVZzakE2UFp5OEEtMEVId0xzOWZnZ1p2VlE1MjJFcGFsMkRtTHdq?oc=5"
     },
     {
       "date": "2026-11-28",
@@ -1477,43 +1490,6 @@
       "noteEn": "Ha giocato dall'inizio nel ruolo di centrale difensivo accanto a Lulli, Chiarodia e Bartesaghi, dimostrando la fiducia del commissario tecnico Baldini.",
       "source": "Torino Granata",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWE52U1ItZ1hRLVVYUnF6ZXBYbk9Jb3oyZGxXSllEUXhobENqaEZPM256RHFrVW9ma3ZueU40Yldwbmd3UWlFbVhQUGNqNDNNQmMtY2NMZmpRNmRXZHBmdTdHcS0yN00zUFB5amVwVElzX0UtLW9oRFJXSnB1TGoyNzNqVl9kVGlCbHVCeHkzTHBleWUzQW5hTV82Tjd3bGlVbWJXbTN4Q2w1OGdSVTJ2ejZWMFl3WEpXa0lRNVoxWEN4NGs3Z1VTeWM3VjFIZw?oc=5"
-    },
-    {
-      "date": "2026-11-16",
-      "player": "Samuel Wiafe",
-      "club": "Genoa",
-      "opponent": "Ucraina",
-      "competition": "Qualificazioni Europei Under 19",
-      "result": "0-1",
-      "minutes": 90,
-      "note": "Ha occupato una posizione di rilievo dall'inizio e ha acceso il gioco sulla destra con un traversone",
-      "noteEn": "He held a prominent position from the start and created play on the right with a cross",
-      "source": "Genoa Oggi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc053RjFwdjlOdUVST0k5b0tLb1RFQXI1Z01mNEdsTG5MRndZZFRxSjZHTEFqMS1PNkhCcmRpQWFMTmY2M3praUZ2SVhGSGE5QkdoYjA2Qi1vMl9VbldPb1JETDRvNHVCdm5aWVd5cG1HWDR3UjIyNU1VaUxrLUtHUHJwT1BvTGV3VDBVSlFoM3JTbkNnS3h5eTVGS0NKZXc?oc=5"
-    },
-    {
-      "date": "2026-11-16",
-      "player": "Niccolò Pisilli",
-      "club": "Roma",
-      "opponent": "Belgio",
-      "competition": "Nazionale",
-      "result": "4-1",
-      "note": "Ha iniziato da titolare sulla trequarti ma non ha lasciato tracce significative nel primo tempo quando è stato sostituito",
-      "noteEn": "Started as a starter on the attacking midfield but left no significant marks in the first half when he was substituted",
-      "source": "TUTTOmercatoWEB",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWlkeFJWeGNmQVJtUU1STk9ORlJmVWZ3LTZ1MndZeVBmcTdJS09EcER6ZFA2VC1LVWlhaTU0S3Q1MENuODFhdmhjNDR3bFdMWUFONE9lRFU3VzNwLUM5OHBoNUVVbndidE9HbmhUMXQtT09fTERiTDNMYTQ0ZnJ3cU5yQUxia1lXNHp3RXhjV21YTDhPMUtfcW5UbnBqdkg3dGZPcEZ2RldHOFRhR2tiUFhSRElscWkzdlB3YVREcmdkYWpDcWNadlIwTnV2aEk?oc=5"
-    },
-    {
-      "date": "2026-11-16",
-      "player": "Emanuele Lulli",
-      "club": "Roma",
-      "opponent": "Belgio",
-      "competition": "Under 21",
-      "result": "4-1",
-      "note": "Partirà titolare secondo l'annuncio del CT Silvio Baldini",
-      "noteEn": "Will start as announced by coach Silvio Baldini",
-      "source": "TUTTOmercatoWEB",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWlkeFJWeGNmQVJtUU1STk9ORlJmVWZ3LTZ1MndZeVBmcTdJS09EcER6ZFA2VC1LVWlhaTU0S3Q1MENuODFhdmhjNDR3bFdMWUFONE9lRFU3VzNwLUM5OHBoNUVVbndidE9HbmhUMXQtT09fTERiTDNMYTQ0ZnJ3cU5yQUxia1lXNHp3RXhjV21YTDhPMUtfcW5UbnBqdkg3dGZPcEZ2RldHOFRhR2tiUFhSRElscWkzdlB3YVREcmdkYWpDcWNadlIwTnV2aEk?oc=5"
     }
   ]
 }
