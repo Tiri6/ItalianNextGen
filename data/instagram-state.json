@@ -880,6 +880,14 @@
         "Emanuele Lulli",
         "Gabriele Calvani"
       ]
+    },
+    "perillo-decisivo-l-italia-vola-agli-ottavi-del-mondiale-u17": {
+      "id": "18014270154004149",
+      "at": "2026-12-01T08:42:05.015Z",
+      "category": "performance",
+      "players": [
+        "Diego Perillo"
+      ]
     }
   },
   "failures": {
@@ -891,5 +899,5 @@
     "taccuino-del-giorno-30-novembre-2026": 1,
     "taccuino-del-giorno-1-dicembre-2026": 1
   },
-  "lastPostAt": "2026-11-27T13:42:11.485Z"
+  "lastPostAt": "2026-12-01T08:42:05.015Z"
 }
