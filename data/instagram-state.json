@@ -907,6 +907,14 @@
         "Lorenzo Venturino",
         "Christian Comotto"
       ]
+    },
+    "palestra-e-chiesa-ai-margini-in-inghilterra-il-ritorno-in-se": {
+      "id": "18112946444189116",
+      "at": "2026-12-02T09:42:11.152Z",
+      "category": "performance",
+      "players": [
+        "Marco Palestra"
+      ]
     }
   },
   "failures": {
@@ -919,5 +927,5 @@
     "taccuino-del-giorno-1-dicembre-2026": 1,
     "taccuino-del-giorno-2-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-01T10:42:10.898Z"
+  "lastPostAt": "2026-12-02T09:42:11.152Z"
 }
