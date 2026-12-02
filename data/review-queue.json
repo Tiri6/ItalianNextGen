@@ -1,5 +1,294 @@
 {
-  "generatedAt": "2026-12-01T08:18:13.281Z",
-  "day": "2026-12-01",
-  "items": []
+  "generatedAt": "2026-12-02T01:14:22.367Z",
+  "day": "2026-12-02",
+  "items": [
+    {
+      "id": "taccuino-2026-12-02",
+      "file": "taccuino-2026-12-02.json",
+      "title": "Taccuino del giorno · 2 dicembre 2026",
+      "excerpt": "Azzurrini protagonisti nei Mondiali giovanili, con gesti di solidarietà nel calcio italiano.",
+      "category": "taccuino",
+      "source": "Taccuino da 5 fonti",
+      "link": "",
+      "players": [
+        "Niccolò Pisilli",
+        "Diego Perillo",
+        "Jeff Ekhator",
+        "Francesco Camarda"
+      ],
+      "sourceDate": null,
+      "isDigest": true,
+      "bodyPreview": "**Niccolò Pisilli** Il romanista torna protagonista al Gemelli con UNICEF Italia per l'iniziativa del Regalo sospeso dedicata ai bambini ricoverati. Un gesto di solidarietà che testimonia l'impegno dei giovani talenti oltre il rettangolo di gioco. [fonte](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXNCa180ckhoUUtPa1pZMG5VeC1zRXZybm0tZENuYkFPaklNRFZ0dHlYRk9rVUZxOThoTkc0YlhrNkpkM2xKeXFhU3l0a2M5eGQwYUdTOXhpUXV",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhocn-eeu76",
+      "file": "mx5fhocn-eeu76.json",
+      "title": "Palestra e Chiesa ai margini in Inghilterra: il ritorno in Serie A è ipotesi concreta",
+      "excerpt": "Il terzino italiano al Chelsea e l'esterno del Liverpool non trovano spazio nei rispettivi club. Per gennaio si ipotizza un mercato di ritorno, anche se con ostacoli diversi per i due calciatori.",
+      "category": "performance",
+      "source": "Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPd2N4bHBmbWctUFVXQjhDNkNHdzV3UTVOMFpxcUlrT3NoUkZsdXM4NWRVbzNwQWxncng0T3h5amtwS0dabzQ4QnZ3UGF1SWVDVkNMZmJ1UHk1TzdUN1owNkkwTE9YOWEya1drZU1nTFBpV1NTY3dqdjdoOWk5QzZickxiSElmaWNQOGFhd29zc2NOM0VYdHhwZEZRNEpuYVE3REhyLUttQlhQcUNwbDVUczRXbFZ5WWR2NzJ3R3dPcV9KLXNLS2dSMjVKdEh6bmpxZVE2RHJEUmNVMG5sRk1zdjk4YXZDRGc0Z2U1T2NLQnBLUzlOX2Q5STFMYXZaTVRlVklUajdBMjN3TkE?oc=5",
+      "players": [
+        "Marco Palestra"
+      ],
+      "sourceDate": "2026-12-01T17:56:03.000Z",
+      "isDigest": false,
+      "bodyPreview": "Marco Palestra e Federico Chiesa rappresentano due storie parallele di difficoltà in Inghilterra. Il terzino bergamasco, dopo una stagione convincente in prestito al Cagliari, era reduce da una telenovela di mercato estiva che lo ha visto conteso tra Inter e Chelsea. I Blues hanno spuntato sulla concorrenza nerazzurra con un'offerta superiore, ma finora l'esperienza londinese si è rivelata deludente. Un infortunio ha",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Marco Palestra) di un'altra notizia in questa lista: «Carnevali rilancia l'italianità: la Juventus caccia talenti azzurri». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
+      "id": "mx5fhod4-cacci",
+      "file": "mx5fhod4-cacci.json",
+      "title": "Serie A, digiuno azzurro nella 13ª giornata: Esposito in prima fila per il riscatto",
+      "excerpt": "Nella tredicesima giornata nessun calciatore italiano ha trovato la rete: un precedente negativo nella storia del campionato. Nel prossimo turno Pio Esposito e Jeff Ekhator sono i favoriti per interrompere il digiuno.",
+      "category": "performance",
+      "source": "Agipronews",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORVBzeW5aTHNDNld4NU9nNHFmVDhJSC00LThGTXR5ejVrNU81Z1RJQ1ZSb0N5NHhfY1VtbW9NNGlfNDhtbm9kcnpkbUFOaUt0V2lHU1lXaUZuYW5McTl1TWE2VU9FeDgtM0gyVDVHUEEtcmdvRC1mYXdkVkNfWklpX0ppck9PUGhUNFRaclc3V3FuaG9UWjFnS2tzbl9wNG1SY3htU3hiYVZQT0ZLNEIzT3lWNk0xYWVYY1pfSWJJZ0ZOcFhESHVmSXZyMldqZkZabC1ieGE0aVAyeGhHY3JtUWo2dFNlWWM4aUdDZ2puVmhPN0ZkRm9wVFNrVmU3d3R3N0FnZkNMb2w?oc=5",
+      "players": [
+        "Francesco Pio Esposito",
+        "Jeff Ekhator",
+        "Sebastiano Esposito"
+      ],
+      "sourceDate": "2026-12-01T10:30:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Un'anomalia storica ha contrassegnato la tredicesima giornata di Serie A: in tutte e dieci le partite disputate, nessun calciatore italiano è riuscito a segnare. I 22 gol della giornata sono stati tutti realizzati da giocatori stranieri, una circostanza mai verificatasi prima nel massimo campionato italiano. Il record precedente risaliva alla stagione 2022-23, quando nel secondo turno solo Domenico Berardi aveva inte",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhog4-6u1jo",
+      "file": "mx5fhog4-6u1jo.json",
+      "title": "Elimoghale accende la Primavera: doppietta lampo contro il Verona",
+      "excerpt": "L'attaccante bianconero firma due gol in cinque minuti nella sfida con l'Hellas. Una prestazione che conferma le sue qualità offensive in un momento dove la Juventus cerca risorse nel proprio vivaio.",
+      "category": "performance",
+      "source": "Tutto Juve",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnlfRGk5d2dXX3Q5blFpZTFVckNYM3owcDRPS1ZidGFVamtOdTBQRlR4NWI0UFhUYndncjB2eUlVOG5iRG80Z056N2pDZFNBUHdtLUNoMC1VcnZySDl5SmJWVVJxdXRtNTdHYVVIU2xtYXlSdnFvNVFEQThSYUFVS0Z5amxFaEo5WkREenh0UDcwS2VGU2pRRy1Zc2VYREtLLUdEY3BWaHhHOGtwNmd1cDRyejVKb3hrZkFydDlGQQ?oc=5",
+      "players": [
+        "Destiny Elimoghale"
+      ],
+      "sourceDate": "2026-12-01T06:45:39.000Z",
+      "isDigest": false,
+      "bodyPreview": "Destiny Elimoghale continua a costruire una crescita convincente nel settore giovanile della Juventus. Nella partita tra Primavera e Hellas Verona, terminata sul 2-2, l'attaccante ha firmato una doppietta che accende ancora i riflettori sulle sue capacità. Al 29° minuto ha sbloccato il match con un'azione personale d'effetto: dribbling secco e conclusione mancina che non ha lasciato scampo al portiere scaligero. Cinq",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoip-ly5wt",
+      "file": "mx5fhoip-ly5wt.json",
+      "title": "Cherubini, il compositore che nessuno conosce",
+      "excerpt": "Al Teatro Goldoni di Livorno un incontro dedicato al capolavoro giovanile del musicista fiorentino. Esperti internazionali illustreranno l'opera ritrovata.",
+      "category": "performance",
+      "source": "Fondazione Teatro Goldoni",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWMxNWtRcDVKc1F3T085Q3M5S2xGWUc3ZkFtdUw5aFpKXzBIaWhnWk41V2JUWHltMXlZUW9mOFk1UkJKY19uUGtGcGY2bTdDZ1l3ZGhfV1MteVhXdWQ5cWh5Z0V1UGVsai1VZkJZN040VVE2dk5XUGpKM2dPOWRBX1F1aE5xVjhOR0RCTnZ0ckF0NEpMeWx6aDJoVUNJaWFC?oc=5",
+      "players": [
+        "Luigi Cherubini"
+      ],
+      "sourceDate": "2026-12-01T14:59:55.000Z",
+      "isDigest": false,
+      "bodyPreview": "Sabato 5 dicembre il Teatro Goldoni di Livorno ospiterà una sessione di approfondimento su L'Adriano in Siria, lavoro giovanile del compositore fiorentino Luigi Cherubini. L'iniziativa, con ingresso libero, rappresenta un'occasione rara per scoprire una partitura riscoperta di recente. Il panel riunisce figure di spicco nel panorama musicologico europeo. Tra i relatori figurano Helen Geyer, professoressa emerita pres",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoge-bzuzy",
+      "file": "mx5fhoge-bzuzy.json",
+      "title": "Rigo, difensore con il gol nel cuore: primo azzurro a Doha indimenticabile",
+      "excerpt": "Il difensore della Juventus ha sbloccato il 3-0 contro il Tagikistan nei sedicesimi del Mondiale Under 17 in Qatar. Un momento che porterà sempre con sé, insieme alla consapevolezza di rappresentare l'Italia nel mondo.",
+      "category": "performance",
+      "source": "FIGC",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGY0VHBOekFMRndreE5mVm1vWjlhWlBaRTlVdnZPbjl6THBOYzVnSW91ZjJvUWVuaGlGUFlSRExTTmFVbmdzbEFVcXBqNWF6cjBKd2ktZmVtR21ad3NONC1TRy1jcTU2cEgyMm5Fc3ZlTjFDaklYSm9LZU9PbXlaNktPVndXLWxYeW5mYnBWcERYNTNwLUVGOVNLNnBJQ0l2Yk9nU3huN0dvNHRfZlVLdS05LXo1enJzLXJHMVNQZ25UWFEzWjFjSWhCTXk?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T08:25:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Ci sono momenti che definiscono una carriera ancor prima che questa cominci davvero. Per Davide Rigo, difensore bianconero, quel momento è arrivato al Campo 4 dell'Aspire Zone di Doha durante i sedicesimi di finale del Mondiale Under 17. Il gol dell'1-0 nella vittoria azzurra per 3-0 contro il Tagikistan non è stata una semplice marcatura: rappresenta il primo gesto tecnico su una scena mondiale, con il peso specific",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoko-tatqj",
+      "file": "mx5fhoko-tatqj.json",
+      "title": "Vietnam letale ai Mondiali U17: il 31% di efficacia è un record",
+      "excerpt": "La nazionale vietnamita Under 17 domina la classifica mondiale per percentuale di gol segnati rispetto ai tiri tentati nella fase a gironi del torneo 2026. L'Italia U17 si ferma al decimo posto con il 20,29%.",
+      "category": "performance",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3ZMelNRaEl5M2FZQTVoYWMycmM1R1Y5dnVTeDF5SWdkd09HeTBnTkFvRGhleHpua1I1QkJSTWRkYmhLZlBNcXJXTEdaWVdSSVJKUUJQWHhTVDRGMGJwN1VRbVFaOXNxWS1TRHZWQ3NGNXAwVE5sb3h4eWRYNUJra0Z3?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T15:50:47.000Z",
+      "isDigest": false,
+      "bodyPreview": "Il Vietnam Under 17 conclude la fase a gironi dei Mondiali 2026 con un dato impressionante: il 31,25% di efficacia nel trasformare i tiri in gol. Una percentuale che nessun'altra nazionale riesce a raggiungere, posizionando la rappresentativa del Sud-est asiatico al vertice di una graduatoria dove figurano formazioni blasonate come la Spagna (28,89%) e il Belgio (27,91%). I vietnamiti hanno capitalizzato cinque reti ",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhocp-i112h",
+      "file": "mx5fhocp-i112h.json",
+      "title": "Carnevali rilancia l'italianità: la Juventus caccia talenti azzurri",
+      "excerpt": "L'amministratore delegato bianconero annuncia una virata di mercato verso profili italiani. Nel mirino Raimondo, Scamacca, Palestra e Leoni.",
+      "category": "news",
+      "source": "Calciomercato",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONlV4N1hMSkRBRE14dmtBNVJYYXVPMElIU3F4NlpzTjMwZEhmby1Hc1pyanNMdDdNbHRhemdmMkVNd3RkZHBxT25PeUE4RmItLUZsSThYZzJHQ2cxVDBpRi1ZdnllU3Fral9UV19MYXlubW9zZTVXQW1TcmtuTE80aEdsNExVdGF6bUpFdDVCd200eGtLSVlWTEYxUS1GY05hamE4dldNNG5NVTVPUE93eG53ajEzLVg5Tnl2U0xkSDhUVnNQZS1oRDR5M21qWThQblRkcnBTelhYbmd6ZldQeUVYQWM4dGh2WW9uZGlkaHZyeU9XRFp5dS1ucHJBb0xGdlRQc3NheWEwQzVGam1zaFhwcTJKZjlIbnVNVmd2V01RbGJfYkwwemdocw?oc=5",
+      "players": [
+        "Marco Palestra",
+        "Giovanni Leoni",
+        "Antonio Raimondo"
+      ],
+      "sourceDate": "2026-12-01T17:04:40.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Juventus intende recuperare quella connessione con il vivaio italiano che per decenni ha caratterizzato il club torinese. Giovanni Carnevali, amministratore delegato bianconero, ha fissato questa linea con chiarezza durante un'intervista al podcast Nuova Impresa del Sole 24 Ore: servono calciatori che restituiscano italianità all'organico. Un richiamo ai tempi in cui la Vecchia Signora era l'ossatura della naziona",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoc4-dgyba",
+      "file": "mx5fhoc4-dgyba.json",
+      "title": "Toni: Pio Esposito riporta in auge il centravanti d'area",
+      "excerpt": "L'ex campione del mondo 2006 elogia il giovane attaccante dell'Inter e critica la moda degli attaccanti che girano per il campo. Per Raimondo alla Juventus i tifosi protesterebbero.",
+      "category": "news",
+      "source": "Calciomercato",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbmVZOXFQVnB0RjVrY1R6UmYyRlZVMk9tWWRzdk9BRWFhcGNUWS1jdzdseDV5Q2c0c04yaElWamdDM1B2enAyeFJlR09uenIyeDhJdDNyYXV4U0FZMGJ1X2hvZWZmVjNZaFVlbWlxV1o3NmZZdGhCTUloUjAwVW5sUHlqY3JrbFR1YUZhMXVGUDc0SUxjNVdkZ3B5b1dvYzlFNzE3TVUyWTBvTldDSHlQQXBwQjhXQjhOSmVVckdyVDlYZTgxTGF2RUttaE1VQXMyZjFQMmpBaHgzZml3NUxjYzJPUmhsV1FtdXZ2UUpndUsxUG80TTFiNDk4cHl4dXpHZWVqYTU0NEw?oc=5",
+      "players": [
+        "Francesco Pio Esposito",
+        "Sebastiano Esposito",
+        "Antonio Raimondo"
+      ],
+      "sourceDate": "2026-12-01T10:47:17.000Z",
+      "isDigest": false,
+      "bodyPreview": "Luca Toni non ha dubbi: il centravanti vero, quello che aspetta l'occasione in area di rigore e colpisce quando conta, non è in via d'estinzione. Anzi, secondo l'ex attaccante della Nazionale campione nel 2006, sta tornando di moda grazie ai giovani talenti che emergono nel nostro calcio. In un'intervista al quotidiano La Repubblica, Toni ha sottolineato come il ruolo del numero 9 continui a essere affascinante propr",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhodt-vfe95",
+      "file": "mx5fhodt-vfe95.json",
+      "title": "Torino, Cacciamani out: Fortini sotto esame prima del mercato",
+      "excerpt": "L'esterno granata si ferma per un'elongazione muscolare. Il tecnico Abate avrà l'occasione di testare le alternative sulla corsia sinistra prima di decidere eventuali mosse di calciomercato.",
+      "category": "news",
+      "source": "DiariodelWeb.it",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWUzdUtMM1NmU1BhRkpiUl9zblBVS2c0dU41aHFLOEZMeEIyVzhnMkNFdW11RVl0MV9WZ2hSYkpiczdRN09ESHR1R0lURTZXUURpNi1XR0JoSV9reXR5OVV2ZVdSd0VuWklqeThRQ29uVjJ2cDJyYnhBQ2xCdER5Um1mb3F5Q25MT1RtTkVPc2YzSmdMWGVPWlNhU3N5eEhiSGlsNWlFN2dKUFI2WEJZOE0zQjR1eUNTZmpGcEljbXREd1p1S0c4?oc=5",
+      "players": [
+        "Niccolò Fortini",
+        "Alessio Cacciamani"
+      ],
+      "sourceDate": "2026-12-01T20:47:15.000Z",
+      "isDigest": false,
+      "bodyPreview": "Alessio Cacciamani non sarà disponibile nel breve periodo. Il Torino ha comunicato un'elongazione al bicipite femorale della coscia sinistra, con prognosi ancora in sospeso in attesa dell'evoluzione clinica. L'infortunio è arrivato durante la partita contro la Lazio, dove il numero 33 era sceso in campo dal primo minuto prima di cedere il posto a Niccolò Fortini nella ripresa. L'assenza di Cacciamani diventa occasion",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoe5-o5dwn",
+      "file": "mx5fhoe5-o5dwn.json",
+      "title": "Napoli, Marianucci e Favasuli a tavola dopo Sassuolo",
+      "excerpt": "I due giovani azzurri insieme a Lucca al ristorante Il Brigante nel capoluogo campano, nel post partita della trasferta emiliana.",
+      "category": "news",
+      "source": "Napoli Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRWlsUkFadzZOYXVVa3duOGtPck5zOHIwcHIyY2MzV3drb1BxUVRxR0Fmem9yWjdHOHl5S01GR2J4aEkxNzdyczNYRkFVNGNBUlNqM0R6TVA1TDZrdHlhbW5MMlhGNXp0MngycGtSZ3BWVmVOa1Y0OUFrbEZMaHM4N2hBSUIyVnRtSGwySXZKZlpWX1JFa1FDbmZzdG9IVVdVMDdXR0hxOTZDSlBFMTJkM3VLUWVXeTdVX3BYamN4R3VickVEU3dyRnlOTWZSNE0zcVJIVXZFMlFDZ3VNWXc?oc=5",
+      "players": [
+        "Luca Marianucci",
+        "Costantino Favasuli"
+      ],
+      "sourceDate": "2026-12-01T14:31:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Momenti di relax per i calciatori del Napoli al termine della sfida disputata sul campo del Sassuolo. Luca Marianucci e Costantino Favasuli, insieme a Lorenzo Lucca, hanno raggiunto il ristorante Il Brigante nella serata che ha seguito il match, concedendosi una pausa dalla routine calcistica. I tre elementi della rosa partenopea sono stati immortalati in foto pubblicate sui social, in un'atmosfera di convivialità lo",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhogt-bhftw",
+      "file": "mx5fhogt-bhftw.json",
+      "title": "Bonacina, l'ala del Torino che sa decidere le partite",
+      "excerpt": "David Bonacina, esterno sinistro classe 2008, è uno dei talenti più promettenti del vivaio granata. Campione d'Italia Under 17, ha già lasciato il segno in Primavera con un gol decisivo nel derby.",
+      "category": "news",
+      "source": "MondoPrimavera",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XU0dYQ3VYdG1jeHdLVmhjc01idi1kb0lhU0xweUFFSnl1Q1pLQ0plM0VkZEtyTXdHa2tGRUJxWlJxVkxzWHRQanpsV1Vsc0NqRjUybTZBRXoxMlk0N1lBV2VyZEQxUk1LMmtRQg?oc=5",
+      "players": [
+        "David Bonacina"
+      ],
+      "sourceDate": "2026-12-01T10:45:59.000Z",
+      "isDigest": false,
+      "bodyPreview": "David Bonacina rappresenta un esempio riuscito della filiera giovanile del Torino. Il classe 2008, nato il 10 gennaio, ha compiuto tutta la trafila nel settore giovanile granata, distinguendosi per fisicità importante e reattività sul breve. Con i suoi 185 centimetri combina altezza e agilità, qualità rare e ricercate nei giovani esterni offensivi italiani. La stagione decisiva della sua crescita è stata la 2024/2025",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoki-x9l7n",
+      "file": "mx5fhoki-x9l7n.json",
+      "title": "Fiki convocato in Nazionale: debutto azzurro all'Europeo di cross",
+      "excerpt": "Il mezzofondista folignate ottiene la prima convocazione con l'Italia U20 per i Campionati Europei a Belgrado. Per il classe 2007 è il coronamento di una stagione positiva.",
+      "category": "news",
+      "source": "ValleUmbraSport",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNy1raGZtTllIT01zZ25XQmc5TmhvNXpKRlhKQVpVNFRyWFBrYWhLOFU0N2hiZVF3V2xOMWpCampEODdJTUdjWGwxUjkwaW9xWFZ1aDk5SVVoZTIzRDdUaVZDeWpaWlZFZjNZaG5ZX2d5aUFGSVdkRzZIVUttejhVSHcyeGxrTFhBdkMwTUNmYlU2dGNtTXFhV1BOaUtITXJTVG1zSG11T1Atd3g5ZU95d0d0ZVpHbEdBSDVqNU84TW9veXhTemc0?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T10:09:30.000Z",
+      "isDigest": false,
+      "bodyPreview": "Omar Fiki vestirà per la prima volta i colori azzurri in occasione dei Campionati Europei di cross, in programma a Belgrado il 13 dicembre. Il mezzofondista dell'Atletica Winner Foligno, da poco in possesso della cittadinanza italiana, è stato convocato nella categoria Under 20. La chiamata in nazionale rappresenta il coronamento di un periodo di forma convincente per il giovane folignate. Poche settimane fa Fiki è s",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhokw-t45zb",
+      "file": "mx5fhokw-t45zb.json",
+      "title": "Nord Italia Under 15, raduno nazionale a Montichiari con 44 convocati",
+      "excerpt": "Quarantaquattro giovani talenti del calcio dilettantistico settentrionale si ritrovano mercoledì per il raduno dell'Area Nord della Rappresentativa Under 15 della Lnd, coordinati da Gabriele Peccati.",
+      "category": "news",
+      "source": "Sprint e Sport",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQjZuSy1qTWRGcHlNNkExZ0hyUE1YTThOM1ZTbnVWUUN2UTZDSm9TT01vZjloZkVLUERmWTdwLWYwY2U2UTFtWG4zZGJBdUc3eTZpX3NjUVNDRGN3a3pFT2x5ZlBhR0lYck5KNHhEdUFxNkxGV05qWUVwMHliZi1FVmZGZmY4RE0xWm9fWENsbGJGQjZVMW1ZeWdDYWRRclhyX19ySkxUclRLUzRENW5BczBYSTcyYmJqVlZtYVBuZDIwZk93c28xTW45Nk9XcUZJQ21iWmFRZ1g5UExjeWlBcld3ckdUME52VlpFa292eTNzSDgtNzhBNGxVTWJRYnNtc3c?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T10:50:03.000Z",
+      "isDigest": false,
+      "bodyPreview": "Mercoledì 2 dicembre a Montichiari, in provincia di Brescia, avrà luogo il raduno territoriale dell'Area Nord della Rappresentativa Nazionale Under 15 della Lega Nazionale Dilettanti. L'evento riunisce quarantaquattro calciatori della classe 2012 provenienti da otto diversi comitati regionali e provinciali del settentrione, una selezione che valorizza il lavoro svolto nei settori giovanili del panorama dilettantistic",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    }
+  ]
 }
