@@ -894,6 +894,19 @@
       "at": "2026-12-01T10:42:10.898Z",
       "category": "news",
       "players": []
+    },
+    "taccuino-del-giorno-2-dicembre-2026": {
+      "id": "17972660018965418",
+      "at": "2026-12-02T09:26:58.997Z",
+      "category": "taccuino",
+      "players": [
+        "Diego Perillo",
+        "Jacopo Landi",
+        "Raphael Kofler",
+        "Dominic Vavassori",
+        "Lorenzo Venturino",
+        "Christian Comotto"
+      ]
     }
   },
   "failures": {
