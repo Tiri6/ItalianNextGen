@@ -1,24 +1,26 @@
 {
-  "generatedAt": "2026-12-02T01:14:22.367Z",
+  "generatedAt": "2026-12-02T06:48:53.591Z",
   "day": "2026-12-02",
   "items": [
     {
       "id": "taccuino-2026-12-02",
       "file": "taccuino-2026-12-02.json",
       "title": "Taccuino del giorno · 2 dicembre 2026",
-      "excerpt": "Azzurrini protagonisti nei Mondiali giovanili, con gesti di solidarietà nel calcio italiano.",
+      "excerpt": "Cinque movimenti tra le categorie giovanili e il calcio professionistico che agitano il mercato italiano. Ecco cosa accade nei radar di Italian Next Gen.",
       "category": "taccuino",
       "source": "Taccuino da 5 fonti",
       "link": "",
       "players": [
-        "Niccolò Pisilli",
         "Diego Perillo",
-        "Jeff Ekhator",
-        "Francesco Camarda"
+        "Jacopo Landi",
+        "Raphael Kofler",
+        "Dominic Vavassori",
+        "Lorenzo Venturino",
+        "Christian Comotto"
       ],
       "sourceDate": null,
       "isDigest": true,
-      "bodyPreview": "**Niccolò Pisilli** Il romanista torna protagonista al Gemelli con UNICEF Italia per l'iniziativa del Regalo sospeso dedicata ai bambini ricoverati. Un gesto di solidarietà che testimonia l'impegno dei giovani talenti oltre il rettangolo di gioco. [fonte](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXNCa180ckhoUUtPa1pZMG5VeC1zRXZybm0tZENuYkFPaklNRFZ0dHlYRk9rVUZxOThoTkc0YlhrNkpkM2xKeXFhU3l0a2M5eGQwYUdTOXhpUXV",
+      "bodyPreview": "**Jacopo Landi** Il talento dell'Under 17 azzurra si dice fiducioso sulle ambizioni della squadra e sottolinea la sintonia già consolidata con Diego Perillo. Un'intesa che potrebbe rivelarsi decisiva nei prossimi impegni. [fonte](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdUQ4RDNlNnE1RXdDR0dBU1ozbkludWhSNml5cFZOa3ZWc2EwbVZEdTlyYWZjVjZrV05JRmhIZEUwUXEzMURIUXRqQUFIdnZzSGpKX3haQlRwMUFyU09TZThJcUJmR0RmSU45UGNxa",
       "proposed": {
         "live": true,
         "instagram": true
@@ -93,6 +95,31 @@
       "flags": []
     },
     {
+      "id": "mx5rg3e5-0vx4f",
+      "file": "mx5rg3e5-0vx4f.json",
+      "title": "Elimoghale accende la Primavera: doppietta lampo contro il Verona",
+      "excerpt": "L'attaccante bianconero firma due gol in cinque minuti nella sfida con l'Hellas. Prestazione che conferma le qualità del giovane talento classe 2009.",
+      "category": "performance",
+      "source": "Tutto Juve",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnlfRGk5d2dXX3Q5blFpZTFVckNYM3owcDRPS1ZidGFVamtOdTBQRlR4NWI0UFhUYndncjB2eUlVOG5iRG80Z056N2pDZFNBUHdtLUNoMC1VcnZySDl5SmJWVVJxdXRtNTdHYVVIU2xtYXlSdnFvNVFEQThSYUFVS0Z5amxFaEo5WkREenh0UDcwS2VGU2pRRy1Zc2VYREtLLUdEY3BWaHhHOGtwNmd1cDRyejVKb3hrZkFydDlGQQ?oc=5",
+      "players": [
+        "Destiny Elimoghale"
+      ],
+      "sourceDate": "2026-12-01T06:45:39.000Z",
+      "isDigest": false,
+      "bodyPreview": "Destiny Elimoghale continua a brillare nel settore giovanile della Juventus. L'attaccante si è distinto nella sfida tra i bianconeri e l'Hellas Verona, terminata 2-2, firmando una doppietta in soli cinque minuti che rappresenta un ulteriore segnale delle sue potenzialità offensiva. Al 29° minuto Elimoghale ha sbloccato il match con un'azione personale: dopo aver superato il marcatore, ha concluso con il sinistro trov",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Destiny Elimoghale) di un'altra notizia in questa lista: «Elimoghale accende la Primavera: doppietta lampo contro il Verona». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
       "id": "mx5fhoip-ly5wt",
       "file": "mx5fhoip-ly5wt.json",
       "title": "Cherubini, il compositore che nessuno conosce",
@@ -149,6 +176,42 @@
       "flags": []
     },
     {
+      "id": "mx5rg3ef-orz0y",
+      "file": "mx5rg3ef-orz0y.json",
+      "title": "Rigo, difensore bianconero, sblocca l'Italia Under 18 ai Mondiali di Doha",
+      "excerpt": "Il difensore torinese ha segnato nel successo azzurro per 3-0 contro il Tagikistan nei sedicesimi. Un'emozione indimenticabile per il classe 2009, cresciuto nel vivaio bianconero.",
+      "category": "performance",
+      "source": "FIGC",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGY0VHBOekFMRndreE5mVm1vWjlhWlBaRTlVdnZPbjl6THBOYzVnSW91ZjJvUWVuaGlGUFlSRExTTmFVbmdzbEFVcXBqNWF6cjBKd2ktZmVtR21ad3NONC1TRy1jcTU2cEgyMm5Fc3ZlTjFDaklYSm9LZU9PbXlaNktPVndXLWxYeW5mYnBWcERYNTNwLUVGOVNLNnBJQ0l2Yk9nU3huN0dvNHRfZlVLdS05LXo1enJzLXJHMVNQZ25UWFEzWjFjSWhCTXk?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T08:25:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Davide Rigo non dimenticherà mai il Campo 4 dell'Aspire Zone di Doha. È lì che il difensore della Juventus ha firmato la sua prima rete in maglia azzurra, spianando la strada alla Nazionale Under 18 nel successo per 3-0 contro il Tagikistan nei sedicesimi di finale del Mondiale qatariota. Un gol dal peso specifico notevole, arrivato nella gara più delicata della competizione per gli Azzurrini di Daniele Franceschini,",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5rg3it-lch8i",
+      "file": "mx5rg3it-lch8i.json",
+      "title": "Vietnam U17, la macchina da gol ai Mondiali: Italia fuori dalla top 10",
+      "excerpt": "Nella Coppa del Mondo Under 17 del 2026, la rappresentativa vietnamita guida la classifica mondiale di efficienza realizzativa con il 31,25%. L'Italia Under 17 si ferma al ventesimo posto con il 20,29%.",
+      "category": "performance",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3ZMelNRaEl5M2FZQTVoYWMycmM1R1Y5dnVTeDF5SWdkd09HeTBnTkFvRGhleHpua1I1QkJSTWRkYmhLZlBNcXJXTEdaWVdSSVJKUUJQWHhTVDRGMGJwN1VRbVFaOXNxWS1TRHZWQ3NGNXAwVE5sb3h4eWRYNUJra0Z3?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-01T15:50:47.000Z",
+      "isDigest": false,
+      "bodyPreview": "La nazionale vietnamita Under 17 ha impressionato ai Mondiali del 2026 per la straordinaria precisione nel concretizzare le proprie occasioni. Con una percentuale di conversione del 31,25% nella fase a gironi, i ragazzi del Sud-est asiatico si sono piazzati al vertice delle classifiche mondiali di efficienza offensiva. Dietro di loro la Spagna (28,89%) e il Belgio (27,91%), mentre la rappresentativa italiana non è ri",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
       "id": "mx5fhocp-i112h",
       "file": "mx5fhocp-i112h.json",
       "title": "Carnevali rilancia l'italianità: la Juventus caccia talenti azzurri",
@@ -169,6 +232,33 @@
         "instagram": false
       },
       "flags": []
+    },
+    {
+      "id": "mx5rg3ax-7hauw",
+      "file": "mx5rg3ax-7hauw.json",
+      "title": "Carnevali rilancia il progetto italiano: ecco chi la Juve insegue",
+      "excerpt": "L'amministratore delegato bianconero traccia una linea chiara: servono giocatori di carattere e italianità. Nel mirino Raimondo, Scamacca, Palestra e Leoni.",
+      "category": "news",
+      "source": "Calciomercato",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONlV4N1hMSkRBRE14dmtBNVJYYXVPMElIU3F4NlpzTjMwZEhmby1Hc1pyanNMdDdNbHRhemdmMkVNd3RkZHBxT25PeUE4RmItLUZsSThYZzJHQ2cxVDBpRi1ZdnllU3Fral9UV19MYXlubW9zZTVXQW1TcmtuTE80aEdsNExVdGF6bUpFdDVCd200eGtLSVlWTEYxUS1GY05hamE4dldNNG5NVTVPUE93eG53ajEzLVg5Tnl2U0xkSDhUVnNQZS1oRDR5M21qWThQblRkcnBTelhYbmd6ZldQeUVYQWM4dGh2WW9uZGlkaHZyeU9XRFp5dS1ucHJBb0xGdlRQc3NheWEwQzVGam1zaFhwcTJKZjlIbnVNVmd2V01RbGJfYkwwemdocw?oc=5",
+      "players": [
+        "Marco Palestra",
+        "Giovanni Leoni",
+        "Antonio Raimondo"
+      ],
+      "sourceDate": "2026-12-01T17:04:40.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Juventus riscopre le sue radici. Giovanni Carnevali ha lanciato un messaggio deciso sulla strategia futura dei bianconeri: recuperare quell'italianità che ha caratterizzato i grandi progetti della storia azzurra. In un'intervista al podcast Nuova Impresa del Sole 24 Ore, l'amministratore delegato ha sottolineato come l'obiettivo primario del mercato sarà inserire \"qualche ragazzo italiano\" capace di riportare cara",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Marco Palestra, Giovanni Leoni, Antonio Raimondo) di un'altra notizia in questa lista: «Carnevali rilancia l'italianità: la Juventus caccia talenti azzurri». Ne esce una sola al giorno."
+        }
+      ]
     },
     {
       "id": "mx5fhoc4-dgyba",
@@ -214,6 +304,72 @@
       "flags": []
     },
     {
+      "id": "mx5fhoet-lktn8",
+      "file": "mx5fhoet-lktn8.json",
+      "title": "Comotto, il Milan riflette: il Genoa bussa a gennaio",
+      "excerpt": "Secondo Matteo Moretto, il centrocampista rossonero non ha ancora un futuro definito. Il club crede nelle sue qualità, ma valuta con attenzione il percorso migliore. Nel frattempo la Serie A si muove.",
+      "category": "news",
+      "source": "Radio Rossonera",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazd0S2o1V3czUVA0YlB0VTJhYVlHVGRBNkhreGkzWjNrZXpQZDA3YW9ZRU1SYVprVnpDYUZwbWZSRnlUOFl1QUp0VzhkU3ZMeVJDbmVuaHMwQ2lXR1VBUXczNFZiTVFwTG1QTXgxb0JiMUUzczhyTmdXb0FFTlVOQ29DNDNHY3NwNzJWTkhVYlFiejdaNzd2Z19meEZWWUR5MmtpMW5vU1JsZmVuOGZjbk8wZVJPWldtRlF6X25kSUczQnNoRjFqNFYzY0pjRkk?oc=5",
+      "players": [
+        "Christian Comotto"
+      ],
+      "sourceDate": "2026-12-01T16:00:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Christian Comotto rimane al centro dei ragionamenti del Milan per il prossimo mercato invernale. Matteo Moretto ha fatto il punto sulla situazione del centrocampista classe 2008, spiegando che la dirigenza rossonera, pur nutrendo grande fiducia nel potenziale del ragazzo, non ha ancora preso decisioni definitive sul suo futuro. Quando chiamato in causa, Comotto ha dimostrato personalità e qualità tecniche all'altezza",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoh8-ze4ub",
+      "file": "mx5fhoh8-ze4ub.json",
+      "title": "Alessandro Romano e il libro sui 25 anni di McDonald's in Granda",
+      "excerpt": "A Mondovì è stato presentato il volume di Alessandro Romano, amministratore delegato di Euro1, che ripercorre due decenni e mezzo di storia imprenditoriale tra sfide e crescita occupazionale nel territorio cuneese.",
+      "category": "news",
+      "source": "Cuneo24",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX254WWljZHEtWUNpQUxyTllvczlwc05PLWJVaUpSQzVha2k4SXQySERKOG1NT21rNGY2SVpCRzlybDh6SGlFbmVubmx5MG1TcFJTQW94WGhXSWcyb2RDTWFEVEY2eElEdm9kMVplM0NzeWlFTjFLZEZTTVp3c0JxTWN6b2J0dWUyNHY3a2J4YlBPbVNvZGhNbGNlbDZEaWZ5VjdjUkY2azBSMjN2Z2tTSHNvVW83ZHNPZk0tUU5JYWdnTk1saDd5Y2MtNWFZRjJPNUNyenhNT0RrTEZfeHc?oc=5",
+      "players": [
+        "Alessandro Romano"
+      ],
+      "sourceDate": "2026-12-01T07:48:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "La presentazione del libro «#ciparliconMc» si è tenuta a Mondovì con il patrocinio dell'amministrazione comunale, trasformandosi in un momento di riflessione su occupazione giovanile e futuro professionale nel territorio. Alessandro Romano, che guida Euro1 (società licenziataria di McDonald's in provincia di Cuneo), ha raccontato il percorso della realtà imprenditoriale a partire dalla prima apertura nella città di C",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5rg3bw-hcggb",
+      "file": "mx5rg3bw-hcggb.json",
+      "title": "Torino, l'infortunio di Cacciamani apre il banco su Fortini",
+      "excerpt": "L'esterno granata si ferma per un'elongazione. Mister Abate avrà occasione di testare l'alternativa sulla corsia sinistra prima di intervenire sul mercato.",
+      "category": "news",
+      "source": "DiariodelWeb.it",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWUzdUtMM1NmU1BhRkpiUl9zblBVS2c0dU41aHFLOEZMeEIyVzhnMkNFdW11RVl0MV9WZ2hSYkpiczdRN09ESHR1R0lURTZXUURpNi1XR0JoSV9reXR5OVV2ZVdSd0VuWklqeThRQ29uVjJ2cDJyYnhBQ2xCdER5Um1mb3F5Q25MT1RtTkVPc2YzSmdMWGVPWlNhU3N5eEhiSGlsNWlFN2dKUFI2WEJZOE0zQjR1eUNTZmpGcEljbXREd1p1S0c4?oc=5",
+      "players": [
+        "Niccolò Fortini",
+        "Alessio Cacciamani"
+      ],
+      "sourceDate": "2026-12-01T20:47:15.000Z",
+      "isDigest": false,
+      "bodyPreview": "Un problema muscolare costringe Alessio Cacciamani a fermarsi. Il Torino ha ufficializzato un'elongazione al bicipite femorale della coscia sinistra, con prognosi ancora da definire in base all'evoluzione della situazione. Il calciatore aveva affrontato la sfida contro la Lazio dal primo minuto, prima di lasciare il campo a Niccolò Fortini nella ripresa. L'infortunio accende i riflettori non tanto sul nome dello stop",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Niccolò Fortini, Alessio Cacciamani) di un'altra notizia in questa lista: «Torino, Cacciamani out: Fortini sotto esame prima del mercato». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
       "id": "mx5fhoe5-o5dwn",
       "file": "mx5fhoe5-o5dwn.json",
       "title": "Napoli, Marianucci e Favasuli a tavola dopo Sassuolo",
@@ -248,6 +404,66 @@
       "sourceDate": "2026-12-01T10:45:59.000Z",
       "isDigest": false,
       "bodyPreview": "David Bonacina rappresenta un esempio riuscito della filiera giovanile del Torino. Il classe 2008, nato il 10 gennaio, ha compiuto tutta la trafila nel settore giovanile granata, distinguendosi per fisicità importante e reattività sul breve. Con i suoi 185 centimetri combina altezza e agilità, qualità rare e ricercate nei giovani esterni offensivi italiani. La stagione decisiva della sua crescita è stata la 2024/2025",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhofm-pjtnx",
+      "file": "mx5fhofm-pjtnx.json",
+      "title": "Vavassori non si ferma: quinta rete casalinga di fila per il talento del Palermo",
+      "excerpt": "Il classe 2005 rosanero segna ancora al Ferraris e raggiunge il miglior filotto realizzativo casalingo della Serie B in questa stagione. Palermo e Modena vincono rispettivamente 3-0 contro Benevento e Padova, mantenendo invariato il distacco in vetta.",
+      "category": "news",
+      "source": "Lega Serie B",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ21TdTc3bVEza2JzdmUwaXdxOE53RmxYTEdvdU54SUVualpnTWo0RGQ2LUdEazR4RUZKNENOYjZUTmk3c1BHY2JXTGhabHZXd3Bid1J1Tm5HVzZLQkxPT1d2a0RadzFLMzBiTGhHNFVxTGtOV3RwcmNUcjFzMF9fTjZfaFh6ZG5ra0N0QQ?oc=5",
+      "players": [
+        "Dominic Vavassori"
+      ],
+      "sourceDate": "2026-12-01T09:07:52.000Z",
+      "isDigest": false,
+      "bodyPreview": "Continua a brillare Dominic Vavassori nella stagione della Serie B. L'attaccante rosanero ha trovato la rete per la quinta partita casalinga consecutiva, spingendo il Palermo al successo per 3-0 contro il Benevento. Con questa marcatura, arrivata al 40' del primo tempo, il giovane classe 2005 ha consolidato una striscia realizzativa tra le mura amiche senza uguali nel campionato cadetto in corso: nessun altro giocato",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhofq-5zzgj",
+      "file": "mx5fhofq-5zzgj.json",
+      "title": "Rubino alla Carrarese: crescita continua con il nuovo corso di Pagliuca",
+      "excerpt": "Il centrocampista della Carrarese racconta i progressi personali e collettivi dopo l'arrivo dell'allenatore. Focus sulla maturità e sulla preparazione della sfida di Cesena.",
+      "category": "news",
+      "source": "Pianeta Serie B",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnVLam42LTctMV9BeU5LSC1UT01hSDlfRzhqWEVJOUZ1cDJzdlAtTG1kMjJnamZGM2IxQVdnTExqaFZrZlVCdTNua2tlcHB5Q0g4Vkx5dEJfa2E5dEdLa2J0eUYzZWI2WnRyZUxJRmRYSVkxbXN1OTh1YTMtYlBxRTBNdGhtaG51RlN3dEJWaEZRaF9QMG0yeHVxcw?oc=5",
+      "players": [
+        "Tommaso Rubino"
+      ],
+      "sourceDate": "2026-12-01T22:26:06.000Z",
+      "isDigest": false,
+      "bodyPreview": "Tommaso Rubino traccia un bilancio positivo della sua esperienza in Toscana. L'ambiente di Carrara sta incidendo sul suo sviluppo sia come calciatore che come persona, in un momento in cui il club sta trovando una certa regolarità nei risultati e nella prestazione. L'innesto di Pagliuca in panchina ha rappresentato un punto di svolta netto per l'intera squadra. L'allenatore ha portato chiarezza tattica e un approccio",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx5fhoga-xewmd",
+      "file": "mx5fhoga-xewmd.json",
+      "title": "Arbitri in aula a Vibo Valentia: lezione di lettura del gioco",
+      "excerpt": "Marcello Ambrosino, responsabile della Commissione Osservatori Nazionale, ha condotto una sessione formativa con gli associati calabresi sulla preparazione della gara e l'anticipazione delle criticità.",
+      "category": "news",
+      "source": "A.I.A Figc",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2JyQjV2M3RjV1J4TEtMQTZoNlFKQWFtdE1FOUN3ZkxmcTdNeUtudllMSmw0cmZtZmJYdnRRMnN6S2wwMXZGdDMyY3RyTFpWLXp3V00zTnQ5ai1uQ1VuMzZJdWFGWlZhaGw1ZmZEaG0xaURhWFpEZXpWdVQ1V2VtNWpfZ09tS014T1FhVVF3bm1MX3lSek5xbFJqd3hOT1l6OGlhNTF5VWhEZGZlVWxQcVplbGpiVVVKT0NNY0RpczhTOUhyRzRyZDEzQmxqOXBKMEpBT3IzS1lxdENf?oc=5",
+      "players": [
+        "Giuseppe Ambrosino"
+      ],
+      "sourceDate": "2026-12-01T16:13:10.000Z",
+      "isDigest": false,
+      "bodyPreview": "La sezione arbitrale di Vibo Valentia ha ospitato il 27 novembre Marcello Ambrosino per un incontro formativo nella sala consiliare della provincia. L'appuntamento ha attirato una partecipazione significativa, con arbitri provenienti da diverse realtà calabresi, a conferma dell'interesse verso il tema affrontato. Il presidente sezionale Nazzareno Manco ha aperto i lavori accogliendo nuovamente l'ospite, già presente ",
       "proposed": {
         "live": true,
         "instagram": false

@@ -12,5 +12,15 @@
   ],
   "category": "news",
   "score": 4,
-  "status": "pending"
+  "status": "pending",
+  "draft": {
+    "title": "Alessandro Romano e il libro sui 25 anni di McDonald's in Granda",
+    "titleEn": "Alessandro Romano's Book Chronicles 25 Years of McDonald's in Cuneo Province",
+    "excerpt": "A Mondovì è stato presentato il volume di Alessandro Romano, amministratore delegato di Euro1, che ripercorre due decenni e mezzo di storia imprenditoriale tra sfide e crescita occupazionale nel territorio cuneese.",
+    "excerptEn": "In Mondovì, Alessandro Romano's book was presented, tracing 25 years of entrepreneurial history with challenges and job growth across Cuneo province.",
+    "bodyIt": "La presentazione del libro «#ciparliconMc» si è tenuta a Mondovì con il patrocinio dell'amministrazione comunale, trasformandosi in un momento di riflessione su occupazione giovanile e futuro professionale nel territorio. Alessandro Romano, che guida Euro1 (società licenziataria di McDonald's in provincia di Cuneo), ha raccontato il percorso della realtà imprenditoriale a partire dalla prima apertura nella città di Cuneo, tracciando un bilancio che oggi conta sei strutture attive e 270 dipendenti complessivi.\n\nIl volume arricchisce le pagine con le testimonianze dirette di collaboratori storici dell'azienda: Giovanna Ghigo e Andrea Vivian hanno condiviso esperienze maturate oltre i 23 anni di servizio. La sede monregalese, rinnovata di recente, ha visto aumentare il proprio organico da 15 a 45 persone dal 2013 a oggi. Durante l'incontro sono stati affrontati anche i legami costruiti con le comunità locali attraverso iniziative di solidarietà e il sostegno alle associazioni del territorio.\n\nRomano ha sottolineato l'importanza della curiosità e della determinazione dei giovani presenti, rappresentati dal Circolo delle Idee e dal presidente Beatrice Perrone, definendole il fondamento di scelte consapevoli per un avvenire concreto nel territorio.",
+    "bodyEn": "The presentation of the book «#ciparliconMc» took place in Mondovì with the backing of the local administration, becoming a moment of reflection on youth employment and professional prospects in the region. Alessandro Romano, who leads Euro1 (the McDonald's franchise operator in Cuneo province), recounted the company's journey from its first opening in Cuneo, presenting a balance sheet that now includes six facilities and 270 employees overall.\n\nThe volume is enriched by direct testimonies from long-serving collaborators: Giovanna Ghigo and Andrea Vivian shared experiences built over 23 years of service. The Mondovì location, recently renovated, has grown its workforce from 15 to 45 people since its 2013 opening. The gathering also addressed ties built with local communities through solidarity initiatives and support for territorial associations.\n\nRomano emphasized the importance of curiosity and determination among young people present, represented by the Circolo delle Idee and president Beatrice Perrone, calling them the foundation for conscious choices toward a concrete future in the region.",
+    "_fromSource": true,
+    "_sourceDate": "2026-12-01T07:48:34.000Z"
+  }
 }
