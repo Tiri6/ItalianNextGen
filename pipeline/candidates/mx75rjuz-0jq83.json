@@ -16,12 +16,13 @@
   "status": "pending",
   "draft": {
     "title": "Azzurrini agli ottavi dei Mondiali U17, prossimo avversario il Belgio",
-    "titleEn": "Italy U17 advance to World Cup knockout stage, face Belgium",
-    "excerpt": "La nazionale italiana Under 17 conquista il passaggio alla fase a eliminazione diretta della rassegna mondiale. Prossimo impegno contro i belgi.",
-    "excerptEn": "Italy's Under 17 side secures progression to the knockout rounds at the World Cup. Belgium awaits in the round of 16.",
-    "bodyIt": "Gli Azzurrini hanno raggiunto gli ottavi di finale dei Mondiali Under 17. Dopo la fase a gironi, la squadra italiana si prepara ora a sfidare il Belgio nel turno successivo della competizione mondiale.\n\nL'appuntamento rappresenta un banco di prova significativo per i giovani talenti azzurri, che proseguono il loro percorso nella rassegna internazionale affrontando una compagine belga che ha anch'essa superato la prima fase della kermesse.\n\n(Bozza dal solo titolo: verificare i dettagli sulla fonte.)",
-    "bodyEn": "Italy's U17 squad has earned a place in the round of 16 at the Under 17 World Cup. Following the group stage, the Italian team now prepares to face Belgium in the knockout phase of the global tournament.\n\nThe fixture marks an important test for young Italian prospects as they continue their journey in the international competition against a Belgian side that has likewise advanced from the opening stage.\n\n(Draft from title only: verify details on source.)",
+    "titleEn": "Italy U17 Advance to World Cup Round of 16, Belgium Await",
+    "excerpt": "La nazionale italiana under 17 ha superato la fase a gironi dei Mondiali e affronterà il Belgio negli ottavi di finale.",
+    "excerptEn": "Italy's U17 side has progressed through the World Cup group stage and will face Belgium in the knockout round.",
+    "bodyIt": "La rappresentativa azzurrina under 17 ha conquistato il passaggio agli ottavi di finale dei Mondiali della categoria. L'Italia dovrà ora vedersela con il Belgio nel prossimo turno della competizione.\n\nUn traguardo che consolida il percorso della squadra giovanile nel torneo internazionale, con l'appuntamento contro i belgi che rappresenta il primo banco di prova della fase eliminatoria.\n\n(Bozza dal solo titolo: verificare i dettagli sulla fonte.)",
+    "bodyEn": "Italy's U17 national team has secured passage to the knockout stage of the World Cup for the age group. The Azzurrini will now face Belgium in the round of 16.\n\nThe achievement marks a solid progression through the tournament's group phase, with the encounter against the Belgian side set to test the squad in the elimination rounds.\n\n(Draft from title only: verify details on the source.)",
     "_fromSource": false,
-    "_sourceDate": null
+    "_sourceDate": null,
+    "_retried": true
   }
 }

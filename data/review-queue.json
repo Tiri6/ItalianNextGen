@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-03T06:16:52.274Z",
+  "generatedAt": "2026-12-03T06:47:38.964Z",
   "day": "2026-12-03",
   "items": [
     {
       "id": "taccuino-2026-12-03",
       "file": "taccuino-2026-12-03.json",
       "title": "Taccuino del giorno · 3 dicembre 2026",
-      "excerpt": "Cinque spunti dal movimento calcistico italiano tra Serie B, arbitraggio e prospettive dei giovani talenti.",
+      "excerpt": "Cinque notizie che agitano il mercato italiano: infortuni che rimodellano strategie, giovani che attirano i big e sfide che si avvicinano.",
       "category": "taccuino",
       "source": "Taccuino da 5 fonti",
       "link": "",
       "players": [
-        "Tommaso Rubino",
-        "David Bonacina",
+        "Antonio Vergara",
+        "Gabriele Calvani",
+        "Samuele Inacio",
         "Giovanni Fabbian",
         "Niccolò Fortini",
-        "Alessio Cacciamani",
-        "Lorenzo Venturino"
+        "Alessio Cacciamani"
       ],
       "sourceDate": null,
       "isDigest": true,
-      "bodyPreview": "**Tommaso Rubino** Il centrocampista della Carrarese esalta la crescita personale sotto la guida di Pagliuca, sottolineando come il tecnico abbia modificato l'approccio di lavoro della squadra. Un segnale positivo per il proseguimento della stagione in Serie B. [fonte](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnVLam42LTctMV9BeU5LSC1UT01hSDlfRzhqWEVJOUZ1cDJzdlAtTG1kMjJnamZGM2IxQVdnTExqaFZrZlVCdTNua2tlcHB5Q",
+      "bodyPreview": "**Antonio Vergara** L'infortunio del difensore del Napoli stravolge i piani sul mercato azzurro per la finestra di gennaio, costringendo la società a valutare interventi difensivi in tempi brevi. [fonte](https://news.google.com/rss/articles/CBMixwFBVV95cUxQa0lVR0NwajU4MzZVSFl1TE90aFdzeV9PRjJ3SklNVDZ0cjBINFVIcWxYdEtkb3hfR1VOcEp0cy1nZnZTZklSMDMzYld1TEkxRzdpdktqWWdCekFQTXp6bHpFbGM5Ri1SbEQwenlZUEE1Y3RtWl9pYTFDdWdVZmwyZDc",
       "proposed": {
         "live": true,
         "instagram": true
@@ -74,6 +74,31 @@
       "flags": []
     },
     {
+      "id": "mx76wmaj-wdrke",
+      "file": "mx76wmaj-wdrke.json",
+      "title": "Under 20, l'Italia espugna Abano: Coletta decide contro la Svizzera",
+      "excerpt": "Gli azzurrini si impongono 1-0 nell'Elite League grazie al gol nel finale di Coletta. Circa mille spettatori allo stadio di Monteortone.",
+      "category": "performance",
+      "source": "La Piazza Web",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmNPOGh2VHk2WVFqSWhsZ0FnbFZ6M3BmZ0xhdHBEMEt4MjdVSDJCLVlraUt5UUstNHBuaWpDRmV5S2NBNC1OSkxIbUZsWmxIbHJOMV9oQlhrQlJUTWw2ekc2UU9rT1JjZktiRm03QVJLejVIRFlSdFlqTWRzeEdpVmRqQmlobVZYX293akhEMnhwLVd5eGxFVXRBZDBaVnZhU3ZEM3ZTR3dxOTJHQXVuZ0dJXzhxdTNSeG5wbE8zYWZ6Y1dDWksxX3BIY0NXejJHRlE?oc=5",
+      "players": [
+        "Federico Coletta"
+      ],
+      "sourceDate": "2026-12-02T10:11:43.000Z",
+      "isDigest": false,
+      "bodyPreview": "L'Italia Under 20 ha conquistato tre punti importanti nella competizione Elite League superando la Svizzera con il risultato di 1-0. La partita si è disputata allo stadio di Monteortone di Abano Terme, dove circa mille spettatori hanno assistito alla sfida. A decidere l'incontro è stata la rete di Coletta, arrivata nel finale della gara. Abano Terme ha ospitato nuovamente una sfida di rilievo internazionale, conferma",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Federico Coletta) di un'altra notizia in questa lista: «Under 20, l'Italia espugna Abano con Coletta: 1-0 alla Svizzera». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
       "id": "mx75rjq8-bv2ic",
       "file": "mx75rjq8-bv2ic.json",
       "title": "Sporting Lisbona cerca il sostituto: Inacio verso l'addio a gennaio",
@@ -87,6 +112,26 @@
       "sourceDate": "2026-12-02T11:59:29.000Z",
       "isDigest": false,
       "bodyPreview": "Secondo quanto riportato dalla stampa portoghese, lo Sporting Lisbona ha avviato la ricerca di un nuovo difensore centrale, messaggio che anticipa con ogni probabilità l'addio di Gonçalo Inacio nella sessione di calciomercato di gennaio. La mossa del club biancoverde rappresenta un segnale concreto della volontà di lasciar partire il giocatore nei prossimi mesi. Il difensore resta vincolato da una clausola rescissori",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjuk-hd3m7",
+      "file": "mx75rjuk-hd3m7.json",
+      "title": "Bari, Mogos e Mendicino: lezione di esultanza in campo",
+      "excerpt": "Un momento di spensieratezza tra i due calciatori biancorossi, immortalato sui social del club dopo una rete. Il siparietto racconta la sintonia del gruppo.",
+      "category": "performance",
+      "source": "Tutto Bari",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekt6MXlJVVF2bHRUMjBibEgzQXBYcDlfdVQ5R3ZuVm9wLTFteW1aajhTWkUtM2ZLV1BWWHJsQnJxclRreEJtX2dFSFo1QjZHUkkzS0RDWUVJT2gta2dqeVBQTEd5M1o1U2lhaFk3VFBQYk9NRjZqem05UUt1VGpyZGdIMW1ORHJqS2x5SjB0VFU?oc=5",
+      "players": [
+        "Leonardo Mendicino"
+      ],
+      "sourceDate": "2026-12-02T08:00:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Vasile Mogos e Leonardo Mendicino hanno regalato ai tifosi del Bari un'immagine carica di leggerezza. I due sono stati immortalati durante un momento di intesa calcistica, con lo scambio di battute che ha catturato l'attenzione del club biancorosso. La società ha condiviso gli scatti sui propri canali social con una didascalia giocosa, raccontando il siparietto attraverso l'ironia: Mogos avrebbe chiesto a Mendicino c",
       "proposed": {
         "live": true,
         "instagram": true
@@ -127,9 +172,32 @@
       "bodyPreview": "Davide Rigo non dimenticherà mai il Campo 4 dell'Aspire Zone di Doha. Lì, nella sfida del Mondiale Under 17 tra l'Italia e il Tagikistan, il difensore bianconero ha siglato la sua prima rete con la maglia nazionale, portando gli Azzurrini in vantaggio in una partita poi conclusa sul 3-0. Un gol che assume un peso particolare perché arrivato al debutto nella fase eliminatoria della competizione, quando gli errori non ",
       "proposed": {
         "live": true,
-        "instagram": true
+        "instagram": false
       },
       "flags": []
+    },
+    {
+      "id": "mx76wmdv-y96lc",
+      "file": "mx76wmdv-y96lc.json",
+      "title": "Rigo, prima rete azzurra a Doha: «Emozione che resterà per sempre»",
+      "excerpt": "Il difensore della Juventus ha sbloccato il risultato nei sedicesimi contro il Tagikistan (3-0). A 17 anni, il classe 2009 torinese ha trasformato un sogno d'infanzia in realtà.",
+      "category": "performance",
+      "source": "11giovani.it",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONEM1c2dZSlhQWlFISm1Sazk2UllzLXZRa2FsbjZncHRwZkhNcUJkV0hwYkdPaGlqclNmTS1tcUlFSXVmd2VZVkc0TkFMSklyM2tZX0JDejhEQXZLQjhhdkl2eVhNeVV6bklJYXZPd1U5TVJVTWpLQzU0UTVXTFQ3ZXRtSlZybXFUbFdCdmt2blFFNjRjVThyRkplMEFaQW02N2R0bElrZHNDOUQ1czBMc01GUWNsQUpnUVZVNFIzd3ZRTXRFaXhCRE42OE9iVl9HQjdETDc2bWY3bWNVdHlzaXBuSFhiNzUyVmc?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-02T09:18:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Nel campo 4 dell'Aspire Zone di Doha, Davide Rigo ha scritto una pagina della sua storia. Il difensore bianconero, classe 2009, ha firmato il suo primo gol con la maglia azzurra nella sfida dei sedicesimi di finale del Mondiale Under 17, quando l'Italia ha travolto il Tagikistan per 3-0. Un'autorete della memoria per il ragazzo torinese, che ha aperto le marcature in una partita decisiva della fase a eliminazione dir",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "doppione",
+          "label": "Notizia molto simile a una già uscita o già in lista"
+        }
+      ]
     },
     {
       "id": "mx75rjxl-5v3xb",
@@ -173,6 +241,33 @@
         "instagram": false
       },
       "flags": []
+    },
+    {
+      "id": "mx76wm62-thlp0",
+      "file": "mx76wm62-thlp0.json",
+      "title": "Bayern Monaco su Esposito, ma l'Inter chiede 100 milioni",
+      "excerpt": "Dopo l'infortunio di Kane, i bavaresi preparano un'offerta da 60 milioni più bonus per il centravanti nerazzurro. La distanza dalle valutazioni milanesi rimane però significativa.",
+      "category": "news",
+      "source": "Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTGpEbjNHWFlZLUo0dnVxZUU1emZFRWE2TU9yZjFxaEtIVkU2SjRwNmVycExwYm5xMzdzUDRPRzRsMTNGV1JqdW1xQm9PNGF4dDNSVmVIcnhqeGpHcldPT0VhYk9KZDliRDJ5dUMzRVNJNlRrUVYycVRyT3RrZVNpVEFlZHNpenJyZ0Z3Vm1ZbGlMTVhBQU82eTRGUXQ2U25hRGV2NnZhRmN1TUhXcUhkYmZxM1FYaVExb1Q2aG1KVEFUSnJGUUZHQy0xYXZvTlRPbVNxaHVDSDBNTl9rVWdNbGcxaG1qMjDSAe4BQVVfeXFMTkZFb1hyUEJfRzFzaGJLaTVCaEJ0U0kxVXZWNEhTLV9KNEN0QXo0c1lrVk41SzNaWFgwUVNubjVKank2WTJCRW1FWkJwcE93Q0ZUcU1YeHZDMV91MXhtZENrelJpWlVMc3lJVlpNamtTa3pTZmgwNFg3WWpSRGFnQlJlU2VTdjZKdFhVbnhhaVNFQkNhbnFwNEkzaEpkMHA4bThzZl9YVHduRHQ3bDk5Z3lUVWw1RENCb0hVVEJfZ3pLQURHYWxvXzM5X0p2cUxIN1ptOTlYNGlWTExxTUxPT0JHUmJvYXh2eWR0a2JuUQ?oc=5",
+      "players": [
+        "Francesco Pio Esposito",
+        "Simone Lontani",
+        "Sebastiano Esposito"
+      ],
+      "sourceDate": "2026-12-02T10:31:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "L'infortunio alla caviglia di Harry Kane costringe il Bayern Monaco a cercare un sostituto in questa sessione di mercato. Nel mirino dei bavaresi è finito Pio Esposito, centravanti dell'Inter che sta attraversando un momento di forma eccellente. Secondo le indiscrezioni, il direttore sportivo Max Eberl starebbe preparando un'offerta da 60 milioni di euro più bonus per convincere i nerazzurri a trattare. I numeri di E",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Francesco Pio Esposito, Simone Lontani, Sebastiano Esposito) di un'altra notizia in questa lista: «Bayern su Esposito: 60 milioni non bastano, l'Inter chiede il doppio». Ne esce una sola al giorno."
+        }
+      ]
     },
     {
       "id": "mx75rjri-2wj9o",
