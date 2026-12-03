@@ -14,13 +14,14 @@
   "score": 4,
   "status": "pending",
   "draft": {
-    "title": "Cacciamani ko, il Torino perde il giovane talento per infortunio",
-    "titleEn": "Cacciamani sidelined by muscle injury at Torino",
-    "excerpt": "Alessio Cacciamani costretto a fermarsi per una lesione muscolare. Un'assenza che complica i piani della squadra granata.",
-    "excerptEn": "Alessio Cacciamani forced to stop due to muscle injury. An absence that complicates Torino's plans.",
-    "bodyIt": "Brutte notizie in casa Torino con l'infortunio che ferma Alessio Cacciamani. Il giovane calciatore deve fare i conti con una lesione muscolare, un problema che lo terrà lontano dal terreno di gioco e che avrà inevitabilmente riflessi sulla disponibilità della rosa granata.\n\nLo stop di Cacciamani rappresenta un'ulteriore complicazione per la squadra di Paolo Vanoli, proprio nel momento in cui l'Inter figura tra gli impegni prossimi. L'assenza di un elemento del calibro del centrocampista italiano pesa sul bilancio complessivo della rosa.\n\n(Bozza dal solo titolo: verificare i dettagli sulla fonte.)",
-    "bodyEn": "Bad news for Torino with an injury stopping Alessio Cacciamani in his tracks. The young footballer must deal with a muscle injury, a setback that will keep him away from the pitch and inevitably impact the squad's availability.\n\nCacciamani's absence represents a further complication for Paolo Vanoli's side, particularly with Inter among the upcoming fixtures. The loss of a midfielder of such standing weighs on the overall squad balance.\n\n(Draft from title only: verify details on the source.)",
-    "_fromSource": false,
-    "_sourceDate": null
+    "title": "Cacciamani out dal Torino: elongazione muscolare, Inter a rischio",
+    "titleEn": "Cacciamani sidelined by Torino: muscle injury puts Inter clash in doubt",
+    "excerpt": "L'esterno granata ha riportato un problema al bicipite femorale durante la gara con la Lazio. Saltata la sfida col Genoa, incerta la trasferta milanese.",
+    "excerptEn": "The Torino winger suffered a hamstring injury during the Lazio match. He will miss the Genoa game, with his availability for the Inter trip still uncertain.",
+    "bodyIt": "Un infortunio muscolare costringe Alessio Cacciamani ai box. L'esterno del Torino ha dovuto lasciare il campo durante il match di campionato contro la Lazio; gli esami strumentali successivi hanno confermato un'elongazione al bicipite femorale della coscia sinistra, un problema che condizionerà i prossimi impegni della squadra di Abate.\n\nIl recupero rimane ancora da definirsi. Cacciamani non sarà a disposizione per la prossima partita contro il Genoa, mentre la sua presenza nella trasferta di San Siro contro l'Inter resta in bilico. Il club granata non ha fissato scadenze precise, preferendo monitorare l'evoluzione clinica dell'infortunio prima di comunicare tempi certi di rientro.",
+    "bodyEn": "A muscle injury forces Alessio Cacciamani onto the sidelines. The Torino winger had to leave the field during the Serie A clash against Lazio; subsequent medical tests confirmed a hamstring strain on his left leg, an issue that will affect the team's upcoming fixtures under Abate's management.\n\nHis recovery timeline remains uncertain. Cacciamani will definitely miss the next match against Genoa, while his availability for the away trip to San Siro to face Inter hangs in the balance. The Torino club has not set any firm return date, opting instead to monitor the injury's clinical development before announcing when he might be ready to play again.",
+    "_fromSource": true,
+    "_sourceDate": "2026-12-02T00:30:00.000Z",
+    "_retried": true
   }
 }

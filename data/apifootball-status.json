@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-02T06:44:26.120Z",
-  "msg": "❌ 2026-12-02, 2026-12-01: partite da leggere 0, prestazioni 0, richieste 0",
+  "at": "2026-12-03T06:13:01.517Z",
+  "msg": "❌ 2026-12-03, 2026-12-02: partite da leggere 0, prestazioni 0, richieste 0",
   "remaining": 99,
   "errors": [
-    "2026-12-02: API: Your account is suspended, check on https://dashboard.api-football.com.",
-    "2026-12-01: API: Your account is suspended, check on https://dashboard.api-football.com."
+    "2026-12-03: API: Your account is suspended, check on https://dashboard.api-football.com.",
+    "2026-12-02: API: Your account is suspended, check on https://dashboard.api-football.com."
   ]
 }

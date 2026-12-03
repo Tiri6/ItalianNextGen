@@ -1,5 +1,259 @@
 {
-  "generatedAt": "2026-12-02T09:25:07.303Z",
-  "day": "2026-12-02",
-  "items": []
+  "generatedAt": "2026-12-03T06:16:52.274Z",
+  "day": "2026-12-03",
+  "items": [
+    {
+      "id": "taccuino-2026-12-03",
+      "file": "taccuino-2026-12-03.json",
+      "title": "Taccuino del giorno · 3 dicembre 2026",
+      "excerpt": "Cinque spunti dal movimento calcistico italiano tra Serie B, arbitraggio e prospettive dei giovani talenti.",
+      "category": "taccuino",
+      "source": "Taccuino da 5 fonti",
+      "link": "",
+      "players": [
+        "Tommaso Rubino",
+        "David Bonacina",
+        "Giovanni Fabbian",
+        "Niccolò Fortini",
+        "Alessio Cacciamani",
+        "Lorenzo Venturino"
+      ],
+      "sourceDate": null,
+      "isDigest": true,
+      "bodyPreview": "**Tommaso Rubino** Il centrocampista della Carrarese esalta la crescita personale sotto la guida di Pagliuca, sottolineando come il tecnico abbia modificato l'approccio di lavoro della squadra. Un segnale positivo per il proseguimento della stagione in Serie B. [fonte](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnVLam42LTctMV9BeU5LSC1UT01hSDlfRzhqWEVJOUZ1cDJzdlAtTG1kMjJnamZGM2IxQVdnTExqaFZrZlVCdTNua2tlcHB5Q",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjtj-1ozdh",
+      "file": "mx75rjtj-1ozdh.json",
+      "title": "Cremonese di scena al Sinigaglia: Jack e Berti stendono il Como",
+      "excerpt": "La squadra di Pecchia elimina i lariani in trasferta con una prova di carattere. Due reti nella ripresa decidono il match: protagonisti assoluti i nostri due seguiti.",
+      "category": "performance",
+      "source": "Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeEhTUHo2YUdaMWQwdW5WVE5kc0t4UU0wSmk3cnZncXpsaXEyUXBKb2RhSFNWbGx2TEl4YU5ZeW1qdUVkOFBkX29vcy16SXNjNjFUTUwxTzZudnVnc1JwYkFOc2NGZ2pqUjh6cHR5R3VtZkVWYmZIam5feEFGZURqeWJMS05rblh1aWVxNElINVRfRnd6LTg4NEg2VkRQOHFTQUhnNnJKdXBIaElkOGtZVi1FVTd2dEk2TzgwUDZ5YXR0dEpEZ0lxdkRzSmkxUHdZTVlkZlVHMm5tc0xMdXJvR2d3?oc=5",
+      "players": [
+        "Fellipe Jack",
+        "Tommaso Berti"
+      ],
+      "sourceDate": "2026-12-02T21:57:43.000Z",
+      "isDigest": false,
+      "bodyPreview": "Impresa della Cremonese al Sinigaglia: i grigiorossi superano il Como e staccano il pass per i quarti di finale di Coppa Italia. Una vittoria che ribalta i pronostici, considerato che una squadra di Serie B si è imposta in casa di una formazione di categoria superiore. Due i calciatori che hanno trascinato la squadra di Pecchia verso questo successo inaspettato. Nella ripresa, quando il match sembrava ormai indirizza",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Fellipe Jack, Tommaso Berti) di un'altra notizia in questa lista: «Cremonese ai quarti: Fellipe Jack e Berti stendono il Como». Ne esce una sola al giorno."
+        }
+      ]
+    },
+    {
+      "id": "mx75rjuo-6yv4t",
+      "file": "mx75rjuo-6yv4t.json",
+      "title": "Under 20, l'Italia espugna Abano con Coletta: 1-0 alla Svizzera",
+      "excerpt": "Gli azzurrini si impongono nell'Elite League grazie alla rete decisiva nel finale. Circa mille spettatori allo stadio di Monteortone per il match internazionale.",
+      "category": "performance",
+      "source": "La Piazza Web",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmNPOGh2VHk2WVFqSWhsZ0FnbFZ6M3BmZ0xhdHBEMEt4MjdVSDJCLVlraUt5UUstNHBuaWpDRmV5S2NBNC1OSkxIbUZsWmxIbHJOMV9oQlhrQlJUTWw2ekc2UU9rT1JjZktiRm03QVJLejVIRFlSdFlqTWRzeEdpVmRqQmlobVZYX293akhEMnhwLVd5eGxFVXRBZDBaVnZhU3ZEM3ZTR3dxOTJHQXVuZ0dJXzhxdTNSeG5wbE8zYWZ6Y1dDWksxX3BIY0NXejJHRlE?oc=5",
+      "players": [
+        "Federico Coletta"
+      ],
+      "sourceDate": "2026-12-02T10:11:43.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Nazionale italiana Under 20 ha conquistato tre punti importanti in seno all'Elite League, battendo la Svizzera per 1-0 nello stadio di Monteortone ad Abano Terme. Federico Coletta ha deciso il match con un gol nel finale, regalando agli azzurrini una vittoria combattuta davanti a circa mille spettatori. Il comune termale veneto continua a distinguersi come destinazione di rilievo per il calcio internazionale. Le s",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjq8-bv2ic",
+      "file": "mx75rjq8-bv2ic.json",
+      "title": "Sporting Lisbona cerca il sostituto: Inacio verso l'addio a gennaio",
+      "excerpt": "Il club portoghese prepara il terreno per la cessione del difensore nella finestra invernale. Il Milan resta interessato, ma la distanza economica con la clausola da 60 milioni resta significativa.",
+      "category": "performance",
+      "source": "MilanPress.it",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xelh4MWQyUF9lY28xbFhJT0J2NDQyaC03OWFyUmo3XzdOMFZRT285MWtsLWRGT0dHUTg4ang1SktQWHBMaXNIOUVieGpIaEFQeklueFNoVGthUEZZMmV4V09rc2tFTjVYMEY2dl9EQUJ2Ykxfb0o2aWd0WQ?oc=5",
+      "players": [
+        "Samuele Inacio"
+      ],
+      "sourceDate": "2026-12-02T11:59:29.000Z",
+      "isDigest": false,
+      "bodyPreview": "Secondo quanto riportato dalla stampa portoghese, lo Sporting Lisbona ha avviato la ricerca di un nuovo difensore centrale, messaggio che anticipa con ogni probabilità l'addio di Gonçalo Inacio nella sessione di calciomercato di gennaio. La mossa del club biancoverde rappresenta un segnale concreto della volontà di lasciar partire il giocatore nei prossimi mesi. Il difensore resta vincolato da una clausola rescissori",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjp8-6esue",
+      "file": "mx75rjp8-6esue.json",
+      "title": "Leoni ritrova il campo dopo 15 mesi: 45 minuti positivi con l'Under 21 del Liverpool",
+      "excerpt": "Il difensore ex Parma torna in competizione dopo il grave infortunio al ginocchio rimediato all'esordio in Coppa di Lega. Buone indicazioni nella sfida della Red Bull International Cup vinta dai giovani Reds.",
+      "category": "performance",
+      "source": "Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONzdiTzZQZy0zaXFwbGxCeHM0WERDRXp3TjF2dDVRbldVQk1ldmNtclNLc3lKYzVvcmZoUjI0RFloSndPeWVNQml2LVh0N19fM3J0LUNQVE5Tc2k4V1RLUXNmWVZjbTE0bmNLbFhzV3Z1aHNVNkZlTjZaWFNfQmU1OHp2N2o1UHN5alJ5R3NaOWFQQXNmTmd0SGhaMGxuWFZPZWFWQUt3TDRIOW5NeF9MLS1kNFdZZGZlelJyd0dvRkhBRVJZSzdpdnJJMU1kRlhpNUE?oc=5",
+      "players": [
+        "Giovanni Leoni"
+      ],
+      "sourceDate": "2026-12-02T15:21:35.000Z",
+      "isDigest": false,
+      "bodyPreview": "Giovanni Leoni ha finalmente riassaporato il calcio giocato dopo oltre un anno di assenza. Il centrale, approdato al Liverpool dall'estate 2025 per una cifra intorno ai 30 milioni di euro, ha vestito da titolare la maglia dell'Under 21 nella Red Bull International Cup contro il Paris FC, restando in campo per 45 minuti. Lo sfondo è una vittoria netta dei Reds, che hanno dilagato con un 4-0 contro i coetanei francesi.",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rk08-z3o57",
+      "file": "mx75rk08-z3o57.json",
+      "title": "Rigo, prima rete azzurra a Doha: «Emozione che resterà per sempre»",
+      "excerpt": "Il difensore della Juventus ha sbloccato il risultato nei sedicesimi del Mondiale Under 17 contro il Tagikistan (3-0). «Rappresentare il Paese nel mondo è una grande responsabilità e un motivo di orgoglio».",
+      "category": "performance",
+      "source": "11giovani.it",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONEM1c2dZSlhQWlFISm1Sazk2UllzLXZRa2FsbjZncHRwZkhNcUJkV0hwYkdPaGlqclNmTS1tcUlFSXVmd2VZVkc0TkFMSklyM2tZX0JDejhEQXZLQjhhdkl2eVhNeVV6bklJYXZPd1U5TVJVTWpLQzU0UTVXTFQ3ZXRtSlZybXFUbFdCdmt2blFFNjRjVThyRkplMEFaQW02N2R0bElrZHNDOUQ1czBMc01GUWNsQUpnUVZVNFIzd3ZRTXRFaXhCRE42OE9iVl9HQjdETDc2bWY3bWNVdHlzaXBuSFhiNzUyVmc?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-02T09:18:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Davide Rigo non dimenticherà mai il Campo 4 dell'Aspire Zone di Doha. Lì, nella sfida del Mondiale Under 17 tra l'Italia e il Tagikistan, il difensore bianconero ha siglato la sua prima rete con la maglia nazionale, portando gli Azzurrini in vantaggio in una partita poi conclusa sul 3-0. Un gol che assume un peso particolare perché arrivato al debutto nella fase eliminatoria della competizione, quando gli errori non ",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjxl-5v3xb",
+      "file": "mx75rjxl-5v3xb.json",
+      "title": "Cremonese ai quarti: Fellipe Jack e Berti stendono il Como",
+      "excerpt": "I grigiorossi si impongono 2-0 al Sinigaglia con una prestazione di controllo. Decisivi il colpo da centrocampo del difensore e il sigillo in ripartenza dell'attaccante.",
+      "category": "news",
+      "source": "Sport Napoli News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0llQ21zTTJjSW5najZ3M1E5cXp2VXdlOVQ1VUtPWHd0MlY0QWEtQkwySVl6OW1ZVnlmTTJYaDhUcUZtdEpWUjhjU083dkt0YUtpZEl2aXNjOTNjTnV0MGRoMEVNYUNwR2FCVmtoNXpwbUNvbW11Qm4wVTIxLWI2clUxTDZmcFRMNHNDbzZRSW1hd2UzRzlwOVl3?oc=5",
+      "players": [
+        "Fellipe Jack",
+        "Tommaso Berti"
+      ],
+      "sourceDate": "2026-12-02T22:08:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Cremonese conquista i quarti di Coppa Italia superando il Como con un netto 2-0 al Sinigaglia. La squadra di Pecchia ha saputo gestire una partita in cui gli ospiti hanno tenuto il possesso nella prima frazione senza però tradurlo in occasioni concrete. I grigiorossi hanno atteso il momento giusto per colpire, rimanendo compatti dietro e pronti al rilancio. Lo spartiacque arriva al 70': Fellipe Jack sorprende tutt",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjn9-x4zc8",
+      "file": "mx75rjn9-x4zc8.json",
+      "title": "Bayern su Esposito: 60 milioni non bastano, l'Inter chiede il doppio",
+      "excerpt": "Dopo l'infortunio del numero 9 inglese, i tedeschi accelerano per il centravanti nerazzurro. La distanza economica tra le parti rimane però significativa.",
+      "category": "news",
+      "source": "Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTGpEbjNHWFlZLUo0dnVxZUU1emZFRWE2TU9yZjFxaEtIVkU2SjRwNmVycExwYm5xMzdzUDRPRzRsMTNGV1JqdW1xQm9PNGF4dDNSVmVIcnhqeGpHcldPT0VhYk9KZDliRDJ5dUMzRVNJNlRrUVYycVRyT3RrZVNpVEFlZHNpenJyZ0Z3Vm1ZbGlMTVhBQU82eTRGUXQ2U25hRGV2NnZhRmN1TUhXcUhkYmZxM1FYaVExb1Q2aG1KVEFUSnJGUUZHQy0xYXZvTlRPbVNxaHVDSDBNTl9rVWdNbGcxaG1qMjDSAe4BQVVfeXFMTkZFb1hyUEJfRzFzaGJLaTVCaEJ0U0kxVXZWNEhTLV9KNEN0QXo0c1lrVk41SzNaWFgwUVNubjVKank2WTJCRW1FWkJwcE93Q0ZUcU1YeHZDMV91MXhtZENrelJpWlVMc3lJVlpNamtTa3pTZmgwNFg3WWpSRGFnQlJlU2VTdjZKdFhVbnhhaVNFQkNhbnFwNEkzaEpkMHA4bThzZl9YVHduRHQ3bDk5Z3lUVWw1RENCb0hVVEJfZ3pLQURHYWxvXzM5X0p2cUxIN1ptOTlYNGlWTExxTUxPT0JHUmJvYXh2eWR0a2JuUQ?oc=5",
+      "players": [
+        "Francesco Pio Esposito",
+        "Simone Lontani",
+        "Sebastiano Esposito"
+      ],
+      "sourceDate": "2026-12-02T10:31:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "L'infortunio alla caviglia di Harry Kane ha spinto il Bayern Monaco a cercare rinforzi in attacco durante la sessione invernale. Nel mirino dei bavaresi è finito Francesco Pio Esposito, centravanti dell'Inter ancora protagonista di una stagione di crescita evidente: sette gol in diciassette presenze con i nerazzurri e dieci reti in quindici apparizioni con la Nazionale italiana. Secondo quanto riportato, il direttore",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjri-2wj9o",
+      "file": "mx75rjri-2wj9o.json",
+      "title": "Cissè nel mirino della Premier: il Milan prepara la strategia per trattenere il talento",
+      "excerpt": "Le prestazioni di Alphadjo Cissè in Serie A hanno catturato l'interesse dei club inglesi. Il Milan lavora a un piano per blindare il promettente calciatore emiliano.",
+      "category": "news",
+      "source": "Pianeta Milan",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjlhZGFBXzFvazYwUGRaVkpoUWRyTEhWUVprMG43VTUzOTNxdDZCbV9SanBidlpGWnV3MWZnU2lKRjdkR3VkUHpVS09nd25yb1lMZUVtUjZaX0ZURHdlYVBTc0RCaWU3M01LWXF4WG5jbVo4cTJoSDA4Sm5XQk1tTFpmTkxuWVpuay1aOGJEbmlkVkxxamZzSG1zX1d1OWlreE5iSEJMR3RCYzhNMWJuZzJ1bmZaWDJEbnh0NEFuY0FpajhVVXozbXRYTdIB0AFBVV95cUxNR3EwQnhpQ1plYk9ia094RE1jZ2FMQkNpd3B6VGdRSzhvRlhVUDVGWElkc0FYbS01dW9CY0I1VjZ5cU1uOXdpWEpsOXlDdGhydVo2d01UbmdReDFmUHBXS1YyY1hYVHpYYmhFVkpfc1pMZXFPSE9GOTI1ZDJIQ1l0QVJQa0pEcnA4SGFRM01PSGc0NmpPWVc1UzA4c25hTUs1ZUF4U2JhWFV2d09zUnA1aHBvNDUxeXUzVkR4WF9URHJlY1ZGeU5jU0k3SERySnNT?oc=5",
+      "players": [
+        "Alphadjo Cissè"
+      ],
+      "sourceDate": "2026-12-02T14:13:51.000Z",
+      "isDigest": false,
+      "bodyPreview": "I numeri messi a segno da Alphadjo Cissè in questa stagione di Serie A hanno acceso le luci della Premier League sul talento rossonero. L'interesse inglese attorno al calciatore è concreto e rappresenta una sfida che il Milan deve affrontare con decisione. Il club di Via Aldo Rossi ha già delineato una strategia precisa per il futuro del giocatore, determinato a non perdere una delle sue risorse più interessanti. La ",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjz3-xox52",
+      "file": "mx75rjz3-xox52.json",
+      "title": "Piemonte in primo piano: dodici convocati nelle Rappresentative Under 15",
+      "excerpt": "La Lega Nazionale Dilettanti ha selezionato una rappresentanza significativa da società piemontesi per i doppi raduni delle selezioni giovanili. Nuovo format con staff tecnico unificato per ampliare il monitoraggio dei talenti.",
+      "category": "news",
+      "source": "11giovani.it",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaDZUQXNzUkhOUjdvQm1FRHk0LTBHbE84VDVDRmQ0dEZxZ3FIenZaSnNQTE9nbjJzTHBlenlCZHhDaDRVV09PelRXYVVHU0FqeDdQM0UxT1h1TjZ0cDFyeDhJSUdHcGVlRjZEcHRRV3FCbXdoOTBKR0kzY004aGtPTXNhOXl4X3JtWExKMl9XTW9wT2hfc0JtQ0d1TlBSOE5EU2EwNV9KSGZ4UDcwRVh6a3dVeTg1cmNQclFWYjhUZlhMaVR3dFpya1JXT1gzUFhYYUdrNVJYekVVNi1fVXpmNFhQSkF5NlgwckdYR0VWLWs4d2d2R1NydGFXcmRBdw?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-02T08:52:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Dodici calciatori provenienti da otto società piemontesi sono stati convocati per i doppi appuntamenti delle Rappresentative Nazionali Under 15 della Lega Nazionale Dilettanti, diretti da Gabriele Peccati. Una conferma della qualità del movimento regionale, che annovera atleti da realtà quali Volpiano Pianese, Lascaris, Chisola, Cuneo Olmo, Borgaro, Lucento, Pro Eureka e Saluzzo. La stagione si caratterizza per una n",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rk1g-k9a8p",
+      "file": "mx75rk1g-k9a8p.json",
+      "title": "Nimbona verso Belgrado: terza chiamata azzurra nel 2026",
+      "excerpt": "La mezzofondista campana convocata per l'Europeo di cross nella capitale serba il 13 dicembre. Dopo i debutto a La Spezia e i Mondiali di strada di Copenaghen.",
+      "category": "news",
+      "source": "Sbircia la Notizia Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV18yc0ZrS0R2WHJKNnhpQjVSYURoeHVpTGx6WTZrTTFWc255bjZiem9ySnM1UVEwUU90V1BTZWhDNTdiakRPN2FtTkZxa3pvdUpIdnNjNkxSRjBaaDJOTXlCUjdWRExzR2Y3M3MyY2hKakt3a0ZqQ2VZMEsxeEVrWg?oc=5",
+      "players": [],
+      "sourceDate": "2026-12-02T11:01:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Elvanie Nimbona entra nel roster azzurro per l'Europeo di corsa campestre che si disputa a Belgrado il 13 dicembre. Per la velocista della Caivano Runners si tratta della terza convocazione con la maglia italiana nel 2026, dopo l'esordio nella Coppa Europa dei 10.000 metri a La Spezia lo scorso maggio e la partecipazione ai Campionati Mondiali di mezza maratona a Copenaghen a settembre. Nimbona è stata selezionata da",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mx75rjri-igtah",
+      "file": "mx75rjri-igtah.json",
+      "title": "Cissè non si tocca: il Milan deve blindare l'attaccante",
+      "excerpt": "Chelsea e Brighton bussano alla porta del Milan per l'attaccante ex Catanzaro. Ma le dichiarazioni di Cardinale sugli obiettivi immediati del club renderebbero una cessione un errore clamoroso.",
+      "category": "mercato",
+      "source": "TUTTOmercatoWEB",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHFMX3l0OXRhcjFxS0JjY1c0c251ekFHMHFtc3I5bXhabi1qSS1jdXVrS2JidzhBYkZXWFpKLWpNZFZ1Q1YtQnN0dUNkeTlJSm1XN2F2QmZyMUxlWG1ScFNxclEtMUh6WVphZDZVcUM2MkxDNWduTTZkVktRT3Q0UmlHSjNYaGJiZE5SUElrQkRCS3o1eW4wdE9NanFlN0VjTmJpTQ?oc=5",
+      "players": [
+        "Alphadjo Cissè"
+      ],
+      "sourceDate": "2026-12-02T19:30:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "I club inglesi hanno iniziato a muoversi concretamente per Alphadjo Cissè. Chelsea e Brighton hanno già inviato emissari più volte in Italia per sondare il terreno intorno all'attaccante del Milan, e le loro manovre rientrano nella normalità: quando un ventenne produce l'impatto che il calciatore rossonero ha già generato dalla sua partenza dal Catanzaro, è fisiologico che le big europee intensifichino i loro sforzi.",
+      "proposed": {
+        "live": false,
+        "instagram": false
+      },
+      "flags": [
+        {
+          "type": "stesso-giocatore",
+          "label": "Stesso giocatore (Alphadjo Cissè) di un'altra notizia in questa lista: «Cissè nel mirino della Premier: il Milan prepara la strategia per trat». Ne esce una sola al giorno."
+        }
+      ]
+    }
+  ]
 }
