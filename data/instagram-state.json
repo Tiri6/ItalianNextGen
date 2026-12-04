@@ -926,6 +926,14 @@
         "Giacomo Faticanti",
         "Vincenzo Damiano"
       ]
+    },
+    "croci-continua-a-brillare-ancora-gol-nell-italia-che-batte-i": {
+      "id": "18178039834483245",
+      "at": "2026-12-04T09:02:15.425Z",
+      "category": "performance",
+      "players": [
+        "Federico Croci"
+      ]
     }
   },
   "failures": {
@@ -939,5 +947,5 @@
     "taccuino-del-giorno-2-dicembre-2026": 1,
     "taccuino-del-giorno-4-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-02T09:42:11.152Z"
+  "lastPostAt": "2026-12-04T09:02:15.425Z"
 }
