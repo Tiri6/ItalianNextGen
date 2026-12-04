@@ -942,6 +942,15 @@
       "players": [
         "Michael Kayode"
       ]
+    },
+    "vavassori-il-prestito-che-trasforma-nove-gol-in-14-partite-a": {
+      "id": "18119342270591581",
+      "at": "2026-12-04T12:22:21.194Z",
+      "category": "mercato",
+      "players": [
+        "Marco Palestra",
+        "Dominic Vavassori"
+      ]
     }
   },
   "failures": {
@@ -955,5 +964,5 @@
     "taccuino-del-giorno-2-dicembre-2026": 1,
     "taccuino-del-giorno-4-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-04T10:41:58.809Z"
+  "lastPostAt": "2026-12-04T12:22:21.194Z"
 }
