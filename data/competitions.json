@@ -1019,6 +1019,21 @@
           "home": "Italia",
           "away": "Tagikistan",
           "result": "3-0"
+        },
+        {
+          "date": "2026-12-03",
+          "stage": "Ottavi di finale · Doha",
+          "stageEn": "Round of 16 · Doha",
+          "home": "Italia",
+          "away": "Belgio",
+          "result": "2-0"
+        },
+        {
+          "date": "2026-12-07",
+          "stage": "Quarti di finale · Doha",
+          "stageEn": "Quarter-final · Doha",
+          "home": "Italia",
+          "away": "Brasile"
         }
       ],
       "events": [
@@ -1031,6 +1046,11 @@
           "date": "2026-12-03",
           "label": "Ottavi di finale: Italia-Belgio (Doha)",
           "labelEn": "Round of 16: Italy v Belgium (Doha)"
+        },
+        {
+          "date": "2026-12-07",
+          "label": "Quarti di finale: Italia-Brasile (Doha)",
+          "labelEn": "Quarter-final: Italy v Brazil (Doha)"
         },
         {
           "date": "2026-12-13",
