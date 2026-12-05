@@ -1,71 +1,76 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T08:50:58.299Z",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T12:09:28.384Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-03",
-    "taccuino-2026-12-04",
-    "mx8mb8ni-pdgl1",
-    "mx8mb8nj-y4tat",
-    "mx8mb8no-o9iq1",
-    "mx8mb8nm-z123j",
-    "mx8mb8im-kw3tl",
-    "mx8mb8jc-l18kf",
-    "mx8mb8jd-71dp9",
-    "mx8mb8ih-kh9qj",
-    "mx8mb8nt-mqwv0",
-    "mx8mb8m5-1fh1k"
+    "taccuino-2026-12-05",
+    "mxa1qgdf-a804s",
+    "mxa1qgdh-kwmfh",
+    "mxa1qgby-juzi5",
+    "mxa1qgho-3fcup",
+    "mxa1qgbi-5ibz9",
+    "mxa1qgbs-rsn9h",
+    "mxa1qggz-kcint",
+    "mxa1qg94-14sh2",
+    "mxa1qgb6-j8wbb",
+    "mxa1qg9d-9l6jp",
+    "mxa1qg8j-d1nj1",
+    "mxa1qgbl-c667d"
   ],
   "items": {
-    "taccuino-2026-12-03": {
+    "taccuino-2026-12-05": {
+      "live": true,
+      "instagram": true
+    },
+    "mxa1qgdf-a804s": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qgdh-kwmfh": {
       "live": false,
       "instagram": false
     },
-    "taccuino-2026-12-04": {
+    "mxa1qgby-juzi5": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qgho-3fcup": {
       "live": true,
       "instagram": true
     },
-    "mx8mb8ni-pdgl1": {
+    "mxa1qgbi-5ibz9": {
       "live": true,
       "instagram": true
     },
-    "mx8mb8nj-y4tat": {
+    "mxa1qgbs-rsn9h": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qggz-kcint": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qg94-14sh2": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qgb6-j8wbb": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qg9d-9l6jp": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qg8j-d1nj1": {
+      "live": true,
+      "instagram": false
+    },
+    "mxa1qgbl-c667d": {
       "live": false,
       "instagram": false
-    },
-    "mx8mb8no-o9iq1": {
-      "live": true,
-      "instagram": false
-    },
-    "mx8mb8nm-z123j": {
-      "live": true,
-      "instagram": false
-    },
-    "mx8mb8im-kw3tl": {
-      "live": true,
-      "instagram": true
-    },
-    "mx8mb8jc-l18kf": {
-      "live": true,
-      "instagram": false
-    },
-    "mx8mb8jd-71dp9": {
-      "live": false,
-      "instagram": false
-    },
-    "mx8mb8ih-kh9qj": {
-      "live": true,
-      "instagram": true
-    },
-    "mx8mb8nt-mqwv0": {
-      "live": true,
-      "instagram": false
-    },
-    "mx8mb8m5-1fh1k": {
-      "live": true,
-      "instagram": true
     }
   }
 }
