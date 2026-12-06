@@ -1,75 +1,75 @@
 {
   "version": 1,
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:09:28.384Z",
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T08:27:22.858Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-05",
-    "mxa1qgdf-a804s",
-    "mxa1qgdh-kwmfh",
-    "mxa1qgby-juzi5",
-    "mxa1qgho-3fcup",
-    "mxa1qgbi-5ibz9",
-    "mxa1qgbs-rsn9h",
-    "mxa1qggz-kcint",
-    "mxa1qg94-14sh2",
-    "mxa1qgb6-j8wbb",
-    "mxa1qg9d-9l6jp",
-    "mxa1qg8j-d1nj1",
-    "mxa1qgbl-c667d"
+    "taccuino-2026-12-06",
+    "mxbh6e95-6vre2",
+    "mxbh6e98-0d5qd",
+    "mxbh6ea5-qzx9y",
+    "mxbh6e8d-klpqg",
+    "mxbh6e8e-0vtnk",
+    "mxbh6eas-cc3zr",
+    "mxbh6eas-dbf6c",
+    "mxbh6e6o-lv46p",
+    "mxbh6e2y-qoiim",
+    "mxbh6eau-jl1fu",
+    "mxbh6e36-sxr0r",
+    "mxbh6e7f-rd4t9"
   ],
   "items": {
-    "taccuino-2026-12-05": {
+    "taccuino-2026-12-06": {
       "live": true,
       "instagram": true
     },
-    "mxa1qgdf-a804s": {
+    "mxbh6e95-6vre2": {
       "live": true,
       "instagram": false
     },
-    "mxa1qgdh-kwmfh": {
+    "mxbh6e98-0d5qd": {
       "live": false,
       "instagram": false
     },
-    "mxa1qgby-juzi5": {
+    "mxbh6ea5-qzx9y": {
       "live": true,
       "instagram": false
     },
-    "mxa1qgho-3fcup": {
-      "live": true,
-      "instagram": true
-    },
-    "mxa1qgbi-5ibz9": {
-      "live": true,
-      "instagram": true
-    },
-    "mxa1qgbs-rsn9h": {
+    "mxbh6e8d-klpqg": {
       "live": true,
       "instagram": false
     },
-    "mxa1qggz-kcint": {
-      "live": true,
-      "instagram": false
-    },
-    "mxa1qg94-14sh2": {
-      "live": true,
-      "instagram": false
-    },
-    "mxa1qgb6-j8wbb": {
-      "live": true,
-      "instagram": false
-    },
-    "mxa1qg9d-9l6jp": {
-      "live": true,
-      "instagram": false
-    },
-    "mxa1qg8j-d1nj1": {
-      "live": true,
-      "instagram": false
-    },
-    "mxa1qgbl-c667d": {
+    "mxbh6e8e-0vtnk": {
       "live": false,
+      "instagram": false
+    },
+    "mxbh6eas-cc3zr": {
+      "live": true,
+      "instagram": false
+    },
+    "mxbh6eas-dbf6c": {
+      "live": false,
+      "instagram": false
+    },
+    "mxbh6e6o-lv46p": {
+      "live": true,
+      "instagram": false
+    },
+    "mxbh6e2y-qoiim": {
+      "live": true,
+      "instagram": true
+    },
+    "mxbh6eau-jl1fu": {
+      "live": true,
+      "instagram": false
+    },
+    "mxbh6e36-sxr0r": {
+      "live": true,
+      "instagram": true
+    },
+    "mxbh6e7f-rd4t9": {
+      "live": true,
       "instagram": false
     }
   }
