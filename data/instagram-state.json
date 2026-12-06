@@ -987,6 +987,14 @@
         "Leonardo Colombo",
         "Massimo Pessina"
       ]
+    },
+    "city-fermato-nel-finale-kayode-e-donnarumma-dividono-il-derb": {
+      "id": "18115176506621010",
+      "at": "2026-12-06T10:41:49.220Z",
+      "category": "performance",
+      "players": [
+        "Michael Kayode"
+      ]
     }
   },
   "failures": {
@@ -1001,5 +1009,5 @@
     "taccuino-del-giorno-4-dicembre-2026": 1,
     "city-fermato-nel-finale-kayode-e-donnarumma-dividono-il-derb": 1
   },
-  "lastPostAt": "2026-12-05T13:21:56.352Z"
+  "lastPostAt": "2026-12-06T10:41:49.220Z"
 }
