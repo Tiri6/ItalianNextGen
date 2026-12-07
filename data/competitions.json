@@ -1033,7 +1033,9 @@
           "stage": "Quarti di finale · Doha",
           "stageEn": "Quarter-final · Doha",
           "home": "Italia",
-          "away": "Brasile"
+          "away": "Brasile",
+          "result": "2-0",
+          "_autoResult": true
         }
       ],
       "events": [
