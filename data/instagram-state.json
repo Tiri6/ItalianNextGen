@@ -1008,6 +1008,15 @@
         "Emanuele Rao",
         "Federico Croci"
       ]
+    },
+    "pio-esposito-l-arma-che-cambia-il-match-doppietta-decisiva-c": {
+      "id": "17941889286407268",
+      "at": "2026-12-07T15:02:14.302Z",
+      "category": "performance",
+      "players": [
+        "Francesco Pio Esposito",
+        "Sebastiano Esposito"
+      ]
     }
   },
   "failures": {
@@ -1023,5 +1032,5 @@
     "city-fermato-nel-finale-kayode-e-donnarumma-dividono-il-derb": 1,
     "taccuino-del-giorno-7-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-06T10:41:49.220Z"
+  "lastPostAt": "2026-12-07T15:02:14.302Z"
 }
