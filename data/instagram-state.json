@@ -1045,6 +1045,14 @@
       "players": [
         "Christian Lupo"
       ]
+    },
+    "leoni-ritrova-il-campo-dopo-14-mesi-45-minuti-con-l-under-21": {
+      "id": "18142332163728646",
+      "at": "2026-12-08T11:01:59.906Z",
+      "category": "news",
+      "players": [
+        "Giovanni Leoni"
+      ]
     }
   },
   "failures": {
@@ -1061,5 +1069,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-08T09:02:17.064Z"
+  "lastPostAt": "2026-12-08T11:01:59.906Z"
 }
