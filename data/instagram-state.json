@@ -1053,6 +1053,12 @@
       "players": [
         "Giovanni Leoni"
       ]
+    },
+    "galliera-il-portiere-dell-inter-che-ha-fermato-il-brasile": {
+      "id": "18420924133084338",
+      "at": "2026-12-08T12:42:19.202Z",
+      "category": "news",
+      "players": []
     }
   },
   "failures": {
@@ -1069,5 +1075,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-08T11:01:59.906Z"
+  "lastPostAt": "2026-12-08T12:42:19.202Z"
 }
