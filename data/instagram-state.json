@@ -1023,6 +1023,20 @@
       "at": "2026-12-07T16:42:04.124Z",
       "category": "performance",
       "players": []
+    },
+    "taccuino-del-giorno-8-dicembre-2026": {
+      "id": "18135353941774880",
+      "at": "2026-12-08T08:47:45.867Z",
+      "category": "taccuino",
+      "players": [
+        "Francesco Pio Esposito",
+        "Sebastiano Esposito",
+        "Federico Croci",
+        "Thomas Corigliano",
+        "Giovanni Fabbian",
+        "Luca Reggiani",
+        "Alphadjo Cissè"
+      ]
     }
   },
   "failures": {
