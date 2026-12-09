@@ -1087,6 +1087,14 @@
       "players": [
         "Filippo Mané"
       ]
+    },
+    "bovio-e-stante-aggregati-all-inter-per-la-trasferta-a-dortmu": {
+      "id": "18092961545517809",
+      "at": "2026-12-09T14:22:22.155Z",
+      "category": "news",
+      "players": [
+        "Leonardo Noah Bovio"
+      ]
     }
   },
   "failures": {
@@ -1103,5 +1111,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-09T12:41:48.539Z"
+  "lastPostAt": "2026-12-09T14:22:22.155Z"
 }
