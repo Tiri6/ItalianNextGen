@@ -1,90 +1,70 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T08:45:05.065Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T10:37:40.351Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-08",
-    "mxec2efx-xgc98",
-    "mxec2ebd-lz10s",
-    "mxec2eak-mjceu",
-    "mxec2eka-162e5",
-    "mxec2eim-dma7t",
-    "mxec2eg0-2ainn",
-    "mxec2eas-relx9",
-    "mxec2efy-iauwp",
-    "mxec2efz-vedtu",
-    "mxec2efz-w6kh7",
-    "mxec2eio-3u5t1",
-    "mxec2ek2-1lu00",
-    "mxec2ek5-mfiup",
-    "mxec2ek7-r7biy",
-    "mxec2eka-9b4p1"
+    "taccuino-2026-12-09",
+    "mxfri1w5-4uyhp",
+    "mxfri208-28ugn",
+    "mxfri1wr-t7fcd",
+    "mxfri20a-qest7",
+    "mxfri1ux-jm6c6",
+    "mxfri200-n632g",
+    "mxfri1yy-dmqxa",
+    "mxfri1yz-f6q58",
+    "mxfri1vt-6n6yb",
+    "mxfri1vf-ynhh7",
+    "mxfri23a-4jtd7"
   ],
   "items": {
-    "taccuino-2026-12-08": {
+    "taccuino-2026-12-09": {
       "live": true,
       "instagram": true
     },
-    "mxec2efx-xgc98": {
+    "mxfri1w5-4uyhp": {
       "live": true,
       "instagram": true
     },
-    "mxec2ebd-lz10s": {
-      "live": true,
-      "instagram": false
-    },
-    "mxec2eak-mjceu": {
-      "live": true,
-      "instagram": false
-    },
-    "mxec2eka-162e5": {
-      "live": true,
-      "instagram": false
-    },
-    "mxec2eim-dma7t": {
-      "live": true,
-      "instagram": false
-    },
-    "mxec2eg0-2ainn": {
-      "live": true,
-      "instagram": false
-    },
-    "mxec2eas-relx9": {
+    "mxfri208-28ugn": {
       "live": true,
       "instagram": true
     },
-    "mxec2efy-iauwp": {
-      "live": false,
-      "instagram": false
-    },
-    "mxec2efz-vedtu": {
-      "live": false,
-      "instagram": false
-    },
-    "mxec2efz-w6kh7": {
-      "live": false,
-      "instagram": false
-    },
-    "mxec2eio-3u5t1": {
-      "live": false,
-      "instagram": false
-    },
-    "mxec2ek2-1lu00": {
+    "mxfri1wr-t7fcd": {
       "live": true,
       "instagram": true
     },
-    "mxec2ek5-mfiup": {
+    "mxfri20a-qest7": {
+      "live": true,
+      "instagram": true
+    },
+    "mxfri1ux-jm6c6": {
+      "live": true,
+      "instagram": false
+    },
+    "mxfri200-n632g": {
+      "live": true,
+      "instagram": false
+    },
+    "mxfri1yy-dmqxa": {
+      "live": true,
+      "instagram": false
+    },
+    "mxfri1yz-f6q58": {
       "live": false,
       "instagram": false
     },
-    "mxec2ek7-r7biy": {
-      "live": false,
+    "mxfri1vt-6n6yb": {
+      "live": true,
       "instagram": false
     },
-    "mxec2eka-9b4p1": {
-      "live": false,
+    "mxfri1vf-ynhh7": {
+      "live": true,
+      "instagram": false
+    },
+    "mxfri23a-4jtd7": {
+      "live": true,
       "instagram": false
     }
   }
