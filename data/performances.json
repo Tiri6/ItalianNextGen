@@ -2,6 +2,18 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-08",
+      "player": "Niccolò Pisilli",
+      "club": "Roma",
+      "opponent": "Bologna",
+      "competition": "",
+      "result": "0-1",
+      "note": "Ha assaggiato il ruolo di esterno sulla sinistra negli ultimi minuti della partita di Bologna",
+      "noteEn": "He tried the role of left winger in the final minutes of the Bologna match",
+      "source": "Goal.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkpMeU0wSXVUZ2gyWmRVUDM0YmI0TjRlamNOeFVCSGUzdGVEdzFHWlhxcGNBdWtPZmc5TTdDTVlDdFNzeVVxaTMteE83SG5ISTViaGtlVVFSRlpFRmJjX2FSaTNkaXJsLS1QcDNYWTZkQUJ2UEFNUHc1X3JRRWI2YTJiNzJxcXFGSmxzVnprUlE0eEZLSlFNNnVoWWxzWHhtVVR4RURpUUpMd29feTExRUt0ZC1udUo4RnFtZVBhZV9lSmJfZFJRbm1rZ1hyUDE4NkpJTnVHSW5fbElITmstVFlGbXZwOGs?oc=5"
+    },
+    {
       "date": "2026-12-06",
       "player": "Tommaso Rubino",
       "club": "Carrarese",
@@ -13,7 +25,8 @@
       "note": "Ha trovato il vantaggio al 14' su assist di Fabio Abiuso e ha dominato la scena meritando il voto più alto",
       "noteEn": "Scored the opening goal at 14' assisted by Fabio Abiuso and dominated the match earning the highest rating",
       "source": "Tu Futbolero",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0FScHotWmhPVk1SeG5TVVU4TXNIbmtNZFhMRmktRE1oRmN5dTFfdFdINFFGeGhLSlY5SWlHVEFVa3ZRYS0zR3c5RUtLbmRfN0VPQW1rY3Zwc1M2eEVFd2hfbUhoVzJzQUxDYTJuRFhqaDk1bnNtczFuYXhKbUViVkJ6STJ6UUxvMmJmN1BKcjlEYWNPRnlESi1JNEd2MjFa?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0FScHotWmhPVk1SeG5TVVU4TXNIbmtNZFhMRmktRE1oRmN5dTFfdFdINFFGeGhLSlY5SWlHVEFVa3ZRYS0zR3c5RUtLbmRfN0VPQW1rY3Zwc1M2eEVFd2hfbUhoVzJzQUxDYTJuRFhqaDk1bnNtczFuYXhKbUViVkJ6STJ6UUxvMmJmN1BKcjlEYWNPRnlESi1JNEd2MjFa?oc=5",
+      "minutes": null
     },
     {
       "date": "2026-12-06",
@@ -669,93 +682,6 @@
       "rating": 6.3,
       "note": "76' in campo.",
       "noteEn": "76 minutes played.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Dominic Vavassori",
-      "club": "Palermo",
-      "opponent": "Sudtirol",
-      "competition": "Serie B",
-      "result": "4-1",
-      "minutes": 64,
-      "goals": 1,
-      "assists": 1,
-      "rating": 8.3,
-      "note": "64' in campo, 1 gol, 1 assist.",
-      "noteEn": "64 minutes played, 1 goal, 1 assist.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Luigi Cherubini",
-      "club": "Benevento",
-      "opponent": "Empoli",
-      "competition": "Serie B",
-      "result": "5-0",
-      "minutes": 90,
-      "goals": 1,
-      "rating": 8,
-      "note": "90' in campo, 1 gol.",
-      "noteEn": "90 minutes played, 1 goal.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Fabio Rispoli",
-      "club": "Südtirol",
-      "opponent": "Palermo",
-      "competition": "Serie B",
-      "result": "1-4",
-      "minutes": 90,
-      "goals": 1,
-      "rating": 7.6,
-      "note": "90' in campo, 1 gol.",
-      "noteEn": "90 minutes played, 1 goal.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Stefano Di Mario",
-      "club": "Virtus Entella",
-      "opponent": "Hellas Verona",
-      "competition": "Serie B",
-      "result": "2-1",
-      "minutes": 90,
-      "rating": 6.1,
-      "note": "90' in campo.",
-      "noteEn": "90 minutes played.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Nicolò Calabrese",
-      "club": "Hellas Verona",
-      "opponent": "Virtus Entella",
-      "competition": "Serie B",
-      "result": "1-2",
-      "minutes": 67,
-      "rating": 5.7,
-      "note": "67' in campo.",
-      "noteEn": "67 minutes played.",
-      "source": "Dati partita",
-      "fromApi": true
-    },
-    {
-      "date": "2026-11-24",
-      "player": "Filippo Mané",
-      "club": "Borussia Dortmund",
-      "opponent": "Arsenal",
-      "competition": "UEFA Champions League",
-      "result": "1-1",
-      "minutes": 1,
-      "note": "1' in campo.",
-      "noteEn": "1 minutes played.",
       "source": "Dati partita",
       "fromApi": true
     }
