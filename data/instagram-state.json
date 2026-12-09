@@ -1059,6 +1059,18 @@
       "at": "2026-12-08T12:42:19.202Z",
       "category": "news",
       "players": []
+    },
+    "taccuino-del-giorno-9-dicembre-2026": {
+      "id": "18123796087968382",
+      "at": "2026-12-09T10:39:26.267Z",
+      "category": "taccuino",
+      "players": [
+        "Giovanni Leoni",
+        "Cher Ndour",
+        "David Bonacina",
+        "Issa Doumbia",
+        "Costantino Favasuli"
+      ]
     }
   },
   "failures": {
