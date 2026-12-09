@@ -1079,6 +1079,14 @@
       "players": [
         "Vincenzo Prisco"
       ]
+    },
+    "mane-il-difensore-di-magenta-che-sfida-l-inter-con-il-dortmu": {
+      "id": "17895736524511807",
+      "at": "2026-12-09T12:41:48.539Z",
+      "category": "news",
+      "players": [
+        "Filippo Mané"
+      ]
     }
   },
   "failures": {
@@ -1095,5 +1103,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-09T11:02:25.619Z"
+  "lastPostAt": "2026-12-09T12:41:48.539Z"
 }
