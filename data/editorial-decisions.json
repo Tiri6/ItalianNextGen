@@ -1,69 +1,74 @@
 {
   "version": 1,
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:37:40.351Z",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T09:48:21.873Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-09",
-    "mxfri1w5-4uyhp",
-    "mxfri208-28ugn",
-    "mxfri1wr-t7fcd",
-    "mxfri20a-qest7",
-    "mxfri1ux-jm6c6",
-    "mxfri200-n632g",
-    "mxfri1yy-dmqxa",
-    "mxfri1yz-f6q58",
-    "mxfri1vt-6n6yb",
-    "mxfri1vf-ynhh7",
-    "mxfri23a-4jtd7"
+    "mxfri21x-grgkn",
+    "mxh6y43k-72y2j",
+    "mxh6y44z-o3kwu",
+    "mxh6y47b-hz9kd",
+    "mxh6y410-usgw5",
+    "mxh6y45c-ca5d5",
+    "mxh6y45d-qq82u",
+    "mxh6y49e-2rcwf",
+    "mxh6y49r-dg02s",
+    "mxh6y49y-1pxeg",
+    "mxh6y49z-cukvs",
+    "mxh6y4a7-9oexh",
+    "mxh6y45d-db6en"
   ],
   "items": {
-    "taccuino-2026-12-09": {
-      "live": true,
-      "instagram": true
-    },
-    "mxfri1w5-4uyhp": {
-      "live": true,
-      "instagram": true
-    },
-    "mxfri208-28ugn": {
-      "live": true,
-      "instagram": true
-    },
-    "mxfri1wr-t7fcd": {
-      "live": true,
-      "instagram": true
-    },
-    "mxfri20a-qest7": {
-      "live": true,
-      "instagram": true
-    },
-    "mxfri1ux-jm6c6": {
-      "live": true,
-      "instagram": false
-    },
-    "mxfri200-n632g": {
-      "live": true,
-      "instagram": false
-    },
-    "mxfri1yy-dmqxa": {
-      "live": true,
-      "instagram": false
-    },
-    "mxfri1yz-f6q58": {
+    "mxfri21x-grgkn": {
       "live": false,
       "instagram": false
     },
-    "mxfri1vt-6n6yb": {
+    "mxh6y43k-72y2j": {
+      "live": true,
+      "instagram": true
+    },
+    "mxh6y44z-o3kwu": {
+      "live": true,
+      "instagram": true
+    },
+    "mxh6y47b-hz9kd": {
+      "live": true,
+      "instagram": true
+    },
+    "mxh6y410-usgw5": {
+      "live": true,
+      "instagram": true
+    },
+    "mxh6y45c-ca5d5": {
+      "live": false,
+      "instagram": false
+    },
+    "mxh6y45d-qq82u": {
+      "live": false,
+      "instagram": false
+    },
+    "mxh6y49e-2rcwf": {
       "live": true,
       "instagram": false
     },
-    "mxfri1vf-ynhh7": {
+    "mxh6y49r-dg02s": {
       "live": true,
       "instagram": false
     },
-    "mxfri23a-4jtd7": {
+    "mxh6y49y-1pxeg": {
+      "live": false,
+      "instagram": false
+    },
+    "mxh6y49z-cukvs": {
+      "live": true,
+      "instagram": false
+    },
+    "mxh6y4a7-9oexh": {
+      "live": true,
+      "instagram": false
+    },
+    "mxh6y45d-db6en": {
       "live": true,
       "instagram": false
     }
