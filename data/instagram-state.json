@@ -1095,6 +1095,16 @@
       "players": [
         "Leonardo Noah Bovio"
       ]
+    },
+    "esposito-esalta-favasuli-servono-giocatori-cosi-la-tecnica-n": {
+      "id": "18143089351710247",
+      "at": "2026-12-10T10:22:01.038Z",
+      "category": "news",
+      "players": [
+        "Francesco Pio Esposito",
+        "Sebastiano Esposito",
+        "Costantino Favasuli"
+      ]
     }
   },
   "failures": {
@@ -1111,5 +1121,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-09T14:22:22.155Z"
+  "lastPostAt": "2026-12-10T10:22:01.038Z"
 }
