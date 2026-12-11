@@ -1116,6 +1116,14 @@
         "Davide Bartesaghi",
         "Filippo Terracciano"
       ]
+    },
+    "ekhator-doppietta-hapoel-juventus-record-trezeguet": {
+      "id": "18113560628224849",
+      "at": "2026-12-11T07:55:24.046Z",
+      "category": "performance",
+      "players": [
+        "Jeff Ekhator"
+      ]
     }
   },
   "failures": {
@@ -1132,5 +1140,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-11T07:54:49.043Z"
+  "lastPostAt": "2026-12-11T07:55:24.046Z"
 }
