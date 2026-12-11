@@ -116,6 +116,23 @@ export function mergeEntry(list, entry) {
   return { list: [...kept, entry], replaced: list.length - kept.length };
 }
 
+// ---------- TETTO GIORNALIERO ----------
+// Il piano gratuito concede 100 richieste al giorno: noi ci fermiamo a 90, contando OGNI richiesta di tutti i giri
+// (redazione e "Aggiorna prestazioni") in data/apifootball-usage.json. Il giorno si azzera a mezzanotte UTC.
+export const DAILY_LIMIT = 90;
+const USAGE = path.join(ROOT, 'data', 'apifootball-usage.json');
+export async function reserveCall(file = USAGE, now = new Date()) {
+  const date = now.toISOString().slice(0, 10);
+  let u = { date, calls: 0 };
+  try { u = JSON.parse(await readFile(file, 'utf8')); }
+  catch (e) { if (e.code !== 'ENOENT') throw new Error('contatore chiamate illeggibile: per prudenza non chiamo'); }
+  if (u.date !== date) u = { date, calls: 0 };
+  if (u.calls >= DAILY_LIMIT) throw new Error(`tetto giornaliero di ${DAILY_LIMIT} chiamate raggiunto`);
+  u.calls++;
+  await writeFile(file, JSON.stringify(u) + '\n'); // scritto PRIMA di chiamare: conta anche le richieste fallite
+  return u.calls;
+}
+
 // ---------- API ----------
 let remaining = null;
 let lastCall = 0;
@@ -125,6 +142,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function api(pathAndQuery, key, retry = true) {
   const wait = lastCall + DELAY_MS - Date.now();
   if (wait > 0) await sleep(wait);
+  await reserveCall();
   lastCall = Date.now();
   const res = await fetch(`${API}${pathAndQuery}`, { headers: { 'x-apisports-key': key }, signal: AbortSignal.timeout(30000) });
   const r = res.headers.get('x-ratelimit-requests-remaining');

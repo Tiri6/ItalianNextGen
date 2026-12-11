@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: apifootball
+  cancel-in-progress: false
+
 jobs:
   prestazioni:
     runs-on: ubuntu-latest
@@ -23,6 +27,8 @@ jobs:
       APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -38,6 +44,7 @@ jobs:
           git add data/performances.json || true
           git add data/apifootball-state.json || true
           git add data/apifootball-status.json || true
+          git add data/apifootball-usage.json || true
           git diff --cached --quiet || git commit -m "aggiornate prestazioni ($(date +%F))"
           for i in 1 2 3; do
             git push && break
@@ -45,6 +52,6 @@ jobs:
               echo "::error::push fallito dopo 3 tentativi (probabile conflitto con un altro workflow che ha scritto su main nello stesso momento)"
               exit 1
             fi
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             sleep 5
           done

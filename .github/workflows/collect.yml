@@ -40,11 +40,17 @@ jobs:
     needs: controllo
     if: needs.controllo.outputs.salta != 'true'
     runs-on: ubuntu-latest
+    # In coda con "Aggiorna prestazioni": il contatore delle chiamate API va letto sempre aggiornato
+    concurrency:
+      group: apifootball
+      cancel-in-progress: false
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -105,6 +111,7 @@ jobs:
           git add data/performances.json || true
           git add data/apifootball-state.json || true
           git add data/apifootball-status.json || true
+          git add data/apifootball-usage.json || true
           git add data/scout-status.json || true
           git add data/review-queue.json || true
           git add src/content/news || true

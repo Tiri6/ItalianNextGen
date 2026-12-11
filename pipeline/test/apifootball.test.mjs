@@ -64,3 +64,14 @@ test('unione: la voce API sostituisce quella da articolo della stessa partita', 
   assert.ok(m.list.some((p) => p.fromApi));
   assert.ok(m.list.some((p) => p.opponent === 'Genoa'));
 });
+
+test('tetto giornaliero: mai oltre il limite, azzerato il giorno dopo', async () => {
+  const { reserveCall, DAILY_LIMIT } = await import('../apifootball.mjs');
+  const { mkdtemp } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const f = `${await mkdtemp(`${tmpdir()}/uso-`)}/u.json`;
+  const day = new Date('2026-12-11T10:00:00Z');
+  for (let i = 0; i < DAILY_LIMIT; i++) await reserveCall(f, day);
+  await assert.rejects(() => reserveCall(f, day), /tetto giornaliero/);
+  assert.equal(await reserveCall(f, new Date('2026-12-12T00:01:00Z')), 1);
+});
