@@ -1,75 +1,40 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T09:48:21.873Z",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T07:47:43.875Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "mxfri21x-grgkn",
-    "mxh6y43k-72y2j",
-    "mxh6y44z-o3kwu",
-    "mxh6y47b-hz9kd",
-    "mxh6y410-usgw5",
-    "mxh6y45c-ca5d5",
-    "mxh6y45d-qq82u",
-    "mxh6y49e-2rcwf",
-    "mxh6y49r-dg02s",
-    "mxh6y49y-1pxeg",
-    "mxh6y49z-cukvs",
-    "mxh6y4a7-9oexh",
-    "mxh6y45d-db6en"
+    "mxime7gi-a8i7w",
+    "mxime7pg-yra70",
+    "mxime7ow-r1gox",
+    "mxime7ow-ywxtd",
+    "mxime7pk-wpag9",
+    "mxime7u1-af4rt"
   ],
   "items": {
-    "mxfri21x-grgkn": {
-      "live": false,
+    "mxime7gi-a8i7w": {
+      "live": true,
       "instagram": false
     },
-    "mxh6y43k-72y2j": {
+    "mxime7pg-yra70": {
+      "live": true,
+      "instagram": false
+    },
+    "mxime7ow-r1gox": {
+      "live": true,
+      "instagram": false
+    },
+    "mxime7ow-ywxtd": {
+      "live": true,
+      "instagram": false
+    },
+    "mxime7pk-wpag9": {
       "live": true,
       "instagram": true
     },
-    "mxh6y44z-o3kwu": {
-      "live": true,
-      "instagram": true
-    },
-    "mxh6y47b-hz9kd": {
-      "live": true,
-      "instagram": true
-    },
-    "mxh6y410-usgw5": {
-      "live": true,
-      "instagram": true
-    },
-    "mxh6y45c-ca5d5": {
+    "mxime7u1-af4rt": {
       "live": false,
-      "instagram": false
-    },
-    "mxh6y45d-qq82u": {
-      "live": false,
-      "instagram": false
-    },
-    "mxh6y49e-2rcwf": {
-      "live": true,
-      "instagram": false
-    },
-    "mxh6y49r-dg02s": {
-      "live": true,
-      "instagram": false
-    },
-    "mxh6y49y-1pxeg": {
-      "live": false,
-      "instagram": false
-    },
-    "mxh6y49z-cukvs": {
-      "live": true,
-      "instagram": false
-    },
-    "mxh6y4a7-9oexh": {
-      "live": true,
-      "instagram": false
-    },
-    "mxh6y45d-db6en": {
-      "live": true,
       "instagram": false
     }
   }
