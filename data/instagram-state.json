@@ -1105,6 +1105,17 @@
         "Sebastiano Esposito",
         "Costantino Favasuli"
       ]
+    },
+    "camarda-primo-gol-milan-sunderland-europa-league": {
+      "id": "18108781370633746",
+      "at": "2026-12-11T07:54:49.043Z",
+      "category": "performance",
+      "players": [
+        "Francesco Camarda",
+        "Alphadjo Cissè",
+        "Davide Bartesaghi",
+        "Filippo Terracciano"
+      ]
     }
   },
   "failures": {
@@ -1121,5 +1132,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-10T10:22:01.038Z"
+  "lastPostAt": "2026-12-11T07:54:49.043Z"
 }
