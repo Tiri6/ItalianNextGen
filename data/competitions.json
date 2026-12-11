@@ -1044,6 +1044,13 @@
           "away": "Francia",
           "result": "3-0",
           "_autoResult": true
+        },
+        {
+          "date": "2026-12-13",
+          "stage": "Finale · Doha · ore 17 italiane",
+          "stageEn": "Final · Doha · 5pm CET",
+          "home": "Italia",
+          "away": "Spagna"
         }
       ],
       "events": [
@@ -1069,8 +1076,8 @@
         },
         {
           "date": "2026-12-13",
-          "label": "Finale allo stadio Khalifa, Doha",
-          "labelEn": "Final at Khalifa Stadium, Doha"
+          "label": "Finale: Italia-Spagna, stadio Khalifa (ore 17)",
+          "labelEn": "Final: Italy v Spain, Khalifa Stadium (5pm CET)"
         }
       ],
       "newsKeywords": [
