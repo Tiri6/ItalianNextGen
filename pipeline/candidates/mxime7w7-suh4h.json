@@ -12,5 +12,15 @@
   "players": [],
   "category": "news",
   "score": 7,
-  "status": "pending"
+  "status": "pending",
+  "draft": {
+    "title": "Under 16, Costantino convoca 22 azzurrini per le amichevoli in Portogallo",
+    "titleEn": "Italy U16, Costantino names 22 squad for Portugal friendlies",
+    "excerpt": "Il commissario tecnico ha ufficializzato la rosa per i test match contro i lusitani in programma a metà dicembre. Tra i convocati figura Francesco Buondonno del Napoli.",
+    "excerptEn": "The national coach has announced the squad for the matches scheduled for mid-December against the Portuguese side. Naples forward Francesco Buondonno is among the selected players.",
+    "bodyIt": "Giovanni Costantino ha reso nota la lista dei 22 convocati dell'Italia Under 16 per le due amichevoli contro il Portogallo. La prima sfida è in calendario mercoledì 16 dicembre alle 12 presso lo stadio municipale Domingos Carrilho Patalino di Elvas, mentre il secondo incontro si disputerà venerdì 18 dicembre, alla medesima ora, nello stadio Capitão César Correia di Campo Maior.\n\nIl raduno della squadra è fissato per domenica 13 dicembre a Roma, con partenza verso Lisbona nella mattina di martedì 15 dicembre. Tra i nomi chiamati spicca Francesco Buondonno, attaccante del Napoli, insieme a un gruppo che include elementi provenienti dalle principali società italiane e da alcuni club europei: dal Milan al Dortmund, dall'Inter al Benfica.\n\nL'elenco è completato da ventuno altri calciatori tra portieri, difensori e centrocampisti, con una rappresentanza significativa da Atalanta, Milan e altre formazioni di serie A e cadetteria.",
+    "bodyEn": "Giovanni Costantino has announced the 22-player squad for Italy's U16 friendlies against Portugal. The first match is scheduled for Wednesday, December 16 at 12:00 at Domingos Carrilho Patalino municipal stadium in Elvas, with the second fixture set for Friday, December 18 at the same time at Capitão César Correia stadium in Campo Maior.\n\nThe team will gather on Sunday, December 13 in Rome before departing for Lisbon on the morning of Tuesday, December 15. Among the selected players is Francesco Buondonno, forward from Naples, as part of a squad that also includes talents from Italy's top clubs and several European sides, including Milan, Borussia Dortmund, Inter and Benfica.\n\nThe complete roster comprises twenty-one additional outfield players across all positions, with notable representation from Atalanta, Milan and other Serie A and Serie B clubs.",
+    "_fromSource": true,
+    "_sourceDate": "2026-12-11T00:50:00.000Z"
+  }
 }
