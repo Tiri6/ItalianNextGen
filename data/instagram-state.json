@@ -1130,6 +1130,14 @@
       "at": "2026-12-11T09:42:19.662Z",
       "category": "news",
       "players": []
+    },
+    "rao-segna-ma-il-pisa-non-basta-dovevamo-essere-piu-cinici": {
+      "id": "17900891184416420",
+      "at": "2026-12-13T08:01:43.929Z",
+      "category": "performance",
+      "players": [
+        "Emanuele Rao"
+      ]
     }
   },
   "failures": {
@@ -1146,5 +1154,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-11T09:42:19.662Z"
+  "lastPostAt": "2026-12-13T08:01:43.929Z"
 }
