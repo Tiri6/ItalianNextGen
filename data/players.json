@@ -1547,6 +1547,17 @@
         "Jacopo Landi Lazio",
         "Jacopo Landi Under 17"
       ]
+    },
+    {
+      "name": "Matteo Dagasso",
+      "club": "Venezia",
+      "role": "Centrocampista",
+      "born": 2004,
+      "status": "serie-a",
+      "queries": [
+        "Matteo Dagasso",
+        "Matteo Dagasso Venezia"
+      ]
     }
   ],
   "extraQueries": [
