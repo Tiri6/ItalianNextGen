@@ -1138,6 +1138,16 @@
       "players": [
         "Emanuele Rao"
       ]
+    },
+    "finale-mondiale-u17-italia-spagna-anteprima-percorso-formazioni": {
+      "id": "18181911472455790",
+      "at": "2026-12-13T15:39:18.740Z",
+      "category": "news",
+      "players": [
+        "Federico Croci",
+        "Diego Perillo",
+        "Jacopo Landi"
+      ]
     }
   },
   "failures": {
@@ -1154,5 +1164,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-13T08:01:43.929Z"
+  "lastPostAt": "2026-12-13T15:39:18.740Z"
 }
