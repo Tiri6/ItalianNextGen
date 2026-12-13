@@ -1050,7 +1050,9 @@
           "stage": "Finale · Doha · ore 17 italiane",
           "stageEn": "Final · Doha · 5pm CET",
           "home": "Italia",
-          "away": "Spagna"
+          "away": "Spagna",
+          "result": "3-0",
+          "_autoResult": true
         }
       ],
       "events": [
