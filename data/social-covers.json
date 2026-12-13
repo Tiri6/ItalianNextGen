@@ -27,5 +27,11 @@
   "club": "Italia",
   "kind": "europei",
   "label": "Euro U21"
+ },
+ "finale-mondiale-u17-italia-spagna-anteprima-percorso-formazioni": {
+  "type": "stadiocoppa",
+  "club": "Italia",
+  "kind": "mondiali",
+  "label": "Doha"
  }
 }
