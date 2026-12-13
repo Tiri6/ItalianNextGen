@@ -1,40 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T07:47:43.875Z",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T07:45:47.678Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "mxime7gi-a8i7w",
-    "mxime7pg-yra70",
-    "mxime7ow-r1gox",
-    "mxime7ow-ywxtd",
-    "mxime7pk-wpag9",
-    "mxime7u1-af4rt"
+    "mxlh97mm-l5ihg",
+    "mxlh97nr-f1ewp",
+    "mxk1t6ws-ed7mk",
+    "mxlh97ym-1gb25",
+    "mxlh97x7-q6mab"
   ],
   "items": {
-    "mxime7gi-a8i7w": {
+    "mxlh97mm-l5ihg": {
       "live": true,
       "instagram": false
     },
-    "mxime7pg-yra70": {
-      "live": true,
-      "instagram": false
-    },
-    "mxime7ow-r1gox": {
-      "live": true,
-      "instagram": false
-    },
-    "mxime7ow-ywxtd": {
-      "live": true,
-      "instagram": false
-    },
-    "mxime7pk-wpag9": {
+    "mxlh97nr-f1ewp": {
       "live": true,
       "instagram": true
     },
-    "mxime7u1-af4rt": {
-      "live": false,
+    "mxk1t6ws-ed7mk": {
+      "live": true,
+      "instagram": false
+    },
+    "mxlh97ym-1gb25": {
+      "live": true,
+      "instagram": false
+    },
+    "mxlh97x7-q6mab": {
+      "live": true,
       "instagram": false
     }
   }
