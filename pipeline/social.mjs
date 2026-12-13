@@ -153,6 +153,30 @@ function decideArt(a) {
   return pool.length ? { type: 'maglia', club: pickSeeded(pool, a.slug) } : null;
 }
 
+// Cover celebrativa (type "festa" in data/social-covers.json): coppa grande al centro, raggi, coriandoli tricolore,
+// scritta grande (art.headline) e sottotitolo (art.label). Per titoli vinti dalle nazionali.
+function svgFesta({ category }, art) {
+  let seed = 7; const rnd = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
+  const cols = ['#009246', '#f4f6fa', '#ce2b37', '#f0c94a', '#ffe27a'];
+  const confetti = Array.from({ length: 90 }, () => {
+    const x = rnd() * 1080, y = 300 + rnd() * 760, w = 10 + rnd() * 14, h = 5 + rnd() * 8, r = rnd() * 180;
+    return `<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="${cols[Math.floor(rnd() * cols.length)]}" opacity="${(0.6 + rnd() * 0.4).toFixed(2)}" transform="rotate(${r.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})"/>`;
+  }).join('');
+  const rays = Array.from({ length: 18 }, (_, i) => {
+    const a1 = (i * 20) * Math.PI / 180, a2 = (i * 20 + 9) * Math.PI / 180, cx = 540, cy = 700, R = 900;
+    return `<path d="M${cx},${cy} L${(cx + R * Math.cos(a1)).toFixed(0)},${(cy + R * Math.sin(a1)).toFixed(0)} L${(cx + R * Math.cos(a2)).toFixed(0)},${(cy + R * Math.sin(a2)).toFixed(0)} Z" fill="#ffe27a" opacity=".07"/>`;
+  }).join('');
+  const head = esc((art.headline ?? 'CAMPIONI DEL MONDO').toUpperCase());
+  const sub = art.label ? `<text x="540" y="1010" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" fill="#0b2440" letter-spacing="4">${esc(art.label.toUpperCase())}</text>` : '';
+  return `<svg width="1080" height="1080" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg" cx=".5" cy=".62" r=".75"><stop offset="0" stop-color="#2a6fbf"/><stop offset=".55" stop-color="#12437a"/><stop offset="1" stop-color="#0a2340"/></radialGradient><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1080" fill="url(#bg)"/>${rays}<circle cx="540" cy="700" r="330" fill="url(#glow)"/>${confetti}
+<g transform="translate(80,90)"><rect width="26" height="56" fill="#009246"/><rect x="26" width="26" height="56" fill="#f4f6fa"/><rect x="52" width="26" height="56" fill="#ce2b37"/><text x="100" y="42" font-family="DejaVu Sans, sans-serif" font-size="42" font-weight="bold" fill="#eef5fc">ITALIAN <tspan fill="#f0c94a">NEXT GEN</tspan></text></g>
+<rect x="80" y="196" width="${(CAT[category]?.length ?? 4) * 24 + 50}" height="56" rx="6" fill="#f0c94a"/><text x="105" y="236" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#0b2440">${CAT[category] ?? 'NEWS'}</text>
+<text x="540" y="358" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="${head.length > 16 ? 76 : 92}" font-weight="bold" fill="#f0c94a" stroke="#0b2440" stroke-width="3" paint-order="stroke">${head}</text>
+${trophySvg('mondiali', { scale: 1.12, x: 372, y: 400 })}
+<rect x="0" y="960" width="1080" height="80" fill="#f0c94a"/><rect x="0" y="952" width="360" height="8" fill="#009246"/><rect x="360" y="952" width="360" height="8" fill="#f4f6fa"/><rect x="720" y="952" width="360" height="8" fill="#ce2b37"/>${sub}</svg>`;
+}
+
 function svgArt({ title, category }, art) {
   const club = CLUBS[art.club] ?? CLUBS.Italia;
   let lines = wrap(title, 27, 4), fs = 54, lh = 70;
@@ -214,7 +238,7 @@ for (const f of files) {
   const excerpt = fm.match(/^excerpt:\s*"(.*)"/m)?.[1] ?? '';
   const competitions = [...(fm.match(/^competitions:\s*\[(.*)\]/m)?.[1] ?? '').matchAll(/"([^"]+)"/g)].map((m) => m[1]);
   const art = COVER_OVERRIDES[slug] ?? decideArt({ slug, title, excerpt, category, players, competitions });
-  const svg = art ? svgArt({ title, category }, art) : svgClassic({ title, category, players });
+  const svg = art?.type === 'festa' ? svgFesta({ category }, art) : art ? svgArt({ title, category }, art) : svgClassic({ title, category, players });
   if (process.env.SOCIAL_DEBUG) console.log(`${art ? art.type + (art.club ? ':' + art.club : '') : 'classica'}  ←  ${title.slice(0, 70)}`);
   await sharp(Buffer.from(svg)).jpeg({ quality: 88 }).toFile(dest);
   made++;
