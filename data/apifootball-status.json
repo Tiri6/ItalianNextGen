@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-13T06:43:28.695Z",
-  "msg": "❌ 2026-12-13, 2026-12-12: partite da leggere 0, prestazioni 0, richieste 0",
-  "remaining": 99,
+  "at": "2026-12-14T06:44:35.017Z",
+  "msg": "❌ 2026-12-14, 2026-12-13: partite da leggere 0, prestazioni 0, richieste 0",
+  "remaining": null,
   "errors": [
-    "2026-12-13: API: Your account is suspended, check on https://dashboard.api-football.com.",
-    "2026-12-12: API: Your account is suspended, check on https://dashboard.api-football.com."
+    "2026-12-14: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.",
+    "2026-12-13: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key."
   ]
 }
