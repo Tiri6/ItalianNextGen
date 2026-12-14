@@ -1160,6 +1160,26 @@
         "Thomas Corigliano",
         "Andrea Donato"
       ]
+    },
+    "taccuino-del-giorno-14-dicembre-2026": {
+      "id": "18133014224482008",
+      "at": "2026-12-14T08:01:49.444Z",
+      "category": "taccuino",
+      "players": [
+        "Emanuele Rao",
+        "Alphadjo Cissè",
+        "Davide Bartesaghi",
+        "Filippo Terracciano"
+      ]
+    },
+    "italia-campione-del-mondo-under-17-spagna-battuta-3-1-a-doha": {
+      "id": "18135326971697958",
+      "at": "2026-12-14T08:02:18.326Z",
+      "category": "performance",
+      "players": [
+        "Diego Perillo",
+        "Jacopo Landi"
+      ]
     }
   },
   "failures": {
@@ -1176,5 +1196,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-13T15:39:18.740Z"
+  "lastPostAt": "2026-12-14T08:02:18.326Z"
 }
