@@ -1,34 +1,89 @@
 {
   "version": 1,
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T07:45:47.678Z",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T07:54:38.588Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "mxlh97mm-l5ihg",
-    "mxlh97nr-f1ewp",
-    "mxk1t6ws-ed7mk",
-    "mxlh97ym-1gb25",
-    "mxlh97x7-q6mab"
+    "taccuino-2026-12-14",
+    "mxmwqi3g-e7rm9",
+    "mxmwqi34-2eqed",
+    "mxmwqi3g-ky3j5",
+    "mxmwqi3h-qzy6j",
+    "mxmwqi3z-4j3ux",
+    "mxmwqia8-afxix",
+    "mxmwqi3c-in4cc",
+    "mxmwqi39-qwulv",
+    "mxmwqi33-5iola",
+    "mxmwqi31-ptc7c",
+    "mxmwqi32-flwdh",
+    "mxmwqi33-bjbcr",
+    "mxmwqi36-4bwzf",
+    "mxmwqi3e-yyzvu",
+    "mxmwqhyr-aecz8"
   ],
   "items": {
-    "mxlh97mm-l5ihg": {
-      "live": true,
-      "instagram": false
-    },
-    "mxlh97nr-f1ewp": {
+    "taccuino-2026-12-14": {
       "live": true,
       "instagram": true
     },
-    "mxk1t6ws-ed7mk": {
+    "mxmwqi3g-e7rm9": {
+      "live": true,
+      "instagram": true
+    },
+    "mxmwqi34-2eqed": {
+      "live": true,
+      "instagram": true
+    },
+    "mxmwqi3g-ky3j5": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi3h-qzy6j": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi3z-4j3ux": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqia8-afxix": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi3c-in4cc": {
       "live": true,
       "instagram": false
     },
-    "mxlh97ym-1gb25": {
+    "mxmwqi39-qwulv": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi33-5iola": {
       "live": true,
       "instagram": false
     },
-    "mxlh97x7-q6mab": {
+    "mxmwqi31-ptc7c": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi32-flwdh": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi33-bjbcr": {
+      "live": true,
+      "instagram": false
+    },
+    "mxmwqi36-4bwzf": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqi3e-yyzvu": {
+      "live": false,
+      "instagram": false
+    },
+    "mxmwqhyr-aecz8": {
       "live": true,
       "instagram": false
     }
