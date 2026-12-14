@@ -938,7 +938,7 @@
       "id": "mondiale-u17-2026",
       "teamId": "u17",
       "team": "Under 17",
-      "phase": "in-corso",
+      "phase": "conclusa",
       "period": "19 nov – 13 dic 2026 · Qatar",
       "periodEn": "19 Nov – 13 Dec 2026 · Qatar",
       "short": "Mondiale U17",
@@ -970,8 +970,8 @@
         },
         {
           "edition": "2026",
-          "winner": "in corso in Qatar",
-          "winnerEn": "ongoing in Qatar"
+          "winner": "Italia (3-1 alla Spagna)",
+          "winnerEn": "Italy (3-1 vs Spain)"
         }
       ],
       "italy": "Mai vinto — e mai arrivati da campioni d'Europa in carica come stavolta. Sorteggiata nel Gruppo E con Uzbekistan, Costa d'Avorio e Giamaica, la squadra di Daniele Franceschini può giocarsi davvero il titolo mondiale.",
@@ -1051,8 +1051,7 @@
           "stageEn": "Final · Doha · 5pm CET",
           "home": "Italia",
           "away": "Spagna",
-          "result": "3-0",
-          "_autoResult": true
+          "result": "3-1"
         }
       ],
       "events": [
