@@ -1,89 +1,84 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T07:54:38.588Z",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T10:41:05.201Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-14",
-    "mxmwqi3g-e7rm9",
-    "mxmwqi34-2eqed",
-    "mxmwqi3g-ky3j5",
-    "mxmwqi3h-qzy6j",
-    "mxmwqi3z-4j3ux",
-    "mxmwqia8-afxix",
-    "mxmwqi3c-in4cc",
-    "mxmwqi39-qwulv",
-    "mxmwqi33-5iola",
-    "mxmwqi31-ptc7c",
-    "mxmwqi32-flwdh",
-    "mxmwqi33-bjbcr",
-    "mxmwqi36-4bwzf",
-    "mxmwqi3e-yyzvu",
-    "mxmwqhyr-aecz8"
+    "mxnyq043-ypptk",
+    "mxnyq05u-7c1qt",
+    "mxnyq060-9yu4b",
+    "mxnyq06p-4fwbh",
+    "mxoc5336-avk48",
+    "mxnyq0b8-9jspx",
+    "mxoc537r-s76r0",
+    "mxnyq07m-vf6ol",
+    "mxnyq0ag-j1elv",
+    "mxnyq07i-qne12",
+    "mxnyq07j-ggy4i",
+    "mxnyq0ap-59h2e",
+    "mxnyq07n-2r2rr",
+    "mxnyq07n-an4pq",
+    "mxnyq085-3fmlu"
   ],
   "items": {
-    "taccuino-2026-12-14": {
+    "mxnyq043-ypptk": {
+      "live": false,
+      "instagram": false
+    },
+    "mxnyq05u-7c1qt": {
+      "live": true,
+      "instagram": false
+    },
+    "mxnyq060-9yu4b": {
       "live": true,
       "instagram": true
     },
-    "mxmwqi3g-e7rm9": {
+    "mxnyq06p-4fwbh": {
       "live": true,
       "instagram": true
     },
-    "mxmwqi34-2eqed": {
+    "mxoc5336-avk48": {
+      "live": false,
+      "instagram": false
+    },
+    "mxnyq0b8-9jspx": {
       "live": true,
       "instagram": true
     },
-    "mxmwqi3g-ky3j5": {
+    "mxoc537r-s76r0": {
       "live": false,
       "instagram": false
     },
-    "mxmwqi3h-qzy6j": {
-      "live": false,
-      "instagram": false
-    },
-    "mxmwqi3z-4j3ux": {
-      "live": false,
-      "instagram": false
-    },
-    "mxmwqia8-afxix": {
-      "live": false,
-      "instagram": false
-    },
-    "mxmwqi3c-in4cc": {
+    "mxnyq07m-vf6ol": {
       "live": true,
       "instagram": false
     },
-    "mxmwqi39-qwulv": {
+    "mxnyq0ag-j1elv": {
       "live": false,
       "instagram": false
     },
-    "mxmwqi33-5iola": {
+    "mxnyq07i-qne12": {
       "live": true,
       "instagram": false
     },
-    "mxmwqi31-ptc7c": {
+    "mxnyq07j-ggy4i": {
       "live": false,
       "instagram": false
     },
-    "mxmwqi32-flwdh": {
-      "live": false,
-      "instagram": false
-    },
-    "mxmwqi33-bjbcr": {
+    "mxnyq0ap-59h2e": {
       "live": true,
       "instagram": false
     },
-    "mxmwqi36-4bwzf": {
-      "live": false,
+    "mxnyq07n-2r2rr": {
+      "live": true,
       "instagram": false
     },
-    "mxmwqi3e-yyzvu": {
-      "live": false,
+    "mxnyq07n-an4pq": {
+      "live": true,
       "instagram": false
     },
-    "mxmwqhyr-aecz8": {
+    "mxnyq085-3fmlu": {
       "live": true,
       "instagram": false
     }
