@@ -1186,6 +1186,12 @@
       "at": "2026-12-14T09:42:03.109Z",
       "category": "performance",
       "players": []
+    },
+    "under-17-il-mondiale-e-solo-l-inizio-la-sfida-vera-arriva-ad": {
+      "id": "18149257588591809",
+      "at": "2026-12-15T12:02:05.206Z",
+      "category": "performance",
+      "players": []
     }
   },
   "failures": {
@@ -1202,5 +1208,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-14T09:42:03.109Z"
+  "lastPostAt": "2026-12-15T12:02:05.206Z"
 }
