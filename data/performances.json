@@ -2,6 +2,33 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-14",
+      "player": "Diego Perillo",
+      "club": "",
+      "opponent": "Spagna",
+      "competition": "Mondiali Under 17",
+      "result": "3-1",
+      "goals": 1,
+      "assists": 1,
+      "note": "Ha avviato l'azione del primo gol e ha segnato il 2-1 sfruttando un retropassaggio impreciso",
+      "noteEn": "Started the action for the first goal and scored the 2-1 by exploiting an imprecise backpass",
+      "source": "sport2u.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWtsZVJrOEZXeXZzUUxpbkNkbEYyV1BNREx5dS1GTEJzZENHanVfbVpQZjJOX1MzWTZlM2RNWUo5X0trU3JwUFFsZjdUdmRGRVNHdHJ5T0F5aVA2ZXhRRHhXb1JnUmtKUU5MTHFRdUw3VHNqUUd1R2JaUXJVNWw5WEVhT2xBWnVIVnlKX2x3cENwRHBrYnBWUUNLLWoxSXNGUHh2M1ZWa1VLRG5lcHVoXzNnVVVxdmFRcWNZMTJhb09lZUszZFQyVWMzYnZfVzFvVEFoM01NQjlGWTB2b01XMmNPajJsYmxXX3dGLUhCMzE4cHhINVlJMlJEMlM?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "player": "Jacopo Landi",
+      "club": "",
+      "opponent": "Spagna",
+      "competition": "Mondiali Under 17",
+      "result": "3-1",
+      "goals": 1,
+      "note": "Ha sbloccato la partita al secondo minuto finalizzando un'azione avviata da Perillo",
+      "noteEn": "Unlocked the match in the second minute by finishing an action started by Perillo",
+      "source": "sport2u.tv",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWtsZVJrOEZXeXZzUUxpbkNkbEYyV1BNREx5dS1GTEJzZENHanVfbVpQZjJOX1MzWTZlM2RNWUo5X0trU3JwUFFsZjdUdmRGRVNHdHJ5T0F5aVA2ZXhRRHhXb1JnUmtKUU5MTHFRdUw3VHNqUUd1R2JaUXJVNWw5WEVhT2xBWnVIVnlKX2x3cENwRHBrYnBWUUNLLWoxSXNGUHh2M1ZWa1VLRG5lcHVoXzNnVVVxdmFRcWNZMTJhb09lZUszZFQyVWMzYnZfVzFvVEFoM01NQjlGWTB2b01XMmNPajJsYmxXX3dGLUhCMzE4cHhINVlJMlJEMlM?oc=5"
+    },
+    {
       "date": "2026-12-13",
       "player": "Emanuele Rao",
       "club": "Pisa",
@@ -186,18 +213,6 @@
       "noteEn": "Opened the scoring in the round of 16 match with an effective operation at the end of the first half",
       "source": "ACF Fiorentina",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CM0gxMU14X2JacVpTR3RZMHZQMHRqdDFWT3llbE5DWDVKTUVjTkhhUlU2cXY4dWpmTjNsTDVTelExZFZ2RkdON2ZNX05EMHBLNjR3Vl9XeHN5bXJzeTdZMVJHLTZZSEx1Q2M0NQ?oc=5"
-    },
-    {
-      "date": "2026-11-30",
-      "player": "Tommaso Vannucchi",
-      "club": "Benevento",
-      "opponent": "Palermo",
-      "competition": "",
-      "result": "0-3",
-      "note": "Ultimo baluardo della difesa, stoppando almeno due occasioni, non può nulla sui tre gol incassati.",
-      "noteEn": "Last defensive bastion, stopping at least two chances, powerless against the three goals conceded.",
-      "source": "Calcio Benevento",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZG9XRURVZDB4WHVpYjMzSFV1Sm9ON3RmZ18xSGZUcmZzQ3BFNDJnMnJlRkxEQS1TeFpyN2lYckxGV0daeTZpMWxLTUdTX01MYlhkTTNzM3BHMWQ1V2hOZHgxOWRkY2xOVjNqRWJBYlNNcHgxdE9ZTWtkOE9ibkxEaHhEbzJXTVZzakE2UFp5OEEtMEVId0xzOWZnZ1p2VlE1MjJFcGFsMkRtTHdq?oc=5"
     }
   ]
 }
