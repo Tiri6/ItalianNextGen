@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-15T06:43:35.687Z",
-  "msg": "❌ 2026-12-15, 2026-12-14: partite da leggere 0, prestazioni 0, richieste 0",
+  "at": "2026-12-16T01:55:09.493Z",
+  "msg": "❌ 2026-12-16, 2026-12-15: partite da leggere 0, prestazioni 0, richieste 0",
   "remaining": null,
   "errors": [
-    "2026-12-15: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.",
-    "2026-12-14: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key."
+    "2026-12-16: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.",
+    "2026-12-15: API: Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key."
   ]
 }

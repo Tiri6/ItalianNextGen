@@ -2,6 +2,18 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-15",
+      "player": "Simone Pafundi",
+      "club": "Catanzaro",
+      "opponent": "Modena",
+      "competition": "Serie B",
+      "result": "0-1",
+      "note": "Rientrato dopo uno stop, risulta troppo concentrato sulla giocata personale e perde fluidità di lettura",
+      "noteEn": "Returned after an injury layoff, appears too focused on personal play and loses reading fluidity",
+      "source": "Us Catanzaro Calcio News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2YwWlliVFh0WkZpVnBPZnE0RmlfSGY4LWJWUUR6elQtOTZscklrVlRXTnBnNnZYTm45MDRvcVJ5bFNpbXVNeG11VjZuUXlESl9BTDJaT3ByN0l5SzhKR0hxYjJFdzQxR1A2bWhsbzdnRXpLMC1wVUozeGJpbWM5TFIzTDhCSmV2NWJJUEN1Z0lhbE9qdUlJVTl1QWExS3djdmJMcW93Nmtwdng5a0VpSmJlWk15Z253ODhOLWY2clJFaVBu?oc=5"
+    },
+    {
       "date": "2026-12-14",
       "player": "Diego Perillo",
       "club": "",
