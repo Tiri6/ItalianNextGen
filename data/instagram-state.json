@@ -1192,6 +1192,12 @@
       "at": "2026-12-15T12:02:05.206Z",
       "category": "performance",
       "players": []
+    },
+    "mondiale-u17-azzurro-ora-serve-fiducia-dai-club": {
+      "id": "17911364199673178",
+      "at": "2026-12-16T12:01:48.608Z",
+      "category": "news",
+      "players": []
     }
   },
   "failures": {
@@ -1208,5 +1214,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-15T12:02:05.206Z"
+  "lastPostAt": "2026-12-16T12:01:48.608Z"
 }
