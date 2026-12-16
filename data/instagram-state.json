@@ -1198,6 +1198,12 @@
       "at": "2026-12-16T12:01:48.608Z",
       "category": "news",
       "players": []
+    },
+    "potenza-capolista-serie-c-giovani-italiani-museo": {
+      "id": "17923854735532315",
+      "at": "2026-12-16T13:22:40.746Z",
+      "category": "news",
+      "players": []
     }
   },
   "failures": {
@@ -1214,5 +1220,5 @@
     "taccuino-del-giorno-7-dicembre-2026": 1,
     "taccuino-del-giorno-8-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-16T12:01:48.608Z"
+  "lastPostAt": "2026-12-16T13:22:40.746Z"
 }
