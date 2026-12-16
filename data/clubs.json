@@ -392,5 +392,14 @@
    "Deportivo",
    "Depor"
   ]
+ },
+ "Potenza": {
+  "c1": "#c8102e",
+  "c2": "#1b3a8c",
+  "pattern": "stripes",
+  "stadium": "Alfredo Viviani",
+  "alias": [
+   "rossoblù lucani"
+  ]
  }
 }

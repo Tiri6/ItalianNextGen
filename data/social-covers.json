@@ -38,5 +38,10 @@
   "type": "festa",
   "headline": "Campioni del mondo",
   "label": "Mondiale Under 17 · Doha 2026"
+ },
+ "potenza-capolista-serie-c-giovani-italiani-museo": {
+  "type": "stadio",
+  "club": "Potenza",
+  "label": "Viviani"
  }
 }
