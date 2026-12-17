@@ -1204,6 +1204,19 @@
       "at": "2026-12-16T13:22:40.746Z",
       "category": "news",
       "players": []
+    },
+    "taccuino-del-giorno-17-dicembre-2026": {
+      "id": "18386713840215121",
+      "at": "2026-12-17T09:05:00.947Z",
+      "category": "taccuino",
+      "players": [
+        "Federico Croci",
+        "Honest Ahanor",
+        "Diego Perillo",
+        "Marcello Fugazzola",
+        "Tommaso Rubino",
+        "Massimo Pessina"
+      ]
     }
   },
   "failures": {
