@@ -1217,6 +1217,12 @@
         "Tommaso Rubino",
         "Massimo Pessina"
       ]
+    },
+    "mondiali-2030-posti-confederazioni-europa-sedici-italia": {
+      "id": "18104221937431827",
+      "at": "2026-12-17T11:44:16.736Z",
+      "category": "news",
+      "players": []
     }
   },
   "failures": {
@@ -1234,5 +1240,5 @@
     "taccuino-del-giorno-8-dicembre-2026": 1,
     "taccuino-del-giorno-17-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-16T13:22:40.746Z"
+  "lastPostAt": "2026-12-17T11:44:16.736Z"
 }
