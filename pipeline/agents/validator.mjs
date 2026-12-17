@@ -55,6 +55,21 @@ const STRONG_NAZ = /\bnazionale\b|\bitalia\b|\bunder ?\d{2}\b|\bu\d{2}\b|\bct\b|
 const AGGREGATOR_PAGE_RE = /^[\p{L}'’.]+(?:\s+[\p{L}'’.]+){1,3}\s+[-–|]\s+(?:Virgilio|Sky Sport|Tuttosport|Transfermarkt|Gazzetta\.it)\s*$/u;
 export const isAggregatorPage = (title) => AGGREGATOR_PAGE_RE.test(String(title ?? '').trim());
 
+// Controllo sulla BOZZA: il titolo della fonte può non dire lo sport (es. FIGC «Rimonta e riscatto, gli
+// Azzurrini vincono 5-4…» era futsal U19, 17 dic 2026). Calcio a 5 / futsal si cerca ovunque, testo compreso
+// (termini univoci); gli altri sport e il femminile solo su titolo e sommario italiani (l'inglese darebbe
+// falsi positivi, es. «rally»).
+const FUTSAL_KW = /futsal|calcio a (5|cinque)\b|five-a-side/i;
+const DRAFT_WOMEN_KW = /femminil|calciatric|\bwomen\b|\bazzurrine\b/i; // «azzurre» da solo è ambiguo («selezioni azzurre»)
+export function draftReject(draft) {
+  if (!draft) return null;
+  const all = [draft.title, draft.titleEn, draft.excerpt, draft.excerptEn, draft.bodyIt, draft.bodyEn].filter(Boolean).join(' ');
+  if (FUTSAL_KW.test(all)) return 'altro sport (calcio a 5)';
+  if (DRAFT_WOMEN_KW.test(`${draft.title ?? ''} ${draft.titleEn ?? ''}`)) return 'calcio femminile';
+  if (OTHER_SPORTS_KW.test(`${draft.title ?? ''} ${draft.excerpt ?? ''}`)) return 'altro sport';
+  return null;
+}
+
 export function editorialReject(title, hasPlayers = false) {
   if (isAggregatorPage(title)) return 'pagina riepilogativa senza data';
   // Il titolo di Google News finisce con " - Testata" (es. "- road tv italia"): non fa parte della notizia

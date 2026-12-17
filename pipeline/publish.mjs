@@ -20,7 +20,7 @@ import { readFile, writeFile, readdir, rename, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sourceClass } from './sources.mjs';
-import { editorialReject } from './agents/validator.mjs';
+import { editorialReject, draftReject } from './agents/validator.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CANDIDATES = path.join(ROOT, 'pipeline', 'candidates');
@@ -198,7 +198,7 @@ let eligible = queue
     if (cls === 'confirm' && c.category === 'mercato') return false;
     // Regole editoriali (solo calcio maschile, niente club spacciati per nazionale…)
     if (!c.isDigest) {
-      const why = editorialReject(c.title, (c.players ?? []).length > 0) || (/femminil|calciatric|\bwomen\b|\bazzurr(e|ine)\b/i.test(`${c.draft?.title ?? ''} ${c.draft?.titleEn ?? ''}`) ? 'calcio femminile' : null);
+      const why = editorialReject(c.title, (c.players ?? []).length > 0) || draftReject(c.draft);
       if (why) { console.log(`  ⤫ fuori linea (${why}): ${String(c.title).slice(0, 60)}`); return false; }
     }
     return ALL || d._fromSource || c.isDigest;
