@@ -43,5 +43,11 @@
   "type": "stadio",
   "club": "Potenza",
   "label": "Viviani"
+ },
+ "mondiali-2030-posti-confederazioni-europa-sedici-italia": {
+  "type": "stadiocoppa",
+  "club": "Italia",
+  "kind": "mondiali",
+  "label": "Mondiale 2030"
  }
 }
