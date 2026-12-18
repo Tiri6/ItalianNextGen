@@ -1223,6 +1223,14 @@
       "at": "2026-12-17T11:44:16.736Z",
       "category": "news",
       "players": []
+    },
+    "sorloth-verso-la-juve-ekhator-in-prestito-l-asse-madrid-tori": {
+      "id": "18152290675572237",
+      "at": "2026-12-18T10:42:19.756Z",
+      "category": "mercato",
+      "players": [
+        "Jeff Ekhator"
+      ]
     }
   },
   "failures": {
@@ -1240,5 +1248,5 @@
     "taccuino-del-giorno-8-dicembre-2026": 1,
     "taccuino-del-giorno-17-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-17T11:44:16.736Z"
+  "lastPostAt": "2026-12-18T10:42:19.756Z"
 }
