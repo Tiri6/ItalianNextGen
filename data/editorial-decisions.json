@@ -1,76 +1,56 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T09:02:29.182Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T08:25:17.073Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-17",
-    "mxr717a4-wfxww",
-    "mxr7174o-rteio",
-    "mxr7176m-y0t2y",
-    "mxr7173d-99ykv",
-    "mxr7173x-aiwme",
-    "mxr717a4-ps0ru",
-    "mxr717e1-2k0wx",
-    "mxr717ef-2a2lm",
-    "mxr717ds-gypga",
-    "mxr717e1-amvk4",
-    "mxr717ef-l9qtt",
-    "mxr71783-jlq7i"
+    "mxsmgfcy-rerom",
+    "mxsmgf7v-alscs",
+    "mxsmgf82-imsfe",
+    "mxsmgfgn-cifkd",
+    "mxsmgfio-senon",
+    "mxsmgfcd-r3wzc",
+    "mxsmgfhr-nrxhq",
+    "mxsmgf93-wn2q9",
+    "mxsmgfak-cghe8"
   ],
   "items": {
-    "taccuino-2026-12-17": {
+    "mxsmgfcy-rerom": {
+      "live": true,
+      "instagram": false
+    },
+    "mxsmgf7v-alscs": {
+      "live": true,
+      "instagram": false
+    },
+    "mxsmgf82-imsfe": {
+      "live": true,
+      "instagram": false
+    },
+    "mxsmgfgn-cifkd": {
       "live": true,
       "instagram": true
     },
-    "mxr717a4-wfxww": {
-      "live": false,
-      "instagram": false
-    },
-    "mxr7174o-rteio": {
+    "mxsmgfio-senon": {
       "live": true,
       "instagram": false
     },
-    "mxr7176m-y0t2y": {
+    "mxsmgfcd-r3wzc": {
       "live": true,
       "instagram": false
     },
-    "mxr7173d-99ykv": {
+    "mxsmgfhr-nrxhq": {
       "live": true,
-      "instagram": false
+      "instagram": true
     },
-    "mxr7173x-aiwme": {
-      "live": false,
-      "instagram": false
-    },
-    "mxr717a4-ps0ru": {
+    "mxsmgf93-wn2q9": {
       "live": true,
-      "instagram": false
+      "instagram": true
     },
-    "mxr717e1-2k0wx": {
+    "mxsmgfak-cghe8": {
       "live": true,
-      "instagram": false
-    },
-    "mxr717ef-2a2lm": {
-      "live": true,
-      "instagram": false
-    },
-    "mxr717ds-gypga": {
-      "live": false,
-      "instagram": false
-    },
-    "mxr717e1-amvk4": {
-      "live": true,
-      "instagram": false
-    },
-    "mxr717ef-l9qtt": {
-      "live": true,
-      "instagram": false
-    },
-    "mxr71783-jlq7i": {
-      "live": true,
-      "instagram": false
+      "instagram": true
     }
   }
 }
