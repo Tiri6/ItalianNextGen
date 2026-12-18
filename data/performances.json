@@ -2,6 +2,45 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-17",
+      "player": "Francesco Pio Esposito",
+      "club": "Inter",
+      "opponent": "Atalanta",
+      "competition": "Serie A",
+      "result": "4-2",
+      "goals": 3,
+      "note": "Ha segnato una tripletta, diventando il secondo giocatore più giovane della storia nerazzurra a realizzare questo risultato in Serie A negli ultimi sessanta anni.",
+      "noteEn": "Scored a hat-trick, becoming the second youngest player in Inter's history to achieve this result in Serie A in the last sixty years.",
+      "source": "Inter.it",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEJZUHRJUnRaaGJkUjJuU0NBX3N3YlA3SE9OR3JpMVpzSGZoYk1HV0Rxc1FSVHUzZXJMVE9uVWhjSTFRSV96di1EcE9ObF83VndCa0FmaUphbjdtVFJYNjhWWDgxWlduQi11R2Q0eElrMVREUVJXWk1tRFU4TnU0WTF3WXp0clVSNGc?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "Luca Marianucci",
+      "club": "Napoli",
+      "opponent": "Fiorentina",
+      "competition": "",
+      "result": "0-0",
+      "rating": 4.5,
+      "note": "Difensore costretto a una valutazione negativa per un errore di peso nella gara.",
+      "noteEn": "Defender forced to a negative evaluation for a costly error in the match.",
+      "source": "Il Messaggero",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY01Qejc3OUtqaWlKdDBfSVB2aVZ2SkFQclo2eE9pcjZHdTJJV0hUZ2ZmYy1sTHRzZmFOZUtWN19zV0tpakI0SU5OcUR4LVRKSTMyUGZ5MVNlMlQ5TlBjMzhqVUs2aTZ4cC1rd25GRlhGbm9qV0JsUWRTYzhNdUc3NnI1RWc5SV9nVDdEZ3VfWklPRHF6ekY1RzVSclJlekFrM0VLamYwMXJtNkthdmQtYUZib2Y0XzBRSzY5eE1oN2ZxcHFIQzFhR3oteDJCb0JCUy1Mc3JDS1ItRzM2bUHSAeMBQVVfeXFMTzkyRXhCUzY1LTFYOGxMd0c0VmY5M3VuWWJtOTRZbFlwS0V3V0ptd05Id1A5REhyS2FqQjNSaS1Sb0FVcjQtZ01PT3FvamZJVGZRT0twQUNDRGY0TTZQdEpLZF8zam5EXzhxdFB6QTRjRllJcmJCamJCc2d5STJBc3BTMEpjRnVNajU5ZzhWcHd2SHJtR3AwVHg0YnQxaF9Bc1JCRXU4VHBqbGNKaFRZY3BSaWJ0MVJ0aDNYYWlReF9rNWk3d25JOU9nbVBHUlZJOE94UVFMZFpQSHl3TU9VTWZFUUk?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "Costantino Favasuli",
+      "club": "Fiorentina",
+      "opponent": "Napoli",
+      "competition": "",
+      "result": "0-0",
+      "rating": 7,
+      "note": "Mantiene una sufficienza solida dimostrando solidità difensiva.",
+      "noteEn": "Maintains solid sufficiency demonstrating defensive solidity.",
+      "source": "Il Messaggero",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY01Qejc3OUtqaWlKdDBfSVB2aVZ2SkFQclo2eE9pcjZHdTJJV0hUZ2ZmYy1sTHRzZmFOZUtWN19zV0tpakI0SU5OcUR4LVRKSTMyUGZ5MVNlMlQ5TlBjMzhqVUs2aTZ4cC1rd25GRlhGbm9qV0JsUWRTYzhNdUc3NnI1RWc5SV9nVDdEZ3VfWklPRHF6ekY1RzVSclJlekFrM0VLamYwMXJtNkthdmQtYUZib2Y0XzBRSzY5eE1oN2ZxcHFIQzFhR3oteDJCb0JCUy1Mc3JDS1ItRzM2bUHSAeMBQVVfeXFMTzkyRXhCUzY1LTFYOGxMd0c0VmY5M3VuWWJtOTRZbFlwS0V3V0ptd05Id1A5REhyS2FqQjNSaS1Sb0FVcjQtZ01PT3FvamZJVGZRT0twQUNDRGY0TTZQdEpLZF8zam5EXzhxdFB6QTRjRllJcmJCamJCc2d5STJBc3BTMEpjRnVNajU5ZzhWcHd2SHJtR3AwVHg0YnQxaF9Bc1JCRXU4VHBqbGNKaFRZY3BSaWJ0MVJ0aDNYYWlReF9rNWk3d25JOU9nbVBHUlZJOE94UVFMZFpQSHl3TU9VTWZFUUk?oc=5"
+    },
+    {
       "date": "2026-12-15",
       "player": "Simone Pafundi",
       "club": "Catanzaro",
