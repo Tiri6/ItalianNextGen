@@ -1264,6 +1264,12 @@
       "at": "2026-12-19T10:22:24.993Z",
       "category": "performance",
       "players": []
+    },
+    "varali-dal-mondiale-u17-al-sogno-della-nazionale-maggiore": {
+      "id": "18130123171927723",
+      "at": "2026-12-19T12:02:04.005Z",
+      "category": "performance",
+      "players": []
     }
   },
   "failures": {
@@ -1282,5 +1288,5 @@
     "taccuino-del-giorno-17-dicembre-2026": 1,
     "taccuino-del-giorno-19-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-19T10:22:24.993Z"
+  "lastPostAt": "2026-12-19T12:02:04.005Z"
 }
