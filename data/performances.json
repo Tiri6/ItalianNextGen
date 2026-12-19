@@ -16,6 +16,19 @@
     },
     {
       "date": "2026-12-17",
+      "player": "Sebastiano Esposito",
+      "club": "Inter",
+      "opponent": "Atalanta",
+      "competition": "Serie A",
+      "result": "4-2",
+      "goals": 3,
+      "note": "Ha segnato una tripletta, diventando il secondo giocatore più giovane della storia nerazzurra a realizzare tre gol in una partita di Serie A negli ultimi sessanta anni.",
+      "noteEn": "He scored a hat-trick, becoming the second youngest player in Inter's history to score three goals in a Serie A match in the last sixty years.",
+      "source": "Inter.it",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEJZUHRJUnRaaGJkUjJuU0NBX3N3YlA3SE9OR3JpMVpzSGZoYk1HV0Rxc1FSVHUzZXJMVE9uVWhjSTFRSV96di1EcE9ObF83VndCa0FmaUphbjdtVFJYNjhWWDgxWlduQi11R2Q0eElrMVREUVJXWk1tRFU4TnU0WTF3WXp0clVSNGc?oc=5"
+    },
+    {
+      "date": "2026-12-17",
       "player": "Luca Marianucci",
       "club": "Napoli",
       "opponent": "Fiorentina",
@@ -251,19 +264,6 @@
       "source": "Sport Napoli News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzBlazktYnEzd3RKM2VvSkhac1ZiRElQNFRjc1dRMFVISXpoRndXSEZoU1YxOFJKVzNtTVNqZUZveDRPX0NvcnA3emVJcjI1QVplYU54MmdkMDBWcXlxZjNHNk5HdlgtZDB3MmhWcnlkbWJIa3gzUWhSa1hYRTRwaHBVN09hUy1RNmJ1QUhGM3NQRWpfa09aMzI4clJYWDhr?oc=5",
       "rating": 7
-    },
-    {
-      "date": "2026-12-04",
-      "player": "Federico Croci",
-      "club": "Fiorentina",
-      "opponent": "Belgio",
-      "competition": "Mondiale Under 17",
-      "result": "2-0",
-      "goals": 1,
-      "note": "Ha aperto le marcature nella sfida degli ottavi di finale con un'operazione efficace al termine della prima frazione",
-      "noteEn": "Opened the scoring in the round of 16 match with an effective operation at the end of the first half",
-      "source": "ACF Fiorentina",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CM0gxMU14X2JacVpTR3RZMHZQMHRqdDFWT3llbE5DWDVKTUVjTkhhUlU2cXY4dWpmTjNsTDVTelExZFZ2RkdON2ZNX05EMHBLNjR3Vl9XeHN5bXJzeTdZMVJHLTZZSEx1Q2M0NQ?oc=5"
     }
   ]
 }
