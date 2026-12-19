@@ -1250,6 +1250,14 @@
         "Niccolò Pisilli",
         "Cher Ndour"
       ]
+    },
+    "berti-lampo-in-verona-cremonese-grigiorossi-avanti-dopo-30-s": {
+      "id": "18127848871821688",
+      "at": "2026-12-19T08:42:30.173Z",
+      "category": "performance",
+      "players": [
+        "Tommaso Berti"
+      ]
     }
   },
   "failures": {
@@ -1268,5 +1276,5 @@
     "taccuino-del-giorno-17-dicembre-2026": 1,
     "taccuino-del-giorno-19-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-18T12:22:12.444Z"
+  "lastPostAt": "2026-12-19T08:42:30.173Z"
 }
