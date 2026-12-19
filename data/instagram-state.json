@@ -1258,6 +1258,12 @@
       "players": [
         "Tommaso Berti"
       ]
+    },
+    "bollini-i-difensori-azzurri-sono-il-nostro-futuro": {
+      "id": "17917070664578938",
+      "at": "2026-12-19T10:22:24.993Z",
+      "category": "performance",
+      "players": []
     }
   },
   "failures": {
@@ -1276,5 +1282,5 @@
     "taccuino-del-giorno-17-dicembre-2026": 1,
     "taccuino-del-giorno-19-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-19T08:42:30.173Z"
+  "lastPostAt": "2026-12-19T10:22:24.993Z"
 }
