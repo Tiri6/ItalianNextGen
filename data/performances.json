@@ -2,6 +2,19 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-19",
+      "player": "Antonio Raimondo",
+      "club": "Frosinone",
+      "opponent": "Lazio",
+      "competition": "",
+      "result": "2-6",
+      "goals": 1,
+      "note": "Entrato a gara in corso, ha trasformato con precisione un calcio di rigore e ha acceso lo scontro corporale con gli avversari meritandosi una valutazione positiva",
+      "noteEn": "Came on during the match, converted a penalty kick with precision and engaged physically with opponents, earning a positive evaluation",
+      "source": "TuttoFrosinone.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTJxZmJSdEVxTU1TWm1BdmtxUEh3cEc5Q253dmhPM214M2tZcnhhVHQwaE9HSjY2eDRSZE5HUkFMeHdjWmJ0bmd6WFhlTHJIQVYwbHg2WHdoTVMwbnVZUWV2dEFFdmVnMUJCeHhzaXREUzkwMGNKNlI4U3pQQU9DX2Q3ZHNPX1VSanJzeUV4MkxtOXgwTjE5b1pSdFA1SnpwMkRESHprVTlpUFIyMTBaRzR5X1JGYktLOUM1bA?oc=5"
+    },
+    {
       "date": "2026-12-17",
       "player": "Francesco Pio Esposito",
       "club": "Inter",
@@ -249,21 +262,6 @@
       "noteEn": "Started as a starter, confirming the confidence of coach Xabi Alonso",
       "source": "Tu Futbolero",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORllPWXd0dUpVcHNXaXZCcUpTam1zZFc3MXZsV3NiYU5JTVNqQ2QxbTJNcTVNZEM3REt6aFljWGpqXzRobHl3dXZfSFR1LU93UzkxOGpqUWxLcG5LREhpcjRwRS1ja2lDYXpVcjBIeGJRYV84OU9iOW1Fb3k0Nzl1QkF0Z2h1X3h3LW1tT21VT0RUWUlrRnU1Rlg0Zzh6anFaZ0hOU3pZWQ?oc=5"
-    },
-    {
-      "date": "2026-12-05",
-      "player": "Emanuele Rao",
-      "club": "Pisa",
-      "opponent": "Sampdoria",
-      "competition": "Serie B",
-      "result": "2-0",
-      "minutes": null,
-      "assists": 1,
-      "note": "Ha firmato un assist-velo per il gol di Tramoni, completato 4 dribbling e recuperato 2 palloni senza perdere il controllo del gioco",
-      "noteEn": "Provided an assist for Tramoni's goal, completed 4 dribbles and recovered 2 balls without losing control of the game",
-      "source": "Sport Napoli News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzBlazktYnEzd3RKM2VvSkhac1ZiRElQNFRjc1dRMFVISXpoRndXSEZoU1YxOFJKVzNtTVNqZUZveDRPX0NvcnA3emVJcjI1QVplYU54MmdkMDBWcXlxZjNHNk5HdlgtZDB3MmhWcnlkbWJIa3gzUWhSa1hYRTRwaHBVN09hUy1RNmJ1QUhGM3NQRWpfa09aMzI4clJYWDhr?oc=5",
-      "rating": 7
     }
   ]
 }
