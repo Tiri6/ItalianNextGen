@@ -12,5 +12,15 @@
   ],
   "category": "news",
   "score": 4,
-  "status": "pending"
+  "status": "pending",
+  "draft": {
+    "title": "Zanotti, il cambio di rotta: da esterno a playmaker",
+    "titleEn": "Zanotti switches role: from winger to midfielder",
+    "excerpt": "Il giovane talento italiano affronta una trasformazione tattica significativa, cambiando posizione in campo per adattarsi alle esigenze del progetto tecnico.",
+    "excerptEn": "Italian prospect faces significant tactical shift, moving to a new position to match technical project demands.",
+    "bodyIt": "Mattia Zanotti attraversa un momento di profondo rinnovamento professionale. Il ventenne ha intrapreso un percorso di riposizionamento tattico che lo vede misurarsi con le responsabilità del centrocampo, abbandonando il ruolo di esterno nel quale si era contraddistinto fino a ora.\n\nLa scelta rappresenta una sfida tecnica rilevante per il calciatore: il centrocampo richiede capacità diverse in termini di lettura del gioco, distribuzione della palla e posizionamento tattico. Una transizione che testimonia la fiducia dell'ambiente nel suo potenziale di adattamento e nella sua versatilità atletica.\n\nSi tratta di un'evoluzione che potrebbe rivelarsi determinante per la crescita del ragazzo nel panorama calcistico italiano, tracciando una nuova dimensione della sua progressione professionale.",
+    "bodyEn": "Mattia Zanotti is undergoing significant professional transformation. The 19-year-old has embarked on a tactical repositioning that sees him take on midfield responsibilities, leaving behind his previous role as a wide player where he had established himself.\n\nThe move represents a substantial technical challenge for the athlete: midfield demands different skills in terms of game reading, ball distribution, and tactical positioning. A transition that shows the team's confidence in his adaptation potential and athletic versatility.\n\nThis evolution could prove decisive for the young player's growth in the Italian football landscape, tracing a new dimension of his professional progression.",
+    "_fromSource": true,
+    "_sourceDate": null
+  }
 }
