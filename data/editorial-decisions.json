@@ -1,96 +1,56 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T08:29:56.742Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T11:04:27.899Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-20",
-    "taccuino-2026-12-21",
-    "mxvhcm8e-20ciz",
-    "mxwwsmn8-zypjw",
-    "mxvhcm42-y7zdb",
-    "mxvhcm9f-02nbr",
-    "mxwwsmq7-y8hkx",
-    "mxvhcm0y-4d20q",
-    "mxvhcm4h-29doo",
-    "mxwwsmj3-mohcg",
-    "mxvhcm97-kwnml",
-    "mxwwsmo8-sc0vf",
-    "mxwwsmr3-ajjy6",
-    "mxvhcm1c-fsxw6",
-    "mxvhcm9a-0q3yu",
-    "mxvhclzz-vd9p1",
-    "mxwwsmsv-8c82h"
+    "taccuino-2026-12-22",
+    "mxyc8hdt-45qwj",
+    "mxyc8hct-n8e6j",
+    "mxwwsmj5-sp5sr",
+    "mxyc8hci-jufui",
+    "mxyc8hih-05yya",
+    "mxyc8hdr-sho4f",
+    "mxyc8hjg-980ds",
+    "mxyc8he4-sktah"
   ],
   "items": {
-    "taccuino-2026-12-20": {
-      "live": false,
-      "instagram": false
-    },
-    "taccuino-2026-12-21": {
+    "taccuino-2026-12-22": {
       "live": true,
       "instagram": true
     },
-    "mxvhcm8e-20ciz": {
-      "live": true,
-      "instagram": false
-    },
-    "mxwwsmn8-zypjw": {
-      "live": true,
-      "instagram": false
-    },
-    "mxvhcm42-y7zdb": {
-      "live": true,
-      "instagram": false
-    },
-    "mxvhcm9f-02nbr": {
-      "live": true,
-      "instagram": false
-    },
-    "mxwwsmq7-y8hkx": {
-      "live": true,
-      "instagram": false
-    },
-    "mxvhcm0y-4d20q": {
-      "live": true,
-      "instagram": false
-    },
-    "mxvhcm4h-29doo": {
-      "live": true,
-      "instagram": false
-    },
-    "mxwwsmj3-mohcg": {
-      "live": false,
-      "instagram": false
-    },
-    "mxvhcm97-kwnml": {
+    "mxyc8hdt-45qwj": {
       "live": true,
       "instagram": true
     },
-    "mxwwsmo8-sc0vf": {
+    "mxyc8hct-n8e6j": {
       "live": true,
       "instagram": false
     },
-    "mxwwsmr3-ajjy6": {
+    "mxwwsmj5-sp5sr": {
       "live": true,
-      "instagram": false
+      "instagram": true
     },
-    "mxvhcm1c-fsxw6": {
+    "mxyc8hci-jufui": {
       "live": false,
       "instagram": false
     },
-    "mxvhcm9a-0q3yu": {
+    "mxyc8hih-05yya": {
+      "live": true,
+      "instagram": true
+    },
+    "mxyc8hdr-sho4f": {
+      "live": false,
+      "instagram": false
+    },
+    "mxyc8hjg-980ds": {
       "live": true,
       "instagram": false
     },
-    "mxvhclzz-vd9p1": {
+    "mxyc8he4-sktah": {
       "live": true,
-      "instagram": false
-    },
-    "mxwwsmsv-8c82h": {
-      "live": true,
-      "instagram": false
+      "instagram": true
     }
   }
 }
