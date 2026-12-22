@@ -2,6 +2,67 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-21",
+      "player": "Brando Moruzzi",
+      "club": "Avellino",
+      "opponent": "Carrarese",
+      "competition": "Serie B 2026-2027",
+      "result": "1-1",
+      "rating": 5.5,
+      "note": "Prestazione in chiaroscuro, difensore che non ha trovato la sua migliore condizione",
+      "noteEn": "Prestazione in chiaroscuro, difensore che non ha trovato la sua migliore condizione",
+      "source": "Pianeta Serie B",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdVZHandENF90MHpnWFhuQzFiTmZNZHpSRk9GYkxON2RRcEpnY2JoLTJQRG9WWlhLZWp3cXZESjZfOEVKYzRBRjJ4WHZ1Y0U1c3VveDJ6R2NuZ19IeHRiNE5OaG1FMGxUREtWYVhDUVFPVHRBMXhYczc1bWVKVDAwZXczZzAzYlJ1UzJ2cWtnNGEzb2t2c29udE9jcmxRWDllWmd3?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "player": "Renato Marin",
+      "club": "",
+      "opponent": "Atalanta",
+      "competition": "",
+      "result": "2-2",
+      "note": "Ha regalato un'ingenuità che ha causato un rigore all'Atalanta",
+      "noteEn": "Ha regalato un'ingenuità che ha causato un rigore all'Atalanta",
+      "source": "Calcio Napoli 1926",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFIxRDZ6dVVhZVBBdXdGSjZickJxeTJaWkk4TGJNLVFQZXFKWXZaWlhNT0J5R2tsZXRTTllXTVRWZlhlRW82SHVBUnNrNEs1bk03RzRPbkhqYVRtS29kOHNiWGVKSzg1VURjQ25SWlNCemZnXzlYcnZYRGs2RTlDUWRCTk1UaWRiZWdBejZabk1ZNG1BTEE?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "player": "Costantino Favasuli",
+      "club": "",
+      "opponent": "Atalanta",
+      "competition": "",
+      "result": "2-2",
+      "note": "Ha sostenuto l'azione offensiva con buone soluzioni tecniche",
+      "noteEn": "Ha sostenuto l'azione offensiva con buone soluzioni tecniche",
+      "source": "Calcio Napoli 1926",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFIxRDZ6dVVhZVBBdXdGSjZickJxeTJaWkk4TGJNLVFQZXFKWXZaWlhNT0J5R2tsZXRTTllXTVRWZlhlRW82SHVBUnNrNEs1bk03RzRPbkhqYVRtS29kOHNiWGVKSzg1VURjQ25SWlNCemZnXzlYcnZYRGs2RTlDUWRCTk1UaWRiZWdBejZabk1ZNG1BTEE?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "player": "Giovanni Daffara",
+      "club": "Parma",
+      "opponent": "Sassuolo",
+      "competition": "",
+      "result": "1-1",
+      "note": "Ha commesso una testata che ha segnato il momento del crollo definitivo della partita",
+      "noteEn": "Committed a headbutt that marked the moment of the team's definitive collapse in the match",
+      "source": "Parma Live",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXpZRnZOWHZBQlRiOFpTOW5qOVA0NjNmc0tQOVo4SGVISkstUnRKS2RxWTR6TnJqQTVLaHU3elJBYlZ2LXA1NkhlMlNQa0F2am96Uk1vdU9jdXdEVE85UU8yOUxReldTdEdqSi1RWXIwcmJxRkh3MmZqNkQ2VkpsVmZjYkdUc19FbGdIcHJQYnRwaVRIME9MRmZkZXhpQndmUi1xcmY5bzNXTGpPN3FEQUZiZExVUFo4VHFOLUhnT2VzYVN6eVluQ2dBSQ?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "player": "Emanuele Lulli",
+      "club": "Roma",
+      "opponent": "Juventus",
+      "competition": "",
+      "result": "0-3",
+      "note": "Ha sofferto gli inserimenti bianconeri, particolarmente sulle fasce laterali, con la squadra che ha perso le distanze difensive.",
+      "noteEn": "Suffered from Juventus's insertions, particularly on the flanks, with the team losing defensive distances.",
+      "source": "SoloLaRoma",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT2pmcGpsWFA4Q0RvNnozeVdfb0xWY2VoaGpNbnRBMEpBRnZWczFsNkhoS3FWMDRzVUFvLS1vNGQ1VzBwZUNWWTh2Mjk0bGdkSFBzaFFEanNJRTFIX3IwOGh2UUlhMmI5TmZxS0hHNHNCellOa3pIaFF2ZU9tVzhxUW1nOW50NjVlWTZwVzRRc0loZEF2RnRQR21UZjVpbjlzb3kzVm8tbUF1U2dZalZSQnE5Rlo4cjFvOFVPb0Nfd2hfMjBmWVBVYQ?oc=5"
+    },
+    {
       "date": "2026-12-19",
       "player": "Antonio Raimondo",
       "club": "Frosinone",
