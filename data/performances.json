@@ -2,6 +2,32 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-22",
+      "player": "Tommaso Rubino",
+      "club": "Carrarese",
+      "opponent": "Avellino",
+      "competition": "Serie B",
+      "result": "1-1",
+      "minutes": 58,
+      "assists": 1,
+      "note": "Ha fornito l'assist per il vantaggio, poi lasciato il campo al 58'",
+      "noteEn": "Ha fornito l'assist per il vantaggio, poi lasciato il campo al 58'",
+      "source": "LaViola.it",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3Ytb2s1VXRRRjV6X3hPbU9EbWRPaEwyLWlCNUlKWlJqYlRha1lRRFowRVJWbURnTTRhNlgxRFBIdzRWUm1oXy0xYUpOOWkweXVxeVdIZjhCR3JIS0lfV3dtbVhROTNtVm9ad2xneGoxMkZwVFNKR081dzUwODBuUUVUTEFZOTYzWTJndVhHaUcxc3dhQUhYQmltbVdnT2NEVGRIYw?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Tommaso Martinelli",
+      "club": "Avellino",
+      "opponent": "Carrarese",
+      "competition": "Serie B",
+      "result": "1-1",
+      "note": "Ha effettuato interventi di valore in trasferta, risultando tra i migliori della sua squadra",
+      "noteEn": "Ha effettuato interventi di valore in trasferta, risultando tra i migliori della sua squadra",
+      "source": "LaViola.it",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3Ytb2s1VXRRRjV6X3hPbU9EbWRPaEwyLWlCNUlKWlJqYlRha1lRRFowRVJWbURnTTRhNlgxRFBIdzRWUm1oXy0xYUpOOWkweXVxeVdIZjhCR3JIS0lfV3dtbVhROTNtVm9ad2xneGoxMkZwVFNKR081dzUwODBuUUVUTEFZOTYzWTJndVhHaUcxc3dhQUhYQmltbVdnT2NEVGRIYw?oc=5"
+    },
+    {
       "date": "2026-12-21",
       "player": "Brando Moruzzi",
       "club": "Avellino",
@@ -256,18 +282,6 @@
       "noteEn": "Played a solid performance despite negative reviews received",
       "source": "Labaro Viola",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3J1UmVSM3Z2YzBaRjRzaldSeDc0NEhrOS1PSUkyb2lXQmQzamh5dkFlYzBSNU9FR0dUZzBpV3p3bXpoSkc3WjdwWno4cWpFZTM5Q1hVa0ZwOXRwVGVsQmlFZDdtQnhBMTFuaWI1MWJxTGNpb1QwTjhpeVltdzlkUW92VmRNTzV4bC1pRTlKbTd4T2Q0UEUtbWstUzA5X25EZENwYU9qUUZiZkFBRVRCQUhGWlBxWVdDM01Z?oc=5"
-    },
-    {
-      "date": "2026-12-08",
-      "player": "Niccolò Pisilli",
-      "club": "Roma",
-      "opponent": "Bologna",
-      "competition": "",
-      "result": "0-1",
-      "note": "Ha assaggiato il ruolo di esterno sulla sinistra negli ultimi minuti della partita di Bologna",
-      "noteEn": "He tried the role of left winger in the final minutes of the Bologna match",
-      "source": "Goal.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkpMeU0wSXVUZ2gyWmRVUDM0YmI0TjRlamNOeFVCSGUzdGVEdzFHWlhxcGNBdWtPZmc5TTdDTVlDdFNzeVVxaTMteE83SG5ISTViaGtlVVFSRlpFRmJjX2FSaTNkaXJsLS1QcDNYWTZkQUJ2UEFNUHc1X3JRRWI2YTJiNzJxcXFGSmxzVnprUlE0eEZLSlFNNnVoWWxzWHhtVVR4RURpUUpMd29feTExRUt0ZC1udUo4RnFtZVBhZV9lSmJfZFJRbm1rZ1hyUDE4NkpJTnVHSW5fbElITmstVFlGbXZwOGs?oc=5"
     }
   ]
 }
