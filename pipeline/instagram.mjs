@@ -12,6 +12,8 @@
 import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 // Caption personalizzata: se esiste data/instagram-captions/<slug>.txt si usa quella (già completa di footer e hashtag).
 // --slug=<slug> : anteprima/pubblica SOLO quell'articolo, anche se ha social:false (serve per i post tenuti in attesa di validazione).
+// Post solo Instagram (senza articolo sul sito, es. auguri): bastano data/instagram-captions/<slug>.txt e public/social/<slug>.jpg,
+// poi --slug=<slug>. Non escono mai in automatico.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -117,6 +119,12 @@ async function loadCandidates(now) {
     if (!cfg.alwaysPostCategories.includes(a.category) && romeDay(a.publishedAt) !== romeDay(now)) continue;
     if (!a.social || state.posted[a.slug] || (state.failures[a.slug] ?? 0) >= 3) continue;
     out.push(a);
+  }
+  if (ONLY_SLUG && !files.includes(`${ONLY_SLUG}.md`) && !state.posted[ONLY_SLUG]) {
+    try {
+      const customCaption = (await readFile(path.join(CAPTIONS_DIR, `${ONLY_SLUG}.txt`), 'utf8')).trim();
+      if (customCaption) out.push({ slug: ONLY_SLUG, title: ONLY_SLUG, category: 'solo-instagram', players: [], customCaption });
+    } catch {}
   }
   return out;
 }
