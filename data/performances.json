@@ -2,6 +2,32 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-23",
+      "player": "Gabriel Kulla",
+      "club": "Sassuolo",
+      "opponent": "Roma",
+      "competition": "Primavera",
+      "result": "1-1",
+      "goals": 1,
+      "note": "Ha segnato al 36' con un destro di prima intenzione dalla distanza, firmando il decimo gol personale in campionato.",
+      "noteEn": "Scored in the 36th minute with a first-time right-footed shot from distance, marking his tenth personal goal of the season.",
+      "source": "Sassuolo News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFNKemJRYzM4MndYU0lTSTF5YWJiOVM5THVMdUhKY1FMSU9HcXlsODRtcnRlcFJ0Y0ZobENBa1h5LVdQaGN3M3BVLVJmVXdINVRtVjBqcnhkb2JqRDhCM3AzNzB5b2tmZlg2YVAtZUxDN2lHOERQZnBIYkpVNTN5SFljVmpwZVROc0tfbGlrUXBaZFoxS3NGWkNYb19UWlJlQUZPcjd6QTk0WmszUC1jUWxwU18xX3RpV24zV2FqVDBKOGNTVDhnZWYyY3V0ZGpIQlE?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "player": "David Bonacina",
+      "club": "Torino",
+      "opponent": "AlbinoLeffe",
+      "competition": "Primavera",
+      "result": "3-2",
+      "goals": 2,
+      "note": "Ha segnato il sorpasso al 42' con un colpo di testa su cross di Conzato e ha chiuso i conti nella ripresa con un destro all'angolino",
+      "noteEn": "Scored the turnaround in the 42nd minute with a header on Conzato's cross and sealed the victory in the second half with a shot to the corner",
+      "source": "Cuore Toro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNldXZTNPRDlxVW9SN2p1LVZtcmFpaFgtYUQ4STBXTi1lc1k3UVExcXNQRDZvUWpPMHZ3QkNZcVlkbG9pVHdud3lHQ2hwZVRJQUxhN1RvYlFuM21NUll3N2d5d256cE5lMjBVaUFnRzlLeVVrNmt5ZzR1cjBROVZpYlVOSzFNWkI2TFhaVg?oc=5"
+    },
+    {
       "date": "2026-12-22",
       "player": "Tommaso Rubino",
       "club": "Carrarese",
@@ -270,18 +296,6 @@
       "noteEn": "Ha segnato il suo primo gol con la maglia del Milan partendo titolare, a porta vuota dopo un recupero di Hutchinson.",
       "source": "Fanpage",
       "sourceUrl": "https://www.fanpage.it/sport/calcio/il-milan-batte-3-0-il-sunderland-gli-ottavi-di-europa-league-non-sono-un-miraggio-primo-sigillo-di-camarda/"
-    },
-    {
-      "date": "2026-12-09",
-      "player": "Cher Ndour",
-      "club": "",
-      "opponent": "Cagliari",
-      "competition": "",
-      "result": "2-1",
-      "note": "Ha disputato una solida prova nonostante i giudizi negativi ricevuti",
-      "noteEn": "Played a solid performance despite negative reviews received",
-      "source": "Labaro Viola",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3J1UmVSM3Z2YzBaRjRzaldSeDc0NEhrOS1PSUkyb2lXQmQzamh5dkFlYzBSNU9FR0dUZzBpV3p3bXpoSkc3WjdwWno4cWpFZTM5Q1hVa0ZwOXRwVGVsQmlFZDdtQnhBMTFuaWI1MWJxTGNpb1QwTjhpeVltdzlkUW92VmRNTzV4bC1pRTlKbTd4T2Q0UEUtbWstUzA5X25EZENwYU9qUUZiZkFBRVRCQUhGWlBxWVdDM01Z?oc=5"
     }
   ]
 }
