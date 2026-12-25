@@ -268,34 +268,6 @@
       "noteEn": "Schierato dall'inizio nella partita.",
       "source": "Fanpage",
       "sourceUrl": "https://www.fanpage.it/sport/calcio/il-milan-batte-3-0-il-sunderland-gli-ottavi-di-europa-league-non-sono-un-miraggio-primo-sigillo-di-camarda/"
-    },
-    {
-      "date": "2026-12-10",
-      "competition": "UEFA Europa League",
-      "player": "Jeff Ekhator",
-      "club": "Juventus",
-      "opponent": "Hapoel Beer Sheva",
-      "result": "5-1",
-      "goals": 2,
-      "minutes": 86,
-      "note": "Doppietta, primo gol al 1'.",
-      "noteEn": "Scored twice, the first in the 1st minute.",
-      "source": "DAZN",
-      "sourceUrl": "https://www.dazn.com/it-IT/news/calcio/euro-ekhator-supera-trezeguet-gol-da-record-per-lattaccante-della-juventus/1mj2jfl3mhj811m95boj2n0k4p"
-    },
-    {
-      "date": "2026-12-10",
-      "player": "Francesco Camarda",
-      "club": "Milan",
-      "opponent": "Sunderland",
-      "competition": "Europa League",
-      "result": "3-0",
-      "minutes": 38,
-      "goals": 1,
-      "note": "Ha segnato il suo primo gol con la maglia del Milan partendo titolare, a porta vuota dopo un recupero di Hutchinson.",
-      "noteEn": "Ha segnato il suo primo gol con la maglia del Milan partendo titolare, a porta vuota dopo un recupero di Hutchinson.",
-      "source": "Fanpage",
-      "sourceUrl": "https://www.fanpage.it/sport/calcio/il-milan-batte-3-0-il-sunderland-gli-ottavi-di-europa-league-non-sono-un-miraggio-primo-sigillo-di-camarda/"
     }
   ]
 }
