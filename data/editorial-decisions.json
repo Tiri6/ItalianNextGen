@@ -1,55 +1,45 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T09:45:14.824Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T14:56:30.773Z",
   "updatedBy": "tirinatomarco@gmail.com",
   "enabled": true,
   "order": [
-    "taccuino-2026-12-23",
-    "mxzrodk5-dawr9",
-    "mxzrodnc-1ux8g",
-    "mxzrodni-4k0kx",
-    "mxzrodr3-yx477",
-    "mxzrodn3-fmjdh",
-    "mxzrodti-ypk70",
-    "mxzrodtl-a31l9",
-    "mxzrodum-4f3fo"
+    "taccuino-2026-12-25",
+    "my2mjzav-frs81",
+    "my2mjzd5-h3dg8",
+    "my2mjzd6-w4n7b",
+    "my2mjzce-nu0lh",
+    "my2mjzav-456gr",
+    "my2mjzho-dqjh7"
   ],
   "items": {
-    "taccuino-2026-12-23": {
+    "taccuino-2026-12-25": {
       "live": true,
       "instagram": true
     },
-    "mxzrodk5-dawr9": {
+    "my2mjzav-frs81": {
       "live": true,
       "instagram": true
     },
-    "mxzrodnc-1ux8g": {
+    "my2mjzd5-h3dg8": {
       "live": true,
       "instagram": false
     },
-    "mxzrodni-4k0kx": {
+    "my2mjzd6-w4n7b": {
       "live": true,
       "instagram": false
     },
-    "mxzrodr3-yx477": {
-      "live": true,
-      "instagram": true
-    },
-    "mxzrodn3-fmjdh": {
+    "my2mjzce-nu0lh": {
       "live": true,
       "instagram": false
     },
-    "mxzrodti-ypk70": {
-      "live": true,
-      "instagram": false
-    },
-    "mxzrodtl-a31l9": {
-      "live": true,
-      "instagram": false
-    },
-    "mxzrodum-4f3fo": {
+    "my2mjzav-456gr": {
       "live": false,
+      "instagram": false
+    },
+    "my2mjzho-dqjh7": {
+      "live": true,
       "instagram": false
     }
   }
