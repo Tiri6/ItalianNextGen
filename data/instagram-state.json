@@ -1344,6 +1344,15 @@
         "Dominic Vavassori",
         "Christian Lupo"
       ]
+    },
+    "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": {
+      "id": "18135520594839473",
+      "at": "2026-12-26T10:56:10.181Z",
+      "category": "performance",
+      "players": [
+        "Stefano Di Mario",
+        "Costantino Favasuli"
+      ]
     }
   },
   "failures": {
@@ -1367,5 +1376,5 @@
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1
   },
-  "lastPostAt": "2026-12-24T13:41:33.985Z"
+  "lastPostAt": "2026-12-26T10:56:10.181Z"
 }
