@@ -1353,6 +1353,14 @@
         "Stefano Di Mario",
         "Costantino Favasuli"
       ]
+    },
+    "cichella-la-crescita-interna-del-frosinone-continua-in-serie": {
+      "id": "17886454038631298",
+      "at": "2026-12-26T12:42:20.355Z",
+      "category": "news",
+      "players": [
+        "Matteo Cichella"
+      ]
     }
   },
   "failures": {
@@ -1376,5 +1384,5 @@
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1
   },
-  "lastPostAt": "2026-12-26T10:56:10.181Z"
+  "lastPostAt": "2026-12-26T12:42:20.355Z"
 }
