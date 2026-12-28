@@ -1395,6 +1395,15 @@
         "Francesco Coppola",
         "Diego Coppola"
       ]
+    },
+    "frosinone-due-giovani-nella-elite-italiana-cichella-e-fini-i": {
+      "id": "18081037049780030",
+      "at": "2026-12-28T12:42:30.232Z",
+      "category": "news",
+      "players": [
+        "Matteo Cichella",
+        "Seydou Fini"
+      ]
     }
   },
   "failures": {
@@ -1418,5 +1427,5 @@
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1
   },
-  "lastPostAt": "2026-12-28T11:02:26.085Z"
+  "lastPostAt": "2026-12-28T12:42:30.232Z"
 }
