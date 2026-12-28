@@ -1378,6 +1378,14 @@
       "players": [
         "Luca Reggiani"
       ]
+    },
+    "moruzzi-protagonista-gol-e-assist-con-l-avellino": {
+      "id": "18123485716797614",
+      "at": "2026-12-28T09:21:48.561Z",
+      "category": "performance",
+      "players": [
+        "Brando Moruzzi"
+      ]
     }
   },
   "failures": {
@@ -1401,5 +1409,5 @@
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1
   },
-  "lastPostAt": "2026-12-27T13:42:13.008Z"
+  "lastPostAt": "2026-12-28T09:21:48.561Z"
 }
