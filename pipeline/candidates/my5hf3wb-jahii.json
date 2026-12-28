@@ -10,5 +10,15 @@
   "players": [],
   "category": "news",
   "score": 6,
-  "status": "pending"
+  "status": "pending",
+  "draft": {
+    "title": "Giulio Orlando, il portiere che punta in alto",
+    "titleEn": "Giulio Orlando aims for the top",
+    "excerpt": "Profilo del giovane estremo difensore italiano nato nel 2010. Un talento che guarda alla Nazionale con ambizioni importanti.",
+    "excerptEn": "Profile of young Italian goalkeeper born in 2010. A talent eyeing the National team with significant ambitions.",
+    "bodyIt": "Giulio Orlando è un portiere italiano della generazione 2010 che nutre forti aspirazioni nella carriera calcistica. Il giovane estremo difensore rappresenta uno dei profili su cui l'attenzione dei seguitori del calcio giovanile italiano è destinata a concentrarsi nei prossimi anni.\n\nLa sua determinazione nel puntare verso i vertici della nazionale riflette l'ambizione di tanti prospetti della sua generazione di arrivare a vestire la maglia azzurra ai massimi livelli. Orlando è un elemento da seguire con attenzione nel panorama dei portieri italiani emergenti.\n\n(Bozza dal solo titolo: verificare i dettagli sulla fonte.)",
+    "bodyEn": "Giulio Orlando is an Italian goalkeeper from the 2010 generation who harbors serious ambitions in his football career. The young shot-stopper represents one of the profiles attracting the attention of Italian youth football followers in the coming years.\n\nHis determination to reach the highest levels of the national team reflects the ambition shared by many prospects of his generation to wear the Azzurri shirt at elite level. Orlando is a talent worth monitoring closely in the landscape of emerging Italian goalkeepers.\n\n(Draft from title only: verify details with the source.)",
+    "_fromSource": false,
+    "_sourceDate": "2026-12-26T11:39:42.000Z"
+  }
 }
