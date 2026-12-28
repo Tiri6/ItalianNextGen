@@ -1386,6 +1386,15 @@
       "players": [
         "Brando Moruzzi"
       ]
+    },
+    "coppola-stabile-al-paris-fc-ma-la-nazionale-lo-aspetta": {
+      "id": "18203679562399209",
+      "at": "2026-12-28T11:02:26.085Z",
+      "category": "news",
+      "players": [
+        "Francesco Coppola",
+        "Diego Coppola"
+      ]
     }
   },
   "failures": {
@@ -1409,5 +1418,5 @@
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1
   },
-  "lastPostAt": "2026-12-28T09:21:48.561Z"
+  "lastPostAt": "2026-12-28T11:02:26.085Z"
 }
