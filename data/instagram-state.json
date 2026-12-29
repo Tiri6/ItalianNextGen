@@ -1426,6 +1426,14 @@
         "Francesco Camarda",
         "Christian Comotto"
       ]
+    },
+    "landi-la-freccia-della-lazio-dal-mondiale-al-sogno-biancocel": {
+      "id": "18127970530981589",
+      "at": "2026-12-29T11:22:33.459Z",
+      "category": "news",
+      "players": [
+        "Jacopo Landi"
+      ]
     }
   },
   "failures": {
@@ -1450,5 +1458,5 @@
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1,
     "taccuino-del-giorno-29-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-29T09:42:25.737Z"
+  "lastPostAt": "2026-12-29T11:22:33.459Z"
 }
