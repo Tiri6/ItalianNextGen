@@ -1461,6 +1461,14 @@
       "at": "2026-12-30T14:59:12.347Z",
       "category": "news",
       "players": []
+    },
+    "camarda-verso-la-bundesliga-il-milan-punta-sul-prestito-tede": {
+      "id": "18139641868783863",
+      "at": "2026-12-30T16:42:28.811Z",
+      "category": "mercato",
+      "players": [
+        "Francesco Camarda"
+      ]
     }
   },
   "failures": {
@@ -1485,5 +1493,5 @@
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1,
     "taccuino-del-giorno-29-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-30T14:59:12.347Z"
+  "lastPostAt": "2026-12-30T16:42:28.811Z"
 }
