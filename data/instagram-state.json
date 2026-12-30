@@ -1445,6 +1445,16 @@
         "Marco Palestra",
         "Antonio Raimondo"
       ]
+    },
+    "ambrosino-al-centro-del-nuovo-napoli-marinozzi-vede-il-ritor": {
+      "id": "18122104556011727",
+      "at": "2026-12-30T13:22:56.262Z",
+      "category": "news",
+      "players": [
+        "Emanuele Rao",
+        "Giuseppe Ambrosino",
+        "Antonio Vergara"
+      ]
     }
   },
   "failures": {
@@ -1470,5 +1480,5 @@
     "taccuino-del-giorno-29-dicembre-2026": 1,
     "taccuino-del-giorno-30-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-29T11:22:33.459Z"
+  "lastPostAt": "2026-12-30T13:22:56.262Z"
 }
