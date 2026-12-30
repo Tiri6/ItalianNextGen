@@ -1455,6 +1455,12 @@
         "Marco Palestra",
         "Antonio Raimondo"
       ]
+    },
+    "mancini-ripensa-l-italia-abbondanza-sulle-fasce-tonali-regis": {
+      "id": "18140923747681092",
+      "at": "2026-12-30T14:59:12.347Z",
+      "category": "news",
+      "players": []
     }
   },
   "failures": {
@@ -1479,5 +1485,5 @@
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1,
     "taccuino-del-giorno-29-dicembre-2026": 1
   },
-  "lastPostAt": "2026-12-30T13:22:56.262Z"
+  "lastPostAt": "2026-12-30T14:59:12.347Z"
 }
