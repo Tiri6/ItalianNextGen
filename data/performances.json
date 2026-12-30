@@ -2,6 +2,19 @@
   "_note": "REGOLA: solo prestazioni verificate, ogni voce deve avere una fonte. Campi opzionali: minutes, rating, goals, assists (ometti ciò che non è verificato). Aggiorna dopo ogni giornata.",
   "performances": [
     {
+      "date": "2026-12-29",
+      "player": "Dominic Vavassori",
+      "club": "Palermo",
+      "opponent": "Modena",
+      "competition": "Serie B",
+      "result": "1-1",
+      "goals": 1,
+      "note": "Ha segnato un gol di qualità dalla distanza al 36' con un destro a giro all'incrocio dei pali",
+      "noteEn": "Scored a quality goal from distance in the 36th minute with a curled right-footed shot into the top corner",
+      "source": "Cefalunews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHhDWm5fUFdIbGhqMXh0X3ZybzN5V2p3OF90cS1CUldPY2VQVmZKNXUtYkZiRG9SSF9KQzZwbDV5N2tCX2YzQnNtdExtMHFYdXdQSDluc0FSRXM2bWJGbGxRSHJjblA4aXNJaXJhaWR5dmR4NUtKRUJsTFRkb2lMbG9sSUxnNG5ISHVCLWZwanZlQlItWTNMZDltZG5vcXRTY2RNQml2VUp5ZXFtekxDLXFrMTFuR1RBV0xsR0dTd2J6cldwYk9Wa0xKNG5fUGwtUFAw?oc=5"
+    },
+    {
       "date": "2026-12-23",
       "player": "Gabriel Kulla",
       "club": "Sassuolo",
@@ -178,18 +191,6 @@
       "noteEn": "Maintains solid sufficiency demonstrating defensive solidity.",
       "source": "Il Messaggero",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY01Qejc3OUtqaWlKdDBfSVB2aVZ2SkFQclo2eE9pcjZHdTJJV0hUZ2ZmYy1sTHRzZmFOZUtWN19zV0tpakI0SU5OcUR4LVRKSTMyUGZ5MVNlMlQ5TlBjMzhqVUs2aTZ4cC1rd25GRlhGbm9qV0JsUWRTYzhNdUc3NnI1RWc5SV9nVDdEZ3VfWklPRHF6ekY1RzVSclJlekFrM0VLamYwMXJtNkthdmQtYUZib2Y0XzBRSzY5eE1oN2ZxcHFIQzFhR3oteDJCb0JCUy1Mc3JDS1ItRzM2bUHSAeMBQVVfeXFMTzkyRXhCUzY1LTFYOGxMd0c0VmY5M3VuWWJtOTRZbFlwS0V3V0ptd05Id1A5REhyS2FqQjNSaS1Sb0FVcjQtZ01PT3FvamZJVGZRT0twQUNDRGY0TTZQdEpLZF8zam5EXzhxdFB6QTRjRllJcmJCamJCc2d5STJBc3BTMEpjRnVNajU5ZzhWcHd2SHJtR3AwVHg0YnQxaF9Bc1JCRXU4VHBqbGNKaFRZY3BSaWJ0MVJ0aDNYYWlReF9rNWk3d25JOU9nbVBHUlZJOE94UVFMZFpQSHl3TU9VTWZFUUk?oc=5"
-    },
-    {
-      "date": "2026-12-15",
-      "player": "Simone Pafundi",
-      "club": "Catanzaro",
-      "opponent": "Modena",
-      "competition": "Serie B",
-      "result": "0-1",
-      "note": "Rientrato dopo uno stop, risulta troppo concentrato sulla giocata personale e perde fluidità di lettura",
-      "noteEn": "Returned after an injury layoff, appears too focused on personal play and loses reading fluidity",
-      "source": "Us Catanzaro Calcio News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2YwWlliVFh0WkZpVnBPZnE0RmlfSGY4LWJWUUR6elQtOTZscklrVlRXTnBnNnZYTm45MDRvcVJ5bFNpbXVNeG11VjZuUXlESl9BTDJaT3ByN0l5SzhKR0hxYjJFdzQxR1A2bWhsbzdnRXpLMC1wVUozeGJpbWM5TFIzTDhCSmV2NWJJUEN1Z0lhbE9qdUlJVTl1QWExS3djdmJMcW93Nmtwdng5a0VpSmJlWk15Z253ODhOLWY2clJFaVBu?oc=5"
     }
   ]
 }
