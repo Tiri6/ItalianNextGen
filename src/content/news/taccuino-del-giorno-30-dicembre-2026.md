@@ -1,21 +1,19 @@
 ---
 title: "Taccuino del giorno · 30 dicembre 2026"
 titleEn: "Daily Notebook · December 30, 2026"
-excerpt: "Sei giovani talenti azzurri in ritiro con la Nazionale, mentre continuano gli aggiornamenti sullo stato di forma di alcuni prospetti in Europa."
-excerptEn: "Six young Italian talents in retreat with the National Team, while updates continue on the fitness status of some prospects in Europe."
+excerpt: "Leoni e le sue leggende azzurre, Lontani tra i più cresciuti del 2026, un nuovo stop per Palestra al Chelsea e il futuro di Raimondo a Frosinone."
+excerptEn: "Leoni and his Italian legends, Lontani among the most improved of 2026, another setback for Palestra at Chelsea and Raimondo's future at Frosinone."
 date: 2026-12-30
 publishedAt: 2026-12-30T12:37:00+01:00
 featured: true
 category: taccuino
 players: ["Giovanni Leoni", "Simone Lontani", "Marco Palestra", "Antonio Raimondo"]
 competitions: []
-source: "Taccuino da 5 fonti"
+source: "Taccuino da 4 fonti"
 sourceUrl: ""
 socialPick: true
+social: false
 ---
-
-**Under 14 Sciabola**
-Sei giovani campioni azzurri sono in ritiro con la Nazionale a Roma per proseguire il loro percorso di crescita tecnica e atletica. [fonte](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlN4MllYa2d2NHpNOFJTNk1WRExtX1ZvYjZaNnpKY2s5dlI0WjJHdzJSaGttMnJOZXVzMzVHeTBiVm9HZGhmLVlzb1lSWlp1Ml8yaFprellIbDM2Q1NrcDNPZUVlVmE0TFNKeHBjVjhFcFB2OVhvYTVYeElSWVBHT2pQbno1a2tyYnc2XzhzRWJaWlFuaUE?oc=5)
 
 **Giovanni Leoni**
 Il giovane talento azzurro ha condiviso la sua personale classifica di leggende italiane del calcio, posizionando l'ex allenatore Andrea Pirlo in fondo alla graduatoria. [fonte](https://news.google.com/rss/articles/CBMikgJBVV95cUxQSFZQY0JEdkR6MS1ZeVZqUkJJemNUcWVPVXZLY3FkZTRqMkRyblNwYm9QdGladkE5UlkyMU5ZWktsWHg1WWxKZ01Fc25VUXlZRVFmSW1XV0xQLV85SEFqME9DMG00M1hoZXdaSjhaYnVVRTh2aG5ILTdKX1BUTnBzUjRDdmhPNjd1N3RBZXVkMlVpQVVVd0tEdzZIbHdDZzJ3UDJNdmN1SkJTdUZoWnItUWNGalVyQUxwOFdnUE1DU0hPdmZkeWE1czFxLWcyTTU5NVFnOUMzMlJKbHJkT0hjeW00LUxXaFl4djNqSTBuRTE3X2VVa1pES2xoUUVTYV9zLWcwdktJNEtBemk3akZUbHln?oc=5)
@@ -32,9 +30,6 @@ Il giovane del Frosinone potrebbe lasciare il club ciociaro nel mercato di genna
 Una giornata di bilanci e aggiornamenti su chi cresce e chi affronta nuove sfide nel calcio che conta.
 
 <!--EN-->
-
-**Under 14 Foil**
-Six young Italian champions are in retreat with the National Team in Rome to continue their technical and athletic development. [source](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlN4MllYa2d2NHpNOFJTNk1WRExtX1ZvYjZaNnpKY2s5dlI0WjJHdzJSaGttMnJOZXVzMzVHeTBiVm9HZGhmLVlzb1lSWlp1Ml8yaFprellIbDM2Q1NrcDNPZUVlVmE0TFNKeHBjVjhFcFB2OVhvYTVYeElSWVBHT2pQbno1a2tyYnc2XzhzRWJaWlFuaUE?oc=5)
 
 **Giovanni Leoni**
 The young Italian talent shared his personal ranking of Italian football legends, placing former coach Andrea Pirlo at the bottom of the list. [source](https://news.google.com/rss/articles/CBMikgJBVV95cUxQSFZQY0JEdkR6MS1ZeVZqUkJJemNUcWVPVXZLY3FkZTRqMkRyblNwYm9QdGladkE5UlkyMU5ZWktsWHg1WWxKZ01Fc25VUXlZRVFmSW1XV0xQLV85SEFqME9DMG00M1hoZXdaSjhaYnVVRTh2aG5ILTdKX1BUTnBzUjRDdmhPNjd1N3RBZXVkMlVpQVVVd0tEdzZIbHdDZzJ3UDJNdmN1SkJTdUZoWnItUWNGalVyQUxwOFdnUE1DU0hPdmZkeWE1czFxLWcyTTU5NVFnOUMzMlJKbHJkT0hjeW00LUxXaFl4djNqSTBuRTA3X2VVa1pES2xoUUVTYV9zLWcwdktJNEtBemk3akZUbHln?oc=5)

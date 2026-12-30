@@ -1435,17 +1435,6 @@
         "Jacopo Landi"
       ]
     },
-    "taccuino-del-giorno-30-dicembre-2026": {
-      "id": "18149110912718160",
-      "at": "2026-12-30T11:41:00.859Z",
-      "category": "taccuino",
-      "players": [
-        "Giovanni Leoni",
-        "Simone Lontani",
-        "Marco Palestra",
-        "Antonio Raimondo"
-      ]
-    },
     "ambrosino-al-centro-del-nuovo-napoli-marinozzi-vede-il-ritor": {
       "id": "18122104556011727",
       "at": "2026-12-30T13:22:56.262Z",
@@ -1477,8 +1466,7 @@
     "taccuino-del-giorno-23-dicembre-2026": 1,
     "taccuino-del-giorno-25-dicembre-2026": 1,
     "favasuli-al-napoli-il-padre-nato-con-il-pallone-ora-e-orgogl": 1,
-    "taccuino-del-giorno-29-dicembre-2026": 1,
-    "taccuino-del-giorno-30-dicembre-2026": 1
+    "taccuino-del-giorno-29-dicembre-2026": 1
   },
   "lastPostAt": "2026-12-30T13:22:56.262Z"
 }
