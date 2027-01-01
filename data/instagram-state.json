@@ -1489,6 +1489,15 @@
       "at": "2027-01-01T13:22:17.641Z",
       "category": "performance",
       "players": []
+    },
+    "milan-kouadio-nel-mirino-bartesaghi-conteso-tomori-in-bilico": {
+      "id": "18144710272727778",
+      "at": "2027-01-01T15:02:14.471Z",
+      "category": "news",
+      "players": [
+        "Davide Bartesaghi",
+        "Eddy Kouadio"
+      ]
     }
   },
   "failures": {
@@ -1514,5 +1523,5 @@
     "taccuino-del-giorno-29-dicembre-2026": 1,
     "taccuino-del-giorno-1-gennaio-2027": 1
   },
-  "lastPostAt": "2027-01-01T13:22:17.641Z"
+  "lastPostAt": "2027-01-01T15:02:14.471Z"
 }
