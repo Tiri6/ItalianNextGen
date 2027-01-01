@@ -1483,6 +1483,12 @@
         "Jeff Ekhator",
         "Mattia Liberali"
       ]
+    },
+    "romano-dall-esordio-in-a-al-debutto-azzurro-annata-straordin": {
+      "id": "18125609731748831",
+      "at": "2027-01-01T13:22:17.641Z",
+      "category": "performance",
+      "players": []
     }
   },
   "failures": {
@@ -1508,5 +1514,5 @@
     "taccuino-del-giorno-29-dicembre-2026": 1,
     "taccuino-del-giorno-1-gennaio-2027": 1
   },
-  "lastPostAt": "2026-12-30T16:42:28.811Z"
+  "lastPostAt": "2027-01-01T13:22:17.641Z"
 }
