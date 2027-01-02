@@ -2,15 +2,15 @@
   "_note": "Ranking FIFA maschile. Aggiornare 'updated'/'updatedLabel' e i numeri ad ogni nuova pubblicazione FIFA (di norma dopo le finestre internazionali). Fonte ufficiale: fifa.com/fifa-world-ranking.",
   "source": "Ranking FIFA",
   "sourceUrl": "https://inside.fifa.com/fifa-world-ranking/men",
-  "updated": "2026-12",
-  "updatedLabel": "dicembre 2026",
-  "updatedLabelEn": "December 2026",
+  "updated": "2027-01",
+  "updatedLabel": "gennaio 2027",
+  "updatedLabelEn": "January 2027",
   "italy": {
     "rank": 14,
     "points": 1717.2,
-    "trend": 1,
-    "note": "Risalita di 1 posizione nell’ultimo aggiornamento.",
-    "noteEn": "Up 1 place in the latest update."
+    "trend": 0,
+    "note": "Posizione invariata nell’ultimo aggiornamento.",
+    "noteEn": "Unchanged in the latest update."
   },
   "top": [
     {
