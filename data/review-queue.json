@@ -1,5 +1,165 @@
 {
-  "generatedAt": "2027-01-01T13:12:05.091Z",
-  "day": "2027-01-01",
-  "items": []
+  "generatedAt": "2027-01-02T06:46:45.948Z",
+  "day": "2027-01-02",
+  "items": [
+    {
+      "id": "taccuino-2027-01-02",
+      "file": "taccuino-2027-01-02.json",
+      "title": "Taccuino del giorno · 2 gennaio 2027",
+      "excerpt": "Tra esordî in Nazionale e classifiche di talento nelle categorie giovanili, il 2027 inizia con lo sguardo già rivolto ai giovani che stanno costruendo il loro percorso nel calcio italiano.",
+      "category": "taccuino",
+      "source": "Taccuino da 5 fonti",
+      "link": "",
+      "players": [
+        "Issa Doumbia",
+        "Simone Lontani",
+        "Gabriel Kulla"
+      ],
+      "sourceDate": null,
+      "isDigest": true,
+      "bodyPreview": "**Alessandro Romano** Il centrocampista del Cagliari chiude il 2026 con l'esordio in Nazionale nel suo bagaglio e uno sguardo alla fede che lo sostiene nel proseguire il suo percorso di crescita. [fonte](https://news.google.com/rss/articles/CBMitgFBVV95cUxNRHJ1TV9wTW1Xbk95YkgyREp1OVFJRWw4d2JCSzZHbVZfS1dmdG1KS041dnB3S2xSdjJqbkxDRjk0c0JXa292MXJqYUdWc1Jzb3EyRmVZXzlzSnZkTW5BVTExVTFwdmdla0VROWRoeGZIWXJtTWVtaU1fa0YxUGhuUHd",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228d8-5gnm9",
+      "file": "mye228d8-5gnm9.json",
+      "title": "Scalvini e il primo gol dell'anno: l'Atalanta attende Udine",
+      "excerpt": "Giorgio Scalvini ha segnato l'ultimo primo gol dell'anno della Dea il 3 gennaio 2026 contro la Roma. Domenica l'Atalanta cercherà di ripetere l'impresa in casa dell'Udinese.",
+      "category": "performance",
+      "source": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LRTBrWV9XdEdfUld3Tl90QUFxTmJHeGI0Mll3WERpX3VMZ1ZiU2JZWTVPNzZYN2ZQTEd3dUZRUHR4MkNSd0xvaktZNlNfeHc?oc=5",
+      "players": [
+        "Giorgio Scalvini"
+      ],
+      "sourceDate": "2027-01-01T15:20:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Giorgio Scalvini ha firmato l'ultimo primo gol stagionale dell'Atalanta il 3 gennaio 2026, trovando la rete al dodicesimo minuto da corner nella sfida contro la Roma. Una marcatura che ha avviato l'anno nel migliore dei modi per la squadra nerazzurra. Ora, con la trasferta a Udine alle porte, si ripropone la consueta domanda: chi sbloccherà il 2027 per la Dea? La statistica regala curiosità: nella storia dei primi go",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228co-aq6w1",
+      "file": "mye228co-aq6w1.json",
+      "title": "Esposito e Chivu, un rapporto che parte da lontano: la fiducia al Mondiale per club",
+      "excerpt": "L'attaccante dell'Inter ripercorre il legame con l'allenatore nerazzurro, risalente alle giovanili. Chivu gli ha dato fiducia nel match contro il River Plate nonostante i dubbi.",
+      "category": "performance",
+      "source": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rVnBtcU5EMUdKa1hqNVM4bWs3bDJpdk8xallnMHhnS0NscHFpbnFXYWZoVHhCOXA4ZFlRV2JqWXRMZnRJN3YyeENTWkUwalk?oc=5",
+      "players": [
+        "Francesco Pio Esposito",
+        "Sebastiano Esposito"
+      ],
+      "sourceDate": "2027-01-01T10:33:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Pio Esposito e Cristian Chivu condividono una storia che affonda le radici negli anni della formazione. I due si conoscono dall'Under 14 e hanno mantenuto i contatti anche quando il giovane attaccante milanese militava allo Spezia. Un rapporto costruito nel tempo che ha trovato una nuova dimensione quando Chivu ha assunto la guida della prima squadra dell'Inter. Nell'intervista concessa a La Gazzetta dello Sport, Esp",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228f1-3fg9l",
+      "file": "mye228f1-3fg9l.json",
+      "title": "Calciomercato Serie B, il Catanzaro scarica gli esuberi: anche Pafundi verso l'addio",
+      "excerpt": "Il club calabrese prepara diverse cessioni nella sessione invernale. Il giovane talento dell'Udinese potrebbe lasciare la squadra senza rimpianti.",
+      "category": "news",
+      "source": "Pianeta Serie B",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXZKbG1uNHYyWkNORlU2aTY4Snp5ald5dnFCMWhtRmxCcUtRbTUzMUZDOTdrWUZ0ZUd4dWo4eDhsTGMtSG84U25nQXZQRmVZVDFfaWVoRzdCVF85eDBuOUR4UUROdTFUdThEQ203NVhTcHdJVUxoMmhNYTc1NDNzemgteXh6Q1BXY1A4Tkdla3ROMWQ3d3JreUpzVQ?oc=5",
+      "players": [
+        "Simone Pafundi"
+      ],
+      "sourceDate": "2027-01-01T07:00:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "La sessione invernale del calciomercato di Serie B entra nel vivo, e il Catanzaro inizia a fare spazio in rosa. Oltre ai già previsti rientri di Loubao al Monza e alla partenza di Pogacar verso la Slovenia, il club calabrese apre le porte anche ad altre possibili uscite. La società rimane disponibile a ricevere proposte per D'Alessandro, mentre Di Francesco, in scadenza a giugno, potrebbe trovarsi un'alternativa. Nes",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228f4-ijmhg",
+      "file": "mye228f4-ijmhg.json",
+      "title": "Serie B, il mercato dei talenti azzurri: Vavassori a 15 milioni",
+      "excerpt": "La sessione invernale accende i riflettori su cinque prospetti italiani della cadetteria, con valutazioni in crescita verticale e gli assalti dei club di Serie A già avviati.",
+      "category": "news",
+      "source": "Virgilio",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakxuejllek1TYVRSMXJHV0pkekticTFVM2ViY3JCNmJ3SDdMQ3M5QzJGYjc5dzNaY3JuNmZ5MmlEV0h1dXptRHNlQnJwZ3RfdVBfWDVyY0QwUXhULTBSTUFETmdLZWp3a0R3LVZaT3hoaThzZ0w2ZDRwZzhtaldZVWtCX3FTQ1VXUVlrSDhVNndLNkJUYk5JNk9OQ3VTU2trbzlBVmlSZDF1UnhXRGxSTnUtRHZBbThmVkp5N0ZVdkdZMzjSAcoBQVVfeXFMTnhua09vbmpnWE5jVXRuaXliak5LcnhXb2JCYlRPUWE3dk5SeUdxYjlkV1lDWG5pcnZ1ZHJwWXFXWE1sQnU0S3FsRkRoWnBKWlhEVGFrTnFPbC1YWHYtVFp2clQ2OVhDdzVVOXI5all5VWVfOGN3Y1QxQ3B2bS14VjlCVElVYnp6Mk1rS08tR2pNRGFaSGFaWFlkcjVTcmhWcGpkSDNvanVKbmRUamhnX0dlU3hacl84eFpGWURNUXhsNEoya0luREZXZw?oc=5",
+      "players": [
+        "Dominic Vavassori"
+      ],
+      "sourceDate": "2027-01-01T12:22:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "La Serie B consolida il suo ruolo di fucina principale per i giovani talenti del calcio italiano. Nel mercato di gennaio, cinque nomi emergono come i più contesi dalle società della massima serie, ciascuno con una traiettoria di crescita impressionante che ha fatto schizzare i cartellini verso cifre sempre più consistenti. Dominic Vavassori del Palermo rappresenta il profilo di maggiore richiamo economico: l'attaccan",
+      "proposed": {
+        "live": true,
+        "instagram": true
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228gx-2ksjs",
+      "file": "mye228gx-2ksjs.json",
+      "title": "Vergara, il ritorno del talento azzurro: il 2027 della rinascita",
+      "excerpt": "Dopo una prima metà del 2026 promettente al Napoli, il giovane attaccante ha dovuto fare i conti con una serie di infortuni muscolari che ne hanno frenato la crescita. Il nuovo anno rappresenta l'occasione decisiva per ritrovare continuità.",
+      "category": "news",
+      "source": "AllFootball",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckxRd0xtUnFlLWtPZnNPeEZuRFZ5cF83ZzdYeXk2bGlYMll4UVdpQ2RoUWlvc3JRQk9ZVF9XY0V6amdrUm43YzJTeEktaEx6WXBBT2JINVgxb2FMTkpGcnJic2pjOVdsd3NLYXJuTXZ1R0FNUTc4LThGYXBrUGFrRnA0cUh3cEhuX000ZzEwMDMxRHJyZnlKYUJGRE4?oc=5",
+      "players": [
+        "Antonio Vergara"
+      ],
+      "sourceDate": "2027-01-01T09:53:10.000Z",
+      "isDigest": false,
+      "bodyPreview": "Antonio Vergara ha iniziato il 2026 sotto i migliori auspici. La rete in Champions League contro il Chelsea gli ha aperto le porte della rosa partenopea in un momento critico, affermando subito il suo valore sulla scena europea. Poco dopo, il classe 2003 ha siglato il suo primo gol in Serie A contro la Fiorentina, confermando di possedere le qualità per stare a questo livello. Il prosieguo della stagione, tuttavia, h",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228d9-yxtu7",
+      "file": "mye228d9-yxtu7.json",
+      "title": "Bellanova rilancia la sfida azzurra da Bergamo: meglio a quattro",
+      "excerpt": "L'esterno dell'Atalanta confida che le prestazioni stagionali con il nuovo assetto tattico gli aprano le porte della convocazione in Nazionale. A Bergamo ha trovato l'ambiente ideale per rilanciarsi dopo le esclusioni precedenti.",
+      "category": "news",
+      "source": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wWmwzd2IwNXFWZ2lZZEp6emVJNW5LT254aDhrZURSazJrYmF0QjZJOWZVUlRnMzNsTXRZc0V1Ym1fT3ZPdnIxbkhBRzFKTXc?oc=5",
+      "players": [],
+      "sourceDate": "2027-01-01T15:19:00.000Z",
+      "isDigest": false,
+      "bodyPreview": "Raoul Bellanova intravede in Bergamo lo scenario giusto per tornare a vestire la maglia della Nazionale. L'esterno nerazzurro, in esclusiva a Sportmediaset, ripercorre il suo percorso recente: convocato in passato, ha poi subito alcune esclusioni dalle liste del ct, ma non demorde. \"Diciamo di sì\" alla domanda se la piazza bergamasca possa rappresentare il trampolino di rilancio verso l'Azzurro. A fare la differenza ",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    },
+    {
+      "id": "mye228kf-wni5l",
+      "file": "mye228kf-wni5l.json",
+      "title": "Ferrari convocato in Under 16, stage azzurro a Roma",
+      "excerpt": "Il centrale della Gas Sales Bluenergy parteciperà allo stage del 3-5 gennaio al centro Giulio Onesti con altri quattordici atleti.",
+      "category": "news",
+      "source": "IlPiacenza",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMllmQjhfdXdvMnhiNXRlS1BHeDV1eGJWZkZFUWhFYmVBaUp2STNRY2g0TnpEczZMSDkwVWRpWm5xNlg5QUk2VmV1LU9RSzdPcjlYLTQ4WmdWMGZCeVZUT2VjM1NERS05dEIzS1hGSE1BdDh6VlI2NGxBTjdzejNGX3ZWZkhtbktLQTZZdzRYaHFaNUJJ?oc=5",
+      "players": [],
+      "sourceDate": "2027-01-01T15:10:37.000Z",
+      "isDigest": false,
+      "bodyPreview": "Sergio Ferrari ha ricevuto una nuova convocazione dalla nazionale italiana Under 16 maschile di pallavolo. Il centrale piacentino della Gas Sales Bluenergy parteciperà a uno stage di preparazione a Roma, presso il centro olimpico Giulio Onesti, dal 3 al 5 gennaio. L'atleta farà parte di un gruppo di quindici giocatori selezionati. Ferrari, alto 1,96 m e con madre brasiliana, ha avvicinato il volley da poco più di tre",
+      "proposed": {
+        "live": true,
+        "instagram": false
+      },
+      "flags": []
+    }
+  ]
 }

@@ -12,5 +12,15 @@
   ],
   "category": "news",
   "score": 4,
-  "status": "pending"
+  "status": "pending",
+  "draft": {
+    "title": "Palermo su Wisdom Amey: primi contatti per il talento",
+    "titleEn": "Palermo makes contact with Wisdom Amey",
+    "excerpt": "Il club rosanero avvia una ricognizione sul giovane esterno. Sondaggio esplorativo in corso.",
+    "excerptEn": "Palermo launches preliminary talks with the young winger. Exploratory contact underway.",
+    "bodyIt": "Il Palermo ha mosso i primi passi sul mercato dei giovani talenti, indirizzando l'attenzione verso Wisdom Amey. Secondo quanto riferito, il sodalizio siciliano ha avviato una ricognizione nei confronti del calciatore, sondando la fattibilità di un eventuale trasferimento.\n\nSi tratta di un movimento esplorativo, volto a comprendere margini e condizioni operative per un possibile approdo in Sicilia. Il club continua dunque il lavoro di osservazione e costruzione di progetti per il rafforzamento della rosa.\n\n(Bozza dal solo titolo: verificare i dettagli sulla fonte.)",
+    "bodyEn": "Palermo has begun exploring the market for emerging talent, focusing on Wisdom Amey. According to sources, the Sicilian club has launched preliminary contact with the player to assess the feasibility of a potential move.\n\nThis represents an exploratory phase, aimed at evaluating the conditions and viability of a possible transfer to Sicily. The club continues its work of observation and strategic planning for squad development.\n\n(Draft from title only: verify details on source.)",
+    "_fromSource": false,
+    "_sourceDate": null
+  }
 }
